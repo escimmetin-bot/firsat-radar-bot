@@ -1,12 +1,5 @@
 [
   {
-    "slug": "nescafe-dolce-gusto-cappuccino-48-kaps-l-186-4-gr-",
-    "title": "Nescafe Dolce Gusto Cappuccino 48 Kapsül 186.4 Gr x 3",
-    "category": "MARKET & TEMİZLİK FIRSATI",
-    "status": "posted",
-    "ts": 1794557679.1569297
-  },
-  {
     "slug": "soul-kitchen-organik-bebek-muhallebisi-b1-vitaminl",
     "title": "Soul Kitchen Organik Bebek Muhallebisi B1 Vitaminli Tahıl Bazlı Ek Gıda 250gr",
     "category": "GÜNÜN FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MODA & GİYİM FIRSATI",
     "status": "posted",
     "ts": 1795884031.535382
+  },
+  {
+    "slug": "veggieg-cat6-1000mbps-gigabit-utp-ethernet-kablosu",
+    "title": "VegGieg CAT6 1000Mbps Gigabit UTP Ethernet Kablosu 5 Metre",
+    "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
+    "status": "posted",
+    "ts": 1795887502.6867425
   }
 ]
