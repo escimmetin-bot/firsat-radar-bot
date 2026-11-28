@@ -1,12 +1,5 @@
 [
   {
-    "slug": "tommy-hilfiger",
-    "title": "Tommy Hilfiger POPETTE MINI TOTE Çanta Kadın",
-    "category": "MODA & GİYİM FIRSATI",
-    "status": "posted",
-    "ts": 1794584438.6394935
-  },
-  {
     "slug": "oral-b-pro-clean-arjl-di-f-r-as-siyah-seyahat-kab",
     "title": "Oral-B Pro Clean Şarjlı Diş Fırçası Siyah + Seyahat Kabı",
     "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MARKET & TEMİZLİK FIRSATI",
     "status": "posted",
     "ts": 1795898432.613835
+  },
+  {
+    "slug": "stanley-quencher-h2-0-flowstate-tumbler-30oz-pipet",
+    "title": "STANLEY Quencher H2.0 FlowState Tumbler 30oz Pipetli Termos Bardak 0.89 Litre - Mavi (Azure) | Paslanmaz Çelik",
+    "category": "MODA & GİYİM FIRSATI",
+    "status": "posted",
+    "ts": 1795901873.716624
   }
 ]
