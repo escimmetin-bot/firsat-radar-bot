@@ -1,12 +1,5 @@
 [
   {
-    "slug": "kinder-bueno-white-ikolata-39-gr-30-adet",
-    "title": "Kinder Bueno White Çikolata 39 Gr, 30 Adet",
-    "category": "MARKET & KAHVE FIRSATI",
-    "status": "posted",
-    "ts": 1794581359.5991843
-  },
-  {
     "slug": "tommy-hilfiger",
     "title": "Tommy Hilfiger POPETTE MINI TOTE Çanta Kadın",
     "category": "MODA & GİYİM FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MODA & GİYİM FIRSATI",
     "status": "posted",
     "ts": 1795895187.2393336
+  },
+  {
+    "slug": "maylo-bambu-katk-l-3-katl-ka-t-havlu-12-li",
+    "title": "Maylo Bambu Katkılı 3 Katlı Kağıt Havlu 12'li",
+    "category": "MARKET & TEMİZLİK FIRSATI",
+    "status": "posted",
+    "ts": 1795898432.613835
   }
 ]
