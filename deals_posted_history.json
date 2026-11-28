@@ -1,12 +1,5 @@
 [
   {
-    "slug": "puma-milenio-tech-lt-ko-u-ayakkab-s-unisex-yeti-ki",
-    "title": "PUMA Milenio Tech LT Koşu AyakkabısıUnisex Yetişkin",
-    "category": "MODA & GİYİM FIRSATI",
-    "status": "posted",
-    "ts": 1794516150.5679455
-  },
-  {
     "slug": "stanley-quencher-h2-0-flowstate-tumbler-40oz-pipet",
     "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli Termos Bardak 1.18 Litre - Parlak Lila (Periwinkle Shimmer) | Paslanmaz Çelik",
     "category": "MUTFAK & EV FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "KİŞİSEL BAKIM FIRSATI",
     "status": "posted",
     "ts": 1795874269.3324761
+  },
+  {
+    "slug": "tefal-festive-manual-rondo-mor-500-ml",
+    "title": "Tefal Festive Manual Rondo - Mor - 500 ml",
+    "category": "MUTFAK & EV FIRSATI",
+    "status": "posted",
+    "ts": 1795880365.0122266
   }
 ]
