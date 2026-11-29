@@ -1,12 +1,5 @@
 [
   {
-    "slug": "julius-meinl-president-ekirdek-kahve-orta-kavrulmu",
-    "title": "Julius Meinl President Çekirdek Kahve, Orta Kavrulmuş, Classic Aromalı, 500 g",
-    "category": "MARKET & KAHVE FIRSATI",
-    "status": "posted",
-    "ts": 1794595325.8869586
-  },
-  {
     "slug": "bosch-home-and-garden-12-u-lu-c-rc-rl-tornavida-ak",
     "title": "Bosch Home and Garden 12 Uçlu Cırcırlı Tornavida",
     "category": "MUTFAK & EV FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MODA & GİYİM FIRSATI",
     "status": "posted",
     "ts": 1795930435.670068
+  },
+  {
+    "slug": "reis-baldo-pirin-2-kg",
+    "title": "Reis Baldo Pirinç 2 Kg",
+    "category": "GÜNÜN FIRSATI",
+    "status": "posted",
+    "ts": 1795939894.278919
   }
 ]
