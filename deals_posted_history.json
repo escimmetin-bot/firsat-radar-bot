@@ -1,12 +1,5 @@
 [
   {
-    "slug": "brita-maxtra-pro-kire-uzman-yedek-su-ar-tma-filtre",
-    "title": "BRITA MAXTRA Pro Kireç Uzmanı Yedek Su Arıtma Filtresi, 6’lı",
-    "category": "MUTFAK & EV FIRSATI",
-    "status": "posted",
-    "ts": 1794672493.2297354
-  },
-  {
     "slug": "trubar-ikolata-kaplamal-badem-ezmeli-hindistan-cev",
     "title": "Trubar Çikolata Kaplamalı, Badem Ezmeli, Hindistan Cevizli Protein Bar 50 g x 12 Adet",
     "category": "MARKET & KAHVE FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MODA & GİYİM FIRSATI",
     "status": "posted",
     "ts": 1795984956.0117617
+  },
+  {
+    "slug": "head-shoulders-derinlemesine-temizlik-ampuan-yo-un",
+    "title": "Head & Shoulders Derinlemesine Temizlik Şampuan Yoğun Ferahlık Deniz Mineralleri 300 ml",
+    "category": "KİŞİSEL BAKIM FIRSATI",
+    "status": "posted",
+    "ts": 1795988430.3028207
   }
 ]
