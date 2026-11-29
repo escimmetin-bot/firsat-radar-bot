@@ -1,24 +1,192 @@
 {
+  "6051983643": {
+    "title": "Geri Verilen Kız",
+    "min_price": 179.54,
+    "max_price": 179.54,
+    "last_price": 179.54,
+    "ts": 1795977637.1
+  },
+  "B0DMTJ6472": {
+    "title": "Black Star Işıklı - Masaj Özellikli Oyuncu Koltuğu Black",
+    "min_price": 3799.0,
+    "max_price": 3799.0,
+    "last_price": 3799.0,
+    "ts": 1795977634.0
+  },
+  "6259316550": {
+    "title": "Büyüdüm Ben!",
+    "min_price": 171.0,
+    "max_price": 171.0,
+    "last_price": 171.0,
+    "ts": 1795977630.9
+  },
+  "B0D3J293QP": {
+    "title": "Braun MultiQuick 5 Pro MQ55755M, 25 hız kademeli el mikseri,",
+    "min_price": 3811.22,
+    "max_price": 3811.22,
+    "last_price": 3811.22,
+    "ts": 1795977627.8
+  },
+  "B0CV5B9B15": {
+    "title": "Sensodyne 6+ Yaş Çocuk Fırçası Yumuşak",
+    "min_price": 172.46,
+    "max_price": 172.46,
+    "last_price": 172.46,
+    "ts": 1795977624.7
+  },
+  "B0GYDV4T25": {
+    "title": "Davidoff Café Origins Brazil - 1 Kg Çekirdek Kahve",
+    "min_price": 1199.0,
+    "max_price": 1199.0,
+    "last_price": 1199.0,
+    "ts": 1795977621.7
+  },
+  "B0FZBHW15X": {
+    "title": "Ravla Naturel Sızma Zeytinyağı - Sofralık 5L",
+    "min_price": 2300.0,
+    "max_price": 3120.0,
+    "last_price": 2300.0,
+    "ts": 1795977618.7
+  },
+  "B0G2YVPBP3": {
+    "title": "STANLEY Fresh-to-Table Kapaklı Kase 0.94 Litre - Beyaz (Fros",
+    "min_price": 2199.0,
+    "max_price": 2199.0,
+    "last_price": 2199.0,
+    "ts": 1795977615.6
+  },
+  "B0CQPFR2TT": {
+    "title": "0125 Erkek Termal Tek Alt Siyah",
+    "min_price": 225.9,
+    "max_price": 225.9,
+    "last_price": 225.9,
+    "ts": 1795977609.6
+  },
+  "B0G13LL363": {
+    "title": "JACK & JONES",
+    "min_price": 589.0,
+    "max_price": 589.0,
+    "last_price": 589.0,
+    "ts": 1795977609.5
+  },
+  "B0GS36DDLB": {
+    "title": "Doldurulabilir Mini Parfüm Şişesi 5 Ml - Cep Parfüm Şişesi",
+    "min_price": 61.0,
+    "max_price": 61.0,
+    "last_price": 61.0,
+    "ts": 1795977609.5
+  },
   "B0HH1T53L4": {
-    "title": "DeFacto Erkek 5'li Pamuklu Patik Çorap F3180AXNS",
+    "title": "Erkek 5'li Pamuklu Patik Çorap F3180AXNS",
     "min_price": 90.0,
     "max_price": 90.0,
     "last_price": 90.0,
-    "ts": 1795973889.6
+    "ts": 1795977609.4
+  },
+  "B0HS4MTQGZ": {
+    "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg Monitör Stan",
+    "min_price": 999.0,
+    "max_price": 999.0,
+    "last_price": 999.0,
+    "ts": 1795977603.1
+  },
+  "B0GR5Y7LLD": {
+    "title": "Omo Express Fresh Ultra Beyaz Sıvı Çamaşır Deterjanı 840 ml",
+    "min_price": 99.0,
+    "max_price": 99.0,
+    "last_price": 99.0,
+    "ts": 1795977600.0
+  },
+  "B0HN73ZNJV": {
+    "title": "Sensodyne Promine Kids Dinozor Diş Fırçası 3-6 Yaş - Yumuşak",
+    "min_price": 199.9,
+    "max_price": 199.9,
+    "last_price": 199.9,
+    "ts": 1795977600.0
+  },
+  "B0HQ4R8892": {
+    "title": "Maylo Bambu Katkılı 3 Katlı Kağıt Havlu 12'li",
+    "min_price": 165.95,
+    "max_price": 165.95,
+    "last_price": 165.95,
+    "ts": 1795977597.0
+  },
+  "B0HJD6CPKC": {
+    "title": "The Ceel Mor Karbon Diş Bakım Seti - Diş Macunu 75 g ve Diş ",
+    "min_price": 360.0,
+    "max_price": 360.0,
+    "last_price": 360.0,
+    "ts": 1795977597.0
+  },
+  "B0D8ZVSLTK": {
+    "title": "SKG H5 Mini Taşınabilir Omuz ve Boyun Masaj Aleti, Shiatsu Y",
+    "min_price": 2499.0,
+    "max_price": 2499.0,
+    "last_price": 2499.0,
+    "ts": 1795977596.9
+  },
+  "B0F5Q2N857": {
+    "title": "Schar Pan Blanco Glutensiz Beyaz Ekmek 250 gr",
+    "min_price": 95.5,
+    "max_price": 95.5,
+    "last_price": 95.5,
+    "ts": 1795977594.1
+  },
+  "B07V6N7MRF": {
+    "title": "Fast Trek II Erkek Tam Fermuarlı Polar Üst",
+    "min_price": 4143.75,
+    "max_price": 4143.75,
+    "last_price": 4143.75,
+    "ts": 1795977588.2
+  },
+  "B0HQ2ZMBXL": {
+    "title": "RANUD Basic Fermuarlı Fullzip Sweatshirt | OEKO-TEX® Sertifi",
+    "min_price": 990.0,
+    "max_price": 990.0,
+    "last_price": 990.0,
+    "ts": 1795977588.2
+  },
+  "B0FVMFR7PV": {
+    "title": "KAFT Erkek Çift Taraflı Sweatshirt (Lyuga)",
+    "min_price": 1912.0,
+    "max_price": 1912.0,
+    "last_price": 1912.0,
+    "ts": 1795977588.2
+  },
+  "B0GJ69CZMZ": {
+    "title": "Jack & Jones Şişme Mont, 12303930",
+    "min_price": 2490.0,
+    "max_price": 2490.0,
+    "last_price": 2490.0,
+    "ts": 1795977587.0
+  },
+  "B0FPGS4TZL": {
+    "title": "STANLEY Quencher H2.0 FlowState Tumbler 30oz Pipetli Termos ",
+    "min_price": 1274.15,
+    "max_price": 1274.15,
+    "last_price": 1274.15,
+    "ts": 1795977585.2
+  },
+  "B09X6PGN1M": {
+    "title": "Tefal Festive Manual Rondo - Mor - 500 ml",
+    "min_price": 699.0,
+    "max_price": 699.0,
+    "last_price": 699.0,
+    "ts": 1795977585.1
+  },
+  "B0HBWZ28TH": {
+    "title": "Parex Wondero Flat Şeffaf Temiz Su İle Kirli Suyu Ayıran Oto",
+    "min_price": 1489.0,
+    "max_price": 1489.0,
+    "last_price": 1489.0,
+    "ts": 1795977578.5
   },
   "B0FVM5SLX9": {
     "title": "KAFT Unisex Postacı - Dik Çanta (Methone)",
     "min_price": 2632.0,
     "max_price": 2632.0,
     "last_price": 2632.0,
-    "ts": 1795973886.6
-  },
-  "6051983643": {
-    "title": "Geri Verilen Kız",
-    "min_price": 179.54,
-    "max_price": 179.54,
-    "last_price": 179.54,
-    "ts": 1795973883.5
+    "ts": 1795977578.4
   },
   "B0HN87V99N": {
     "title": "Dynamic Air Kumaş Black Masajlı Oyuncu Koltuğu",
@@ -34,20 +202,6 @@
     "last_price": 839.99,
     "ts": 1795973877.5
   },
-  "B0GYDV4T25": {
-    "title": "Davidoff Café Origins Brazil - 1 Kg Çekirdek Kahve",
-    "min_price": 1199.0,
-    "max_price": 1199.0,
-    "last_price": 1199.0,
-    "ts": 1795973874.6
-  },
-  "B0FZBHW15X": {
-    "title": "Ravla Naturel Sızma Zeytinyağı - Sofralık 5L",
-    "min_price": 2300.0,
-    "max_price": 3120.0,
-    "last_price": 2300.0,
-    "ts": 1795973871.7
-  },
   "B0F2CFY738": {
     "title": "BASIL Kadını Oversize%100 Organik Pamuk Örme Uzun Kol T-Shir",
     "min_price": 312.29,
@@ -62,34 +216,6 @@
     "last_price": 375.0,
     "ts": 1795973865.5
   },
-  "B0G13LL363": {
-    "title": "JACK & JONES",
-    "min_price": 589.0,
-    "max_price": 589.0,
-    "last_price": 589.0,
-    "ts": 1795973859.5
-  },
-  "B0GS36DDLB": {
-    "title": "Doldurulabilir Mini Parfüm Şişesi 5 Ml - Cep Parfüm Şişesi",
-    "min_price": 61.0,
-    "max_price": 61.0,
-    "last_price": 61.0,
-    "ts": 1795973859.5
-  },
-  "B0HS4MTQGZ": {
-    "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg Monitör Stan",
-    "min_price": 999.0,
-    "max_price": 999.0,
-    "last_price": 999.0,
-    "ts": 1795973853.5
-  },
-  "6259316550": {
-    "title": "Amazon market mutfak Ürünü",
-    "min_price": 171.0,
-    "max_price": 171.0,
-    "last_price": 171.0,
-    "ts": 1795973849.1
-  },
   "6051984445": {
     "title": "Gece Yarısı Treni",
     "min_price": 199.99,
@@ -97,40 +223,12 @@
     "last_price": 199.99,
     "ts": 1795973849.1
   },
-  "B0HQ4R8892": {
-    "title": "Maylo Bambu Katkılı 3 Katlı Kağıt Havlu 12'li",
-    "min_price": 165.95,
-    "max_price": 165.95,
-    "last_price": 165.95,
-    "ts": 1795973847.5
-  },
-  "B0HJD6CPKC": {
-    "title": "The Ceel Mor Karbon Diş Bakım Seti - Diş Macunu 75 g ve Diş ",
-    "min_price": 360.0,
-    "max_price": 360.0,
-    "last_price": 360.0,
-    "ts": 1795973847.4
-  },
   "B0FM8J96QF": {
     "title": "SKG VS500 Masaj Yastığı | Bel Sırt Boyun Kalça Omuz | Isı De",
     "min_price": 3998.4,
     "max_price": 3998.4,
     "last_price": 3998.4,
     "ts": 1795973847.4
-  },
-  "B0D8ZVSLTK": {
-    "title": "SKG H5 Mini Taşınabilir Omuz ve Boyun Masaj Aleti, Shiatsu Y",
-    "min_price": 2499.0,
-    "max_price": 2499.0,
-    "last_price": 2499.0,
-    "ts": 1795973846.3
-  },
-  "B0F5Q2N857": {
-    "title": "Schar Pan Blanco Glutensiz Beyaz Ekmek 250 gr",
-    "min_price": 95.5,
-    "max_price": 95.5,
-    "last_price": 95.5,
-    "ts": 1795973844.7
   },
   "B00BJB1L5C": {
     "title": "Nespresso Kapsüller OriginalLine, Çeşitlilik Paketi, Hafif, ",
@@ -159,34 +257,6 @@
     "max_price": 1119.99,
     "last_price": 1119.99,
     "ts": 1795973839.2
-  },
-  "B0GJ69CZMZ": {
-    "title": "Jack & Jones Şişme Mont, 12303930",
-    "min_price": 2490.0,
-    "max_price": 2490.0,
-    "last_price": 2490.0,
-    "ts": 1795973838.0
-  },
-  "B0G2YVPBP3": {
-    "title": "STANLEY Fresh-to-Table Kapaklı Kase 0.94 Litre - Beyaz (Fros",
-    "min_price": 2199.0,
-    "max_price": 2199.0,
-    "last_price": 2199.0,
-    "ts": 1795973836.5
-  },
-  "B0DMTJ6472": {
-    "title": "Fashcolle Black Star Işıklı - Masaj Özellikli Oyuncu Koltuğu",
-    "min_price": 3799.0,
-    "max_price": 3799.0,
-    "last_price": 3799.0,
-    "ts": 1795973832.8
-  },
-  "B0HBWZ28TH": {
-    "title": "Parex Wondero Flat Şeffaf Temiz Su İle Kirli Suyu Ayıran Oto",
-    "min_price": 1489.0,
-    "max_price": 1489.0,
-    "last_price": 1489.0,
-    "ts": 1795973830.3
   },
   "B09CDVCD23": {
     "title": "Tefal Optispace Çelik Tencere Seti | 6 Parça | Paslanmaz Çel",
@@ -229,13 +299,6 @@
     "max_price": 2490.0,
     "last_price": 2490.0,
     "ts": 1795970342.7
-  },
-  "B09X6PGN1M": {
-    "title": "Tefal Festive Manual Rondo - Mor - 500 ml",
-    "min_price": 699.0,
-    "max_price": 699.0,
-    "last_price": 699.0,
-    "ts": 1795970341.1
   },
   "B0BJQR986J": {
     "title": "Kellogg's Special K Gurme Kavrulmuş Hindistan Cevizi Dilimi ",
@@ -320,13 +383,6 @@
     "max_price": 369.0,
     "last_price": 369.0,
     "ts": 1795954619.5
-  },
-  "B0GR5Y7LLD": {
-    "title": "Omo Express Fresh Ultra Beyaz Sıvı Çamaşır Deterjanı 840 ml",
-    "min_price": 99.0,
-    "max_price": 99.0,
-    "last_price": 99.0,
-    "ts": 1795954607.4
   },
   "B0HMJYNLN1": {
     "title": "DeFacto Slim Fit Su Gecirmez Citcitli Mont H1898AX26WN",
@@ -650,13 +706,6 @@
     "last_price": 192.93,
     "ts": 1795930372.4
   },
-  "B0CV5B9B15": {
-    "title": "Sensodyne 6+ Yaş Çocuk Fırçası Yumuşak",
-    "min_price": 172.46,
-    "max_price": 172.46,
-    "last_price": 172.46,
-    "ts": 1795930370.8
-  },
   "B0HK84SJ7Z": {
     "title": "Biscoff Creamy Sürülebilir Krem 400 g x3 – Karamelize Bisküv",
     "min_price": 779.94,
@@ -747,13 +796,6 @@
     "max_price": 1104.98,
     "last_price": 1104.98,
     "ts": 1795901846.9
-  },
-  "B0FPGS4TZL": {
-    "title": "STANLEY Quencher H2.0 FlowState Tumbler 30oz Pipetli Termos ",
-    "min_price": 1274.15,
-    "max_price": 1274.15,
-    "last_price": 1274.15,
-    "ts": 1795901838.2
   },
   "B0F1D8Y5ZC": {
     "title": "Amazon market mutfak Ürünü",
@@ -1084,13 +1126,6 @@
     "last_price": 2169.93,
     "ts": 1795874193.8
   },
-  "B0D3J293QP": {
-    "title": "Braun MultiQuick 5 Pro MQ55755M, 25 hız kademeli el mikseri,",
-    "min_price": 3811.22,
-    "max_price": 3811.22,
-    "last_price": 3811.22,
-    "ts": 1795874191.0
-  },
   "B0HNF33KBG": {
     "title": "DeFacto Rüzgar Geçirmez Su İtici Regular Fit Dik Yaka Reglan",
     "min_price": 2339.99,
@@ -1237,13 +1272,6 @@
     "max_price": 499.9,
     "last_price": 499.9,
     "ts": 1795859059.1
-  },
-  "B0HN73ZNJV": {
-    "title": "Sensodyne Promine Kids Dinozor Diş Fırçası 3-6 Yaş - Yumuşak",
-    "min_price": 199.9,
-    "max_price": 199.9,
-    "last_price": 199.9,
-    "ts": 1795859056.0
   },
   "B09W5YXJ85": {
     "title": "Cook Premium Filtre Kahve Kağıdı, Ebat 4, 80 Adet",
@@ -10470,33 +10498,5 @@
     "max_price": 1769.99,
     "last_price": 1769.99,
     "ts": 1795154129.1
-  },
-  "B0175FHBSQ": {
-    "title": "Nesquik Çokokare Çikolatalı Tahıl Gevreği, 310 g",
-    "min_price": 115.9,
-    "max_price": 115.9,
-    "last_price": 115.9,
-    "ts": 1795154112.8
-  },
-  "B07JLNW5LX": {
-    "title": "Palette Kalıcı Doğal Renkler 10-4 Papatya Saç Boyası",
-    "min_price": 129.9,
-    "max_price": 129.9,
-    "last_price": 129.9,
-    "ts": 1795154112.8
-  },
-  "B01M0SHJLP": {
-    "title": "Air Wick Freshmatic Yedek Lavanta Sprey 250 ml",
-    "min_price": 149.96,
-    "max_price": 149.96,
-    "last_price": 149.96,
-    "ts": 1795154112.6
-  },
-  "B01M7T0Y6H": {
-    "title": "Air Wick Freshmatic Otomatik Oda Kokusu Temizliğin Esintisi ",
-    "min_price": 149.25,
-    "max_price": 149.25,
-    "last_price": 149.25,
-    "ts": 1795154111.4
   }
 }
