@@ -1,12 +1,5 @@
 [
   {
-    "slug": "ugreen-usb-type-c-arj-ve-data-kablosu-1-metre-beya",
-    "title": "Ugreen USB Type-C Şarj ve Data Kablosu, 1 Metre, Beyaz",
-    "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
-    "status": "posted",
-    "ts": 1794642834.0482275
-  },
-  {
     "slug": "jacobs-selection-filtre-kahve-250-g-x-12-adet",
     "title": "Jacobs Selection Filtre Kahve 250 g x 12 Adet",
     "category": "MARKET & KAHVE FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MUTFAK & EV FIRSATI",
     "status": "posted",
     "ts": 1795966657.2043946
+  },
+  {
+    "slug": "nb-ergonomic-nb-a7-17-32inch-smoovex-pro-2-9-kg-mo",
+    "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg Monitör Standı, Monitör kolu 2027 Versiyon",
+    "category": "GÜNÜN FIRSATI",
+    "status": "posted",
+    "ts": 1795970421.600231
   }
 ]
