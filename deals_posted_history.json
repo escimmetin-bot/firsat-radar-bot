@@ -1,12 +1,5 @@
 [
   {
-    "slug": "bosch-home-and-garden-12-u-lu-c-rc-rl-tornavida-ak",
-    "title": "Bosch Home and Garden 12 Uçlu Cırcırlı Tornavida",
-    "category": "MUTFAK & EV FIRSATI",
-    "status": "posted",
-    "ts": 1794599204.409761
-  },
-  {
     "slug": "yumo-extra-ama-r-yumu-at-c-s-lilyum-1440-ml",
     "title": "Yumoş Extra Çamaşır Yumuşatıcısı Lilyum 1440 ml",
     "category": "MARKET & TEMİZLİK FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "GÜNÜN FIRSATI",
     "status": "posted",
     "ts": 1795939894.278919
+  },
+  {
+    "slug": "abc-deterjan-soft-tutku-yumu-at-c-pembe-5-l",
+    "title": "ABC DETERJAN Soft Tutku Yumuşatıcı Pembe 5 L",
+    "category": "MARKET & TEMİZLİK FIRSATI",
+    "status": "posted",
+    "ts": 1795947724.2942843
   }
 ]
