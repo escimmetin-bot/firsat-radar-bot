@@ -1,12 +1,5 @@
 [
   {
-    "slug": "stanley-cafe-to-go-travel-mug-12oz-termos-bardak-0",
-    "title": "STANLEY Cafe To-Go Travel Mug 12oz Termos Bardak 0.35 Litre - Lila | Paslanmaz Çelik",
-    "category": "MUTFAK & EV FIRSATI",
-    "status": "posted",
-    "ts": 1794606098.3581305
-  },
-  {
     "slug": "ariel-da-esintisi-beyazlar-toz-ama-r-deterjan-4-5-",
     "title": "Ariel Dağ Esintisi Beyazlar Toz Çamaşır Deterjanı 4.5 Kg 30 Yıkama",
     "category": "MARKET & TEMİZLİK FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
     "status": "posted",
     "ts": 1795954678.3585162
+  },
+  {
+    "slug": "gece-yar-s-treni",
+    "title": "Gece Yarısı Treni",
+    "category": "GÜNÜN FIRSATI",
+    "status": "posted",
+    "ts": 1795963264.1403408
   }
 ]
