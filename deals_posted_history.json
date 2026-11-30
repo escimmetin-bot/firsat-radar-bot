@@ -1,12 +1,5 @@
 [
   {
-    "slug": "nescaf-xpress-americano-ekersiz-so-uk-kahve-250-ml",
-    "title": "Nescafé Xpress Americano Şekersiz Soğuk Kahve 250 ml x 24",
-    "category": "MARKET & KAHVE FIRSATI",
-    "status": "posted",
-    "ts": 1794742292.2667594
-  },
-  {
     "slug": "nescafe-dolce-gusto-cafe-au-lait-48-kaps-l-160-gr-",
     "title": "Nescafe Dolce Gusto Cafe Au Lait 48 Kapsül 160 Gr x 3",
     "category": "MARKET & TEMİZLİK FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
     "status": "posted",
     "ts": 1796061538.9581318
+  },
+  {
+    "slug": "amazon-deal-6259316550",
+    "title": "Büyüdüm Ben!",
+    "category": "GÜNÜN FIRSATI",
+    "status": "posted",
+    "ts": 1796065236.1142926
   }
 ]
