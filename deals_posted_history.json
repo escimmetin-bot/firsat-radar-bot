@@ -1,12 +1,5 @@
 [
   {
-    "slug": "trubar-ikolata-kaplamal-badem-ezmeli-hindistan-cev",
-    "title": "Trubar Çikolata Kaplamalı, Badem Ezmeli, Hindistan Cevizli Protein Bar 50 g x 12 Adet",
-    "category": "MARKET & KAHVE FIRSATI",
-    "status": "posted",
-    "ts": 1794676099.037334
-  },
-  {
     "slug": "ocean-alfa-lipoik-asit-600mg-30-bitkisel-kaps-l",
     "title": "Ocean Alfa Lipoik Asit 600mg 30 Bitkisel Kapsül",
     "category": "MARKET & TEMİZLİK FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "KİŞİSEL BAKIM FIRSATI",
     "status": "posted",
     "ts": 1795988430.3028207
+  },
+  {
+    "slug": "aula-f75-mekanik-rgb-tkl-graywood-v4-switch-kablos",
+    "title": "Aula F75 Mekanik RGB TKL GrayWood V4 Switch Kablosuz Makrolu Hot Swap Türkçe Q Klavye Siyah",
+    "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
+    "status": "posted",
+    "ts": 1796015268.928844
   }
 ]
