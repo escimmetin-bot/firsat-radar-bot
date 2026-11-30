@@ -1,10 +1,150 @@
 {
+  "B0CQPFR2TT": {
+    "title": "Tutku-0125 Erkek Termal Tek Alt Siyah",
+    "min_price": 225.9,
+    "max_price": 225.9,
+    "last_price": 225.9,
+    "ts": 1796073544.9
+  },
+  "B0FVM5SLX9": {
+    "title": "KAFT Unisex Postacı - Dik Çanta (Methone)",
+    "min_price": 2632.0,
+    "max_price": 2632.0,
+    "last_price": 2632.0,
+    "ts": 1796073541.8
+  },
+  "B0FZBHW15X": {
+    "title": "Ravla Naturel Sızma Zeytinyağı - Sofralık 5L",
+    "min_price": 2300.0,
+    "max_price": 3120.0,
+    "last_price": 2300.0,
+    "ts": 1796073538.8
+  },
   "B0H72DJLKT": {
     "title": "SKG 8511 Presso Kablosuz Memory Foam Masaj Yastığı | Profesy",
     "min_price": 3999.0,
     "max_price": 3999.0,
     "last_price": 3999.0,
-    "ts": 1796069009.5
+    "ts": 1796073535.7
+  },
+  "B0HQDXZNGV": {
+    "title": "RANUD Basic Oversize Hoodie",
+    "min_price": 890.0,
+    "max_price": 890.0,
+    "last_price": 890.0,
+    "ts": 1796073532.7
+  },
+  "B0DJ129SZB": {
+    "title": "BASIL Kadını Oversize%100 Organik Pamuk Örme Uzun Kol T-Shir",
+    "min_price": 296.61,
+    "max_price": 296.61,
+    "last_price": 296.61,
+    "ts": 1796073529.7
+  },
+  "B0B5T7DG2X": {
+    "title": "ECCO Biom H4 Gore-tex Su Geçirmez Golf Ayakkabısı Kadın",
+    "min_price": 1999.0,
+    "max_price": 1999.0,
+    "last_price": 1999.0,
+    "ts": 1796073526.6
+  },
+  "B0GS36DDLB": {
+    "title": "Doldurulabilir Mini Parfüm Şişesi 5 Ml - Cep Parfüm Şişesi",
+    "min_price": 61.0,
+    "max_price": 61.0,
+    "last_price": 61.0,
+    "ts": 1796073520.7
+  },
+  "B0G13P358F": {
+    "title": "JACK & JONES",
+    "min_price": 589.0,
+    "max_price": 589.0,
+    "last_price": 589.0,
+    "ts": 1796073520.6
+  },
+  "B0FT1GP59D": {
+    "title": "Unisex Kontrast Dikişli Bere (Bonoca)",
+    "min_price": 704.88,
+    "max_price": 704.88,
+    "last_price": 704.88,
+    "ts": 1796073520.6
+  },
+  "B0HH1T53L4": {
+    "title": "Erkek 5'li Pamuklu Patik Çorap F3180AXNS",
+    "min_price": 90.0,
+    "max_price": 90.0,
+    "last_price": 90.0,
+    "ts": 1796073520.4
+  },
+  "B09X6PGN1M": {
+    "title": "Tefal Festive Manual Rondo - Mor - 500 ml",
+    "min_price": 699.0,
+    "max_price": 699.0,
+    "last_price": 699.0,
+    "ts": 1796073517.5
+  },
+  "B0HS4MTQGZ": {
+    "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg Monitör Stan",
+    "min_price": 999.0,
+    "max_price": 999.0,
+    "last_price": 999.0,
+    "ts": 1796073514.4
+  },
+  "B0C4P9MWH8": {
+    "title": "Head & Shoulders Derinlemesine Temizlik Şampuan Yoğun Ferahl",
+    "min_price": 143.9,
+    "max_price": 143.9,
+    "last_price": 143.9,
+    "ts": 1796073511.3
+  },
+  "6259316550": {
+    "title": "Amazon market mutfak Ürünü",
+    "min_price": 171.0,
+    "max_price": 171.0,
+    "last_price": 171.0,
+    "ts": 1796073511.2
+  },
+  "6051984445": {
+    "title": "Gece Yarısı Treni",
+    "min_price": 199.99,
+    "max_price": 199.99,
+    "last_price": 199.99,
+    "ts": 1796073510.1
+  },
+  "B0D8ZVSLTK": {
+    "title": "SKG H5 Mini Taşınabilir Omuz ve Boyun Masaj Aleti, Shiatsu Y",
+    "min_price": 2499.0,
+    "max_price": 2499.0,
+    "last_price": 2499.0,
+    "ts": 1796073508.4
+  },
+  "B07NJN63N8": {
+    "title": "NESCAFÉ Mocha Çikolatalı ve Köpüklü Çözünebilir Kahve Karışı",
+    "min_price": 228.0,
+    "max_price": 228.0,
+    "last_price": 228.0,
+    "ts": 1796073505.7
+  },
+  "B0BQ7FDXBD": {
+    "title": "Columbia Erkek Fast Trek Ii Tam Fermuarlı Polar ceket",
+    "min_price": 4143.75,
+    "max_price": 4143.75,
+    "last_price": 4143.75,
+    "ts": 1796073500.0
+  },
+  "B0FVMBZHQ2": {
+    "title": "Amazon tişört pantolon giyim Ürünü",
+    "min_price": 744.48,
+    "max_price": 744.48,
+    "last_price": 744.48,
+    "ts": 1796073500.0
+  },
+  "B0GJ6LXF7G": {
+    "title": "Jack & Jones Şişme Mont, 12303930",
+    "min_price": 2490.0,
+    "max_price": 2490.0,
+    "last_price": 2490.0,
+    "ts": 1796073498.8
   },
   "B0H1D3JXG6": {
     "title": "Şarjlı Araç Süpürgesi Çok Fonksiyonlu, 2in1 Ev-Ofis-Araba 14",
@@ -20,40 +160,12 @@
     "last_price": 670.0,
     "ts": 1796069003.3
   },
-  "B0FZBHW15X": {
-    "title": "Ravla Naturel Sızma Zeytinyağı - Sofralık 5L",
-    "min_price": 2300.0,
-    "max_price": 3120.0,
-    "last_price": 2300.0,
-    "ts": 1796069000.2
-  },
   "B0HCCZ46C3": {
     "title": "STANLEY Fresh-to-Table Kapaklı Kase 0.47 Litre - Beyaz (Fros",
     "min_price": 1790.0,
     "max_price": 1790.0,
     "last_price": 1790.0,
     "ts": 1796068997.2
-  },
-  "B0DJ129SZB": {
-    "title": "BASIL Kadını Oversize%100 Organik Pamuk Örme Uzun Kol T-Shir",
-    "min_price": 296.61,
-    "max_price": 296.61,
-    "last_price": 296.61,
-    "ts": 1796068994.0
-  },
-  "B07NJN63N8": {
-    "title": "NESCAFÉ Mocha Çikolatalı ve Köpüklü Çözünebilir Kahve Karışı",
-    "min_price": 228.0,
-    "max_price": 228.0,
-    "last_price": 228.0,
-    "ts": 1796068990.9
-  },
-  "B0B5T7DG2X": {
-    "title": "ECCO Biom H4 Gore-tex Su Geçirmez Golf Ayakkabısı Kadın",
-    "min_price": 1999.0,
-    "max_price": 1999.0,
-    "last_price": 1999.0,
-    "ts": 1796068987.7
   },
   "B0G13C67SF": {
     "title": "Jack & Jones Dik Yakalı Şişme Mont, 12299096",
@@ -62,68 +174,12 @@
     "last_price": 2149.0,
     "ts": 1796068984.6
   },
-  "B0G13P358F": {
-    "title": "JACK & JONES",
-    "min_price": 589.0,
-    "max_price": 589.0,
-    "last_price": 589.0,
-    "ts": 1796068978.4
-  },
-  "B0GS36DDLB": {
-    "title": "Doldurulabilir Mini Parfüm Şişesi 5 Ml - Cep Parfüm Şişesi",
-    "min_price": 61.0,
-    "max_price": 61.0,
-    "last_price": 61.0,
-    "ts": 1796068978.4
-  },
   "B0BXXLNCKZ": {
     "title": "Extreme Fonksiyonel Siyah Termal İpli Boyunluk/Bandana/Bere",
     "min_price": 119.92,
     "max_price": 119.92,
     "last_price": 119.92,
     "ts": 1796068978.4
-  },
-  "B0FT1GP59D": {
-    "title": "Unisex Kontrast Dikişli Bere (Bonoca)",
-    "min_price": 704.88,
-    "max_price": 704.88,
-    "last_price": 704.88,
-    "ts": 1796068978.3
-  },
-  "B0CQPFR2TT": {
-    "title": "0125 Erkek Termal Tek Alt Siyah",
-    "min_price": 225.9,
-    "max_price": 225.9,
-    "last_price": 225.9,
-    "ts": 1796068978.2
-  },
-  "B0HH1T53L4": {
-    "title": "Erkek 5'li Pamuklu Patik Çorap F3180AXNS",
-    "min_price": 90.0,
-    "max_price": 90.0,
-    "last_price": 90.0,
-    "ts": 1796068978.2
-  },
-  "B0HS4MTQGZ": {
-    "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg Monitör Stan",
-    "min_price": 999.0,
-    "max_price": 999.0,
-    "last_price": 999.0,
-    "ts": 1796068972.0
-  },
-  "6259316550": {
-    "title": "Amazon market mutfak Ürünü",
-    "min_price": 171.0,
-    "max_price": 171.0,
-    "last_price": 171.0,
-    "ts": 1796068968.6
-  },
-  "B0C4P9MWH8": {
-    "title": "Head & Shoulders Derinlemesine Temizlik Şampuan Yoğun Ferahl",
-    "min_price": 143.9,
-    "max_price": 143.9,
-    "last_price": 143.9,
-    "ts": 1796068968.6
   },
   "B07L7R6BLJ": {
     "title": "Kalan süre: 57:10",
@@ -138,20 +194,6 @@
     "max_price": 179.54,
     "last_price": 179.54,
     "ts": 1796068968.5
-  },
-  "6051984445": {
-    "title": "Gece Yarısı Treni",
-    "min_price": 199.99,
-    "max_price": 199.99,
-    "last_price": 199.99,
-    "ts": 1796068966.8
-  },
-  "B0D8ZVSLTK": {
-    "title": "SKG H5 Mini Taşınabilir Omuz ve Boyun Masaj Aleti, Shiatsu Y",
-    "min_price": 2499.0,
-    "max_price": 2499.0,
-    "last_price": 2499.0,
-    "ts": 1796068964.8
   },
   "B07BQW1TH7": {
     "title": "Bepanthol Baby Pişik Önleyici Merhem 100 gr",
@@ -229,13 +271,6 @@
     "max_price": 2490.0,
     "last_price": 2490.0,
     "ts": 1796068952.4
-  },
-  "B09X6PGN1M": {
-    "title": "Tefal Festive Manual Rondo - Mor - 500 ml",
-    "min_price": 699.0,
-    "max_price": 699.0,
-    "last_price": 699.0,
-    "ts": 1796068950.4
   },
   "B0CX91612Y": {
     "title": "Louisiana Polo 3'lü Valiz Seti 4 Teker Kumaş Valiz 1081 (Ant",
@@ -488,20 +523,6 @@
     "max_price": 4355.01,
     "last_price": 4355.01,
     "ts": 1796053189.6
-  },
-  "B0GJ6LXF7G": {
-    "title": "Jack & Jones Şişme Mont, 12303930",
-    "min_price": 2490.0,
-    "max_price": 2490.0,
-    "last_price": 2490.0,
-    "ts": 1796053188.3
-  },
-  "B0FVM5SLX9": {
-    "title": "KAFT Unisex Postacı - Dik Çanta (Methone)",
-    "min_price": 2632.0,
-    "max_price": 2632.0,
-    "last_price": 2632.0,
-    "ts": 1796053179.5
   },
   "B0DK9FTWRZ": {
     "title": "Gezer Erkek Kışlık Eva Içi Peluşlu Sessiz Taban Ev Bahçe Ter",
@@ -1173,13 +1194,6 @@
     "min_price": 1800.92,
     "max_price": 1800.92,
     "last_price": 1800.92,
-    "ts": 1795947648.9
-  },
-  "B0HQDXZNGV": {
-    "title": "RANUD Basic Oversize Hoodie | OEKO-TEX® Sertifikalı Kumaş",
-    "min_price": 890.0,
-    "max_price": 890.0,
-    "last_price": 890.0,
     "ts": 1795947648.9
   },
   "B0HN4XMCBT": {
@@ -10484,19 +10498,5 @@
     "max_price": 811.72,
     "last_price": 811.72,
     "ts": 1795197077.9
-  },
-  "B09KZVCVL7": {
-    "title": "Bialetti - Venus: 4 Cups Ocak Üstü Espresso Pişirici - 170ml",
-    "min_price": 2237.23,
-    "max_price": 2237.23,
-    "last_price": 2237.23,
-    "ts": 1795197075.8
-  },
-  "B0F28PF41T": {
-    "title": "Urban Care Biotin & Keratin Dökülme Karşıtı ve Sağlıklı Uzam",
-    "min_price": 99.0,
-    "max_price": 99.0,
-    "last_price": 99.0,
-    "ts": 1795193522.0
   }
 }

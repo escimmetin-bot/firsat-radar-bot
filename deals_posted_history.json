@@ -1,12 +1,5 @@
 [
   {
-    "slug": "eau-thermale-avene-yat-t-r-c-rahatlat-c-ve-ferahla",
-    "title": "EAU THERMALE AVENE Yatıştırıcı, Rahatlatıcı Ve Ferahlatıcı Termal Su 150 ML",
-    "category": "GÜNÜN FIRSATI",
-    "status": "posted",
-    "ts": 1794755480.1410878
-  },
-  {
     "slug": "varta-power-on-demand-power-bank-20-000-mah-mobil-",
     "title": "VARTA Power on Demand Power Bank 20.000 mAh",
     "category": "GÜNÜN FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MARKET & KAHVE FIRSATI",
     "status": "posted",
     "ts": 1796069033.3061004
+  },
+  {
+    "slug": "ecco-biom-h4-gore-tex-su-ge-irmez-golf-ayakkab-s-k",
+    "title": "ECCO Biom H4 Gore-tex Su Geçirmez Golf Ayakkabısı Kadın",
+    "category": "MODA & GİYİM FIRSATI",
+    "status": "posted",
+    "ts": 1796073573.098366
   }
 ]
