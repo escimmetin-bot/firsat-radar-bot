@@ -1,31 +1,290 @@
 {
-  "B0FNWW56CV": {
-    "title": "Home Wave 6'lı Gri Pötikare Bavul İçi Düzenleyici Set",
-    "min_price": 352.0,
-    "max_price": 352.0,
-    "last_price": 352.0,
-    "ts": 1796065205.0
-  },
-  "6259316550": {
-    "title": "Büyüdüm Ben!",
-    "min_price": 171.0,
-    "max_price": 171.0,
-    "last_price": 171.0,
-    "ts": 1796065201.9
+  "B0H72DJLKT": {
+    "title": "SKG 8511 Presso Kablosuz Memory Foam Masaj Yastığı | Profesy",
+    "min_price": 3999.0,
+    "max_price": 3999.0,
+    "last_price": 3999.0,
+    "ts": 1796069009.5
   },
   "B0H1D3JXG6": {
     "title": "Şarjlı Araç Süpürgesi Çok Fonksiyonlu, 2in1 Ev-Ofis-Araba 14",
     "min_price": 999.0,
     "max_price": 999.0,
     "last_price": 999.0,
-    "ts": 1796065198.8
+    "ts": 1796069006.4
+  },
+  "B0DPN4Y57N": {
+    "title": "Züber Peanutzilla Kakaolu Fıstık Kreması X 3 Adet",
+    "min_price": 670.0,
+    "max_price": 679.78,
+    "last_price": 670.0,
+    "ts": 1796069003.3
+  },
+  "B0FZBHW15X": {
+    "title": "Ravla Naturel Sızma Zeytinyağı - Sofralık 5L",
+    "min_price": 2300.0,
+    "max_price": 3120.0,
+    "last_price": 2300.0,
+    "ts": 1796069000.2
+  },
+  "B0HCCZ46C3": {
+    "title": "STANLEY Fresh-to-Table Kapaklı Kase 0.47 Litre - Beyaz (Fros",
+    "min_price": 1790.0,
+    "max_price": 1790.0,
+    "last_price": 1790.0,
+    "ts": 1796068997.2
+  },
+  "B0DJ129SZB": {
+    "title": "BASIL Kadını Oversize%100 Organik Pamuk Örme Uzun Kol T-Shir",
+    "min_price": 296.61,
+    "max_price": 296.61,
+    "last_price": 296.61,
+    "ts": 1796068994.0
+  },
+  "B07NJN63N8": {
+    "title": "NESCAFÉ Mocha Çikolatalı ve Köpüklü Çözünebilir Kahve Karışı",
+    "min_price": 228.0,
+    "max_price": 228.0,
+    "last_price": 228.0,
+    "ts": 1796068990.9
+  },
+  "B0B5T7DG2X": {
+    "title": "ECCO Biom H4 Gore-tex Su Geçirmez Golf Ayakkabısı Kadın",
+    "min_price": 1999.0,
+    "max_price": 1999.0,
+    "last_price": 1999.0,
+    "ts": 1796068987.7
+  },
+  "B0G13C67SF": {
+    "title": "Jack & Jones Dik Yakalı Şişme Mont, 12299096",
+    "min_price": 2149.0,
+    "max_price": 2149.0,
+    "last_price": 2149.0,
+    "ts": 1796068984.6
+  },
+  "B0G13P358F": {
+    "title": "JACK & JONES",
+    "min_price": 589.0,
+    "max_price": 589.0,
+    "last_price": 589.0,
+    "ts": 1796068978.4
+  },
+  "B0GS36DDLB": {
+    "title": "Doldurulabilir Mini Parfüm Şişesi 5 Ml - Cep Parfüm Şişesi",
+    "min_price": 61.0,
+    "max_price": 61.0,
+    "last_price": 61.0,
+    "ts": 1796068978.4
+  },
+  "B0BXXLNCKZ": {
+    "title": "Extreme Fonksiyonel Siyah Termal İpli Boyunluk/Bandana/Bere",
+    "min_price": 119.92,
+    "max_price": 119.92,
+    "last_price": 119.92,
+    "ts": 1796068978.4
   },
   "B0FT1GP59D": {
-    "title": "KAFT Unisex Kontrast Dikişli Bere (Bonoca)",
+    "title": "Unisex Kontrast Dikişli Bere (Bonoca)",
     "min_price": 704.88,
     "max_price": 704.88,
     "last_price": 704.88,
-    "ts": 1796065195.8
+    "ts": 1796068978.3
+  },
+  "B0CQPFR2TT": {
+    "title": "0125 Erkek Termal Tek Alt Siyah",
+    "min_price": 225.9,
+    "max_price": 225.9,
+    "last_price": 225.9,
+    "ts": 1796068978.2
+  },
+  "B0HH1T53L4": {
+    "title": "Erkek 5'li Pamuklu Patik Çorap F3180AXNS",
+    "min_price": 90.0,
+    "max_price": 90.0,
+    "last_price": 90.0,
+    "ts": 1796068978.2
+  },
+  "B0HS4MTQGZ": {
+    "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg Monitör Stan",
+    "min_price": 999.0,
+    "max_price": 999.0,
+    "last_price": 999.0,
+    "ts": 1796068972.0
+  },
+  "6259316550": {
+    "title": "Amazon market mutfak Ürünü",
+    "min_price": 171.0,
+    "max_price": 171.0,
+    "last_price": 171.0,
+    "ts": 1796068968.6
+  },
+  "B0C4P9MWH8": {
+    "title": "Head & Shoulders Derinlemesine Temizlik Şampuan Yoğun Ferahl",
+    "min_price": 143.9,
+    "max_price": 143.9,
+    "last_price": 143.9,
+    "ts": 1796068968.6
+  },
+  "B07L7R6BLJ": {
+    "title": "Kalan süre: 57:10",
+    "min_price": 113.5,
+    "max_price": 113.5,
+    "last_price": 113.5,
+    "ts": 1796068968.6
+  },
+  "6051983643": {
+    "title": "Geri Verilen Kız",
+    "min_price": 179.54,
+    "max_price": 179.54,
+    "last_price": 179.54,
+    "ts": 1796068968.5
+  },
+  "6051984445": {
+    "title": "Gece Yarısı Treni",
+    "min_price": 199.99,
+    "max_price": 199.99,
+    "last_price": 199.99,
+    "ts": 1796068966.8
+  },
+  "B0D8ZVSLTK": {
+    "title": "SKG H5 Mini Taşınabilir Omuz ve Boyun Masaj Aleti, Shiatsu Y",
+    "min_price": 2499.0,
+    "max_price": 2499.0,
+    "last_price": 2499.0,
+    "ts": 1796068964.8
+  },
+  "B07BQW1TH7": {
+    "title": "Bepanthol Baby Pişik Önleyici Merhem 100 gr",
+    "min_price": 329.0,
+    "max_price": 329.0,
+    "last_price": 329.0,
+    "ts": 1796068964.7
+  },
+  "B0FBS49N91": {
+    "title": "Kalan süre: 52:18",
+    "min_price": 1015.0,
+    "max_price": 1015.0,
+    "last_price": 1015.0,
+    "ts": 1796068961.4
+  },
+  "B07QGQ1HYG": {
+    "title": "Kalan süre: 52:19",
+    "min_price": 689.0,
+    "max_price": 689.0,
+    "last_price": 689.0,
+    "ts": 1796068961.2
+  },
+  "B0GXFQGZ99": {
+    "title": "Kalan süre: 52:19",
+    "min_price": 375.0,
+    "max_price": 375.0,
+    "last_price": 375.0,
+    "ts": 1796068961.2
+  },
+  "B01N0GNXU2": {
+    "title": "Kalan süre: 52:20",
+    "min_price": 1599.0,
+    "max_price": 1599.0,
+    "last_price": 1599.0,
+    "ts": 1796068959.8
+  },
+  "B0GYDV4T25": {
+    "title": "Kalan süre: 52:20",
+    "min_price": 1199.0,
+    "max_price": 1199.0,
+    "last_price": 1199.0,
+    "ts": 1796068959.7
+  },
+  "B0DHGWJQVW": {
+    "title": "adidas Duramo Speed 2 Erkek Koşu Ayakkabısı",
+    "min_price": 2555.0,
+    "max_price": 2555.0,
+    "last_price": 2555.0,
+    "ts": 1796068957.5
+  },
+  "B0HQTZHCQ8": {
+    "title": "Adidas TERREX HIKSTER LT Erkek Outdoor Ayakkabısı KJ3087 Lac",
+    "min_price": 3048.43,
+    "max_price": 3048.43,
+    "last_price": 3048.43,
+    "ts": 1796068957.4
+  },
+  "B0G5FM6CM5": {
+    "title": "Kalan süre: 52:26",
+    "min_price": 3534.99,
+    "max_price": 3534.99,
+    "last_price": 3534.99,
+    "ts": 1796068954.0
+  },
+  "B082PHYX6D": {
+    "title": "Kalan süre: 52:26",
+    "min_price": 4199.7,
+    "max_price": 4199.7,
+    "last_price": 4199.7,
+    "ts": 1796068953.9
+  },
+  "B0GJ69CZMZ": {
+    "title": "Jack & Jones Şişme Mont, 12303930",
+    "min_price": 2490.0,
+    "max_price": 2490.0,
+    "last_price": 2490.0,
+    "ts": 1796068952.4
+  },
+  "B09X6PGN1M": {
+    "title": "Tefal Festive Manual Rondo - Mor - 500 ml",
+    "min_price": 699.0,
+    "max_price": 699.0,
+    "last_price": 699.0,
+    "ts": 1796068950.4
+  },
+  "B0CX91612Y": {
+    "title": "Louisiana Polo 3'lü Valiz Seti 4 Teker Kumaş Valiz 1081 (Ant",
+    "min_price": 3329.99,
+    "max_price": 3329.99,
+    "last_price": 3329.99,
+    "ts": 1796068943.2
+  },
+  "B09QM62V5K": {
+    "title": "VASAGLE Çamaşır Sepeti, 3 Bölmeli Çamaşır Sepeti, Çıkarılabi",
+    "min_price": 3469.0,
+    "max_price": 3469.0,
+    "last_price": 3469.0,
+    "ts": 1796068943.2
+  },
+  "B08QDRNCV4": {
+    "title": "Ugreen, MFi Lisanslı USB-A & Lightning Örgülü Data ve Şarj K",
+    "min_price": 782.99,
+    "max_price": 782.99,
+    "last_price": 782.99,
+    "ts": 1796068943.0
+  },
+  "B0B3XBGBXY": {
+    "title": "UGREEN Uzun Manyetik Araç İçi Telefon Tutucu, Siyah",
+    "min_price": 469.0,
+    "max_price": 469.0,
+    "last_price": 469.0,
+    "ts": 1796068943.0
+  },
+  "B0FNWW56CV": {
+    "title": "Home Wave 6'lı Gri Pötikare Bavul İçi Düzenleyici Set",
+    "min_price": 352.0,
+    "max_price": 352.0,
+    "last_price": 352.0,
+    "ts": 1796068942.9
+  },
+  "B0CZ9XXWC1": {
+    "title": "PAPILLOW Luxury Aloe Vera Yastık 50x70 Aloe Veralı Yastık (S",
+    "min_price": 1434.51,
+    "max_price": 1832.6,
+    "last_price": 1434.51,
+    "ts": 1796068942.9
+  },
+  "B09S3ST9V7": {
+    "title": "Sylvanian Families Kırmızı Çatılı Başlangıç Evi",
+    "min_price": 1699.0,
+    "max_price": 1699.0,
+    "last_price": 1699.0,
+    "ts": 1796068942.8
   },
   "B0B46PK8LD": {
     "title": "Baseus Crystal Shine USB-A - Type-C Hızlı Şarj Veri Kablosu ",
@@ -40,111 +299,6 @@
     "max_price": 1299.0,
     "last_price": 1299.0,
     "ts": 1796065189.7
-  },
-  "B0DJ129SZB": {
-    "title": "BASIL Kadını Oversize%100 Organik Pamuk Örme Uzun Kol T-Shir",
-    "min_price": 296.61,
-    "max_price": 296.61,
-    "last_price": 296.61,
-    "ts": 1796065186.5
-  },
-  "B0DPN4Y57N": {
-    "title": "Züber Peanutzilla Kakaolu Fıstık Kreması X 3 Adet",
-    "min_price": 670.0,
-    "max_price": 679.78,
-    "last_price": 670.0,
-    "ts": 1796065183.6
-  },
-  "B0FZBHW15X": {
-    "title": "Ravla Naturel Sızma Zeytinyağı - Sofralık 5L",
-    "min_price": 2300.0,
-    "max_price": 3120.0,
-    "last_price": 2300.0,
-    "ts": 1796065180.4
-  },
-  "B0HCCZ46C3": {
-    "title": "STANLEY Fresh-to-Table Kapaklı Kase 0.47 Litre - Beyaz (Fros",
-    "min_price": 1790.0,
-    "max_price": 1790.0,
-    "last_price": 1790.0,
-    "ts": 1796065177.5
-  },
-  "B0G13P358F": {
-    "title": "JACK & JONES",
-    "min_price": 589.0,
-    "max_price": 589.0,
-    "last_price": 589.0,
-    "ts": 1796065171.5
-  },
-  "B0GS36DDLB": {
-    "title": "Doldurulabilir Mini Parfüm Şişesi 5 Ml - Cep Parfüm Şişesi",
-    "min_price": 61.0,
-    "max_price": 61.0,
-    "last_price": 61.0,
-    "ts": 1796065171.5
-  },
-  "B0BXXLNCKZ": {
-    "title": "Amazon’un Seçimi",
-    "min_price": 119.92,
-    "max_price": 119.92,
-    "last_price": 119.92,
-    "ts": 1796065171.5
-  },
-  "B0CQPFR2TT": {
-    "title": "0125 Erkek Termal Tek Alt Siyah",
-    "min_price": 225.9,
-    "max_price": 225.9,
-    "last_price": 225.9,
-    "ts": 1796065171.4
-  },
-  "B0HH1T53L4": {
-    "title": "Erkek 5'li Pamuklu Patik Çorap F3180AXNS",
-    "min_price": 90.0,
-    "max_price": 90.0,
-    "last_price": 90.0,
-    "ts": 1796065171.4
-  },
-  "B0HS4MTQGZ": {
-    "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg Monitör Stan",
-    "min_price": 999.0,
-    "max_price": 999.0,
-    "last_price": 999.0,
-    "ts": 1796065165.4
-  },
-  "B0C4P9MWH8": {
-    "title": "Head & Shoulders Derinlemesine Temizlik Şampuan Yoğun Ferahl",
-    "min_price": 143.9,
-    "max_price": 143.9,
-    "last_price": 143.9,
-    "ts": 1796065162.3
-  },
-  "6051983643": {
-    "title": "Geri Verilen Kız",
-    "min_price": 179.54,
-    "max_price": 179.54,
-    "last_price": 179.54,
-    "ts": 1796065162.2
-  },
-  "6051984445": {
-    "title": "Gece Yarısı Treni",
-    "min_price": 199.99,
-    "max_price": 199.99,
-    "last_price": 199.99,
-    "ts": 1796065162.2
-  },
-  "B07L7R6BLJ": {
-    "title": "Kalan süre: 02:00:36",
-    "min_price": 113.5,
-    "max_price": 113.5,
-    "last_price": 113.5,
-    "ts": 1796065162.2
-  },
-  "B0D8ZVSLTK": {
-    "title": "SKG H5 Mini Taşınabilir Omuz ve Boyun Masaj Aleti, Shiatsu Y",
-    "min_price": 2499.0,
-    "max_price": 2499.0,
-    "last_price": 2499.0,
-    "ts": 1796065159.3
   },
   "B09NC8NLZM": {
     "title": "Kalan süre: 01:55:43",
@@ -167,20 +321,6 @@
     "last_price": 1299.9,
     "ts": 1796065156.5
   },
-  "B07QGQ1HYG": {
-    "title": "Kalan süre: 01:55:43",
-    "min_price": 689.0,
-    "max_price": 689.0,
-    "last_price": 689.0,
-    "ts": 1796065156.4
-  },
-  "B0GXFQGZ99": {
-    "title": "Kalan süre: 01:55:43",
-    "min_price": 375.0,
-    "max_price": 375.0,
-    "last_price": 375.0,
-    "ts": 1796065156.4
-  },
   "B07D8PDXNG": {
     "title": "Kalan süre: 01:55:44",
     "min_price": 1599.0,
@@ -188,82 +328,12 @@
     "last_price": 1599.0,
     "ts": 1796065155.2
   },
-  "B0GYDV4T25": {
-    "title": "Kalan süre: 01:55:45",
-    "min_price": 1199.0,
-    "max_price": 1199.0,
-    "last_price": 1199.0,
-    "ts": 1796065155.1
-  },
   "B0HQV73CDP": {
     "title": "Adidas TERREX HIKSTER LT Erkek Outdoor Ayakkabısı KJ3087 Lac",
     "min_price": 3048.43,
     "max_price": 3048.43,
     "last_price": 3048.43,
     "ts": 1796065153.5
-  },
-  "B0DHGWJQVW": {
-    "title": "adidas Duramo Speed 2 Erkek Koşu Ayakkabısı",
-    "min_price": 2555.0,
-    "max_price": 2555.0,
-    "last_price": 2555.0,
-    "ts": 1796065153.4
-  },
-  "B0GJ69CZMZ": {
-    "title": "Jack & Jones Şişme Mont, 12303930",
-    "min_price": 2490.0,
-    "max_price": 2490.0,
-    "last_price": 2490.0,
-    "ts": 1796065149.4
-  },
-  "B09X6PGN1M": {
-    "title": "Tefal Festive Manual Rondo - Mor - 500 ml",
-    "min_price": 699.0,
-    "max_price": 699.0,
-    "last_price": 699.0,
-    "ts": 1796065147.7
-  },
-  "B0CX91612Y": {
-    "title": "Louisiana Polo 3'lü Valiz Seti 4 Teker Kumaş Valiz 1081 (Ant",
-    "min_price": 3329.99,
-    "max_price": 3329.99,
-    "last_price": 3329.99,
-    "ts": 1796065141.3
-  },
-  "B09QM62V5K": {
-    "title": "VASAGLE Çamaşır Sepeti, 3 Bölmeli Çamaşır Sepeti, Çıkarılabi",
-    "min_price": 3469.0,
-    "max_price": 3469.0,
-    "last_price": 3469.0,
-    "ts": 1796065141.3
-  },
-  "B08QDRNCV4": {
-    "title": "Ugreen, MFi Lisanslı USB-A & Lightning Örgülü Data ve Şarj K",
-    "min_price": 782.99,
-    "max_price": 782.99,
-    "last_price": 782.99,
-    "ts": 1796065141.1
-  },
-  "B0B3XBGBXY": {
-    "title": "UGREEN Uzun Manyetik Araç İçi Telefon Tutucu, Siyah",
-    "min_price": 469.0,
-    "max_price": 469.0,
-    "last_price": 469.0,
-    "ts": 1796065141.0
-  },
-  "B0CZ9XXWC1": {
-    "title": "PAPILLOW Luxury Aloe Vera Yastık 50x70 Aloe Veralı Yastık (S",
-    "min_price": 1434.51,
-    "max_price": 1832.6,
-    "last_price": 1434.51,
-    "ts": 1796065140.9
-  },
-  "B09S3ST9V7": {
-    "title": "Sylvanian Families Kırmızı Çatılı Başlangıç Evi",
-    "min_price": 1699.0,
-    "max_price": 1699.0,
-    "last_price": 1699.0,
-    "ts": 1796065140.9
   },
   "B0DCN56KR7": {
     "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Aras",
@@ -279,13 +349,6 @@
     "last_price": 3799.0,
     "ts": 1796061514.2
   },
-  "B07BQW1TH7": {
-    "title": "Bepanthol Baby Pişik Önleyici Merhem 100 gr",
-    "min_price": 329.0,
-    "max_price": 329.0,
-    "last_price": 329.0,
-    "ts": 1796061468.6
-  },
   "B0HLSB82FQ": {
     "title": "Kalan süre: 02:57:15",
     "min_price": 529.78,
@@ -299,13 +362,6 @@
     "max_price": 1049.93,
     "last_price": 1049.93,
     "ts": 1796061465.3
-  },
-  "B01N0GNXU2": {
-    "title": "Kalan süre: 02:57:16",
-    "min_price": 1599.0,
-    "max_price": 1599.0,
-    "last_price": 1599.0,
-    "ts": 1796061463.8
   },
   "B0HQV92935": {
     "title": "Adidas TERREX HIKSTER LT Erkek Outdoor Ayakkabısı KJ3087 Lac",
@@ -390,13 +446,6 @@
     "max_price": 529.78,
     "last_price": 529.78,
     "ts": 1796057692.0
-  },
-  "B0FBS49N91": {
-    "title": "Kalan süre: 04:00:08",
-    "min_price": 1015.0,
-    "max_price": 1015.0,
-    "last_price": 1015.0,
-    "ts": 1796057691.9
   },
   "B0HLS7K1RG": {
     "title": "Kalan süre: 04:00:08",
@@ -3309,13 +3358,6 @@
     "max_price": 1439.9,
     "last_price": 1439.9,
     "ts": 1795809052.6
-  },
-  "B0H72DJLKT": {
-    "title": "SKG 8511 Presso Kablosuz Memory Foam Masaj Yastığı | Profesy",
-    "min_price": 3999.0,
-    "max_price": 3999.0,
-    "last_price": 3999.0,
-    "ts": 1795809052.5
   },
   "B08556XV39": {
     "title": "Bialetti - Venus: 4 Cups Ocak Üstü Espresso Pişirici - 170ml",
@@ -10456,47 +10498,5 @@
     "max_price": 99.0,
     "last_price": 99.0,
     "ts": 1795193522.0
-  },
-  "B0CS6GXNYD": {
-    "title": "Nescafe, Mocha Çikolatalı Ve Köpüklü Çözünebilir Kahve Karış",
-    "min_price": 98.9,
-    "max_price": 98.9,
-    "last_price": 98.9,
-    "ts": 1795193521.9
-  },
-  "B0H98RTBQ1": {
-    "title": "PUMA Park Lifestyle II Mesh Spor AyakkabıUnisex Yetişkin",
-    "min_price": 2784.43,
-    "max_price": 2784.43,
-    "last_price": 2784.43,
-    "ts": 1795193508.0
-  },
-  "B0FVMFLGXR": {
-    "title": "Amazon tişört pantolon giyim Ürünü",
-    "min_price": 752.0,
-    "max_price": 752.0,
-    "last_price": 752.0,
-    "ts": 1795193503.1
-  },
-  "B0HJ5GT5N8": {
-    "title": "Anthony Jackson Erkek Doubleface Oversize Kesim Baggy Eşofma",
-    "min_price": 860.92,
-    "max_price": 860.92,
-    "last_price": 860.92,
-    "ts": 1795193503.0
-  },
-  "B0HLVX9D6T": {
-    "title": "Kadın Açık Lacivert Bisiklet Yaka Sweatshirt 50328990 VR059",
-    "min_price": 1189.98,
-    "max_price": 1189.98,
-    "last_price": 1189.98,
-    "ts": 1795189807.9
-  },
-  "B0H6BMSHDK": {
-    "title": "Skechers 150370TK GYLB Spor Ayakkabı, Gri",
-    "min_price": 2799.6,
-    "max_price": 2799.6,
-    "last_price": 2799.6,
-    "ts": 1795189801.3
   }
 }
