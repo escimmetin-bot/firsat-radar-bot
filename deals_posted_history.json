@@ -1,12 +1,5 @@
 [
   {
-    "slug": "aptamil-4-prebiyotikli-ocuk-devam-s-t-1200-gr",
-    "title": "Aptamil 4 Prebiyotikli Çocuk Devam Sütü 1200 Gr",
-    "category": "MUTFAK & EV FIRSATI",
-    "status": "posted",
-    "ts": 1794688205.0538833
-  },
-  {
     "slug": "finish-bula-k-makinesi-parlat-c-kurtucu-limon-800m",
     "title": "Finish Bulaşık Makinesi Parlatıcı & Kurtucu, Limon, 800ml + Tuz, 2x1500gr",
     "category": "MARKET & TEMİZLİK FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MODA & GİYİM FIRSATI",
     "status": "posted",
     "ts": 1796033549.7259989
+  },
+  {
+    "slug": "geri-verilen-k-z",
+    "title": "Geri Verilen Kız",
+    "category": "GÜNÜN FIRSATI",
+    "status": "posted",
+    "ts": 1796043636.7157834
   }
 ]
