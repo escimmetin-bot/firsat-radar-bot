@@ -1,12 +1,5 @@
 [
   {
-    "slug": "karaca-damla-2-li-kesme-tahtas",
-    "title": "Karaca Damla 2'li Kesme Tahtası",
-    "category": "MUTFAK & EV FIRSATI",
-    "status": "posted",
-    "ts": 1794774687.694707
-  },
-  {
     "slug": "jacobs-monarch-filtre-kahve-250-g-x-12-adet",
     "title": "Jacobs Monarch Filtre Kahve 250 g x 12 Adet",
     "category": "MARKET & KAHVE FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
     "status": "posted",
     "ts": 1796131947.749686
+  },
+  {
+    "slug": "bosch-professional-bosch-profesyonel-ayarl-pense-2",
+    "title": "Bosch Professional, Bosch Profesyonel Ayarlı Pense 250mm (1X Pense 250mm), 1600A02W3R, Mavi",
+    "category": "MODA & GİYİM FIRSATI",
+    "status": "posted",
+    "ts": 1796140917.8606627
   }
 ]
