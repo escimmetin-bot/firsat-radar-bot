@@ -1,12 +1,5 @@
 [
   {
-    "slug": "julius-meinl-jubilaeum-500-g-ekirdek-kahve",
-    "title": "Julius Meinl Jubilaeum 500 g Çekirdek Kahve",
-    "category": "MARKET & KAHVE FIRSATI",
-    "status": "posted",
-    "ts": 1794762589.921783
-  },
-  {
     "slug": "grigros-kad-n-esnek-kuma-l-v-cuda-oturan-slim-fit-",
     "title": "GRIGROS Kadın Esnek Kumaşlı Vücuda Oturan Slim Fit Uzun Kollu T-Shirt",
     "category": "MODA & GİYİM FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "KİŞİSEL BAKIM FIRSATI",
     "status": "posted",
     "ts": 1796105039.0610251
+  },
+  {
+    "slug": "unisex-kontrast-diki-li-bere-bonoca",
+    "title": "KAFT Unisex Kontrast Dikişli Bere (Bonoca)",
+    "category": "GÜNÜN FIRSATI",
+    "status": "posted",
+    "ts": 1796115674.3760538
   }
 ]
