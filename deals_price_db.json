@@ -1,4 +1,130 @@
 {
+  "B0HQCX554S": {
+    "title": "RANUD Basic Oversize Hoodie",
+    "min_price": 840.0,
+    "max_price": 890.0,
+    "last_price": 840.0,
+    "ts": 1796220088.5
+  },
+  "B0HP8B55KX": {
+    "title": "Ayakkabı Çekeceği Teleskopik Ayarlanabilir Kerata Sağlam ve ",
+    "min_price": 148.2,
+    "max_price": 148.2,
+    "last_price": 148.2,
+    "ts": 1796220085.5
+  },
+  "B0D543S44Q": {
+    "title": "Supra Protein Multi Kolajen + Multi Vitamin Toz Formül 5 TİP",
+    "min_price": 728.63,
+    "max_price": 728.63,
+    "last_price": 728.63,
+    "ts": 1796220082.6
+  },
+  "B0CY3P4S6X": {
+    "title": "Busstier H2O Humidifier 400ml, Ultrasonik Hava Nemlendirici ",
+    "min_price": 246.0,
+    "max_price": 246.0,
+    "last_price": 246.0,
+    "ts": 1796220079.6
+  },
+  "B0HRC8B7ZF": {
+    "title": "AEE® Peluş Kılıflı Sıcak Su Torbası 2 Litre, El Geçmeli Cepl",
+    "min_price": 300.0,
+    "max_price": 300.0,
+    "last_price": 300.0,
+    "ts": 1796220076.5
+  },
+  "B0GJ59N9YB": {
+    "title": "U.S. Polo Assn. Kadın Siyah Kazak/Triko 50314796-VR046",
+    "min_price": 1062.48,
+    "max_price": 1062.48,
+    "last_price": 1062.48,
+    "ts": 1796220073.6
+  },
+  "B0HNPYHX99": {
+    "title": "FRIENDS OF ORKA Acuka - Kuru Domatesli & Cevizli 190gr",
+    "min_price": 279.9,
+    "max_price": 279.9,
+    "last_price": 279.9,
+    "ts": 1796220070.7
+  },
+  "B0GHT3QLZ4": {
+    "title": "LOFTY Esansiyel Uçucu Yağ Seti, Lavanta Amber Pudra, Aromate",
+    "min_price": 194.65,
+    "max_price": 194.65,
+    "last_price": 194.65,
+    "ts": 1796220053.1
+  },
+  "B0C1X7KCD9": {
+    "title": "Hasata Yozgat Sultani Yeşil Mercimek 1000 g",
+    "min_price": 131.65,
+    "max_price": 131.65,
+    "last_price": 131.65,
+    "ts": 1796220050.7
+  },
+  "B0BM51QC1S": {
+    "title": "CAMPER K100855-005 Spor AyakkabıErkek",
+    "min_price": 4273.52,
+    "max_price": 4499.5,
+    "last_price": 4273.52,
+    "ts": 1796220048.3
+  },
+  "B0HJDFH7V9": {
+    "title": "TIMSHEL Full Zip Fermuarlı Sweatshirt Şardonlu OEKO-TEX® Ser",
+    "min_price": 840.0,
+    "max_price": 840.0,
+    "last_price": 840.0,
+    "ts": 1796220045.9
+  },
+  "B0HGQXF24F": {
+    "title": "TENCEL™ Modal Erkek Boxer (3'lü) | Kayın ağacı liflerinden y",
+    "min_price": 699.0,
+    "max_price": 699.0,
+    "last_price": 699.0,
+    "ts": 1796220045.9
+  },
+  "B0HM8BBB4V": {
+    "title": "AEE® Kışlık Polar Eldiven Siyah, İnce ve Esnek Polar Kumaş, ",
+    "min_price": 179.99,
+    "max_price": 179.99,
+    "last_price": 179.99,
+    "ts": 1796220045.0
+  },
+  "B0C89FHRN2": {
+    "title": "GIGABYTE ANAKART AMD AM5 MATX A620M S2H",
+    "min_price": 3800.0,
+    "max_price": 3800.0,
+    "last_price": 3800.0,
+    "ts": 1796220040.4
+  },
+  "B0C8128TJJ": {
+    "title": "Jacobs Monarch Filtre Kahve 250 g x 12 Adet",
+    "min_price": 2999.0,
+    "max_price": 2999.0,
+    "last_price": 2999.0,
+    "ts": 1796220040.3
+  },
+  "B09NJPZ14W": {
+    "title": "Bepanthol Derma Expert Yoğun Yüz Bakım Kremi 50 ml",
+    "min_price": 533.0,
+    "max_price": 533.0,
+    "last_price": 533.0,
+    "ts": 1796220040.3
+  },
+  "B0GFGMFXKK": {
+    "title": "Camper Erkek Twins K101129-002",
+    "min_price": 3893.52,
+    "max_price": 3893.52,
+    "last_price": 3893.52,
+    "ts": 1796220039.3
+  },
+  "B07BQW1TH7": {
+    "title": "Bepanthol Baby Pişik Önleyici Merhem 100 gr",
+    "min_price": 329.0,
+    "max_price": 329.0,
+    "last_price": 329.0,
+    "ts": 1796220038.3
+  },
   "B0HLSQ6PD8": {
     "title": "Orret Home 7'si 1 Arada Çok Fonksiyonlu Kamp Düdüğü, Pusula,",
     "min_price": 149.0,
@@ -12,13 +138,6 @@
     "max_price": 1049.0,
     "last_price": 1049.0,
     "ts": 1796140888.1
-  },
-  "B0HM8BBB4V": {
-    "title": "AEE® Kışlık Polar Eldiven Siyah, İnce ve Esnek Polar Kumaş, ",
-    "min_price": 179.99,
-    "max_price": 179.99,
-    "last_price": 179.99,
-    "ts": 1796140885.0
   },
   "B0D2HVW2RZ": {
     "title": "Bosch Professional, Bosch Profesyonel Ayarlı Pense 250mm (1X",
@@ -88,13 +207,6 @@
     "min_price": 3999.0,
     "max_price": 3999.0,
     "last_price": 3999.0,
-    "ts": 1796140860.6
-  },
-  "B07BQW1TH7": {
-    "title": "Kalan süre: 04:58:58",
-    "min_price": 329.0,
-    "max_price": 329.0,
-    "last_price": 329.0,
     "ts": 1796140860.6
   },
   "B0HQ4GCSJJ": {
@@ -1244,13 +1356,6 @@
     "max_price": 144.99,
     "last_price": 144.99,
     "ts": 1795988397.1
-  },
-  "B0HQCX554S": {
-    "title": "RANUD Basic Oversize Hoodie",
-    "min_price": 890.0,
-    "max_price": 890.0,
-    "last_price": 890.0,
-    "ts": 1795988384.6
   },
   "B0CV5B9B15": {
     "title": "Sensodyne 6+ Yaş Çocuk Fırçası Yumuşak",
@@ -4793,13 +4898,6 @@
     "max_price": 2555.0,
     "last_price": 2555.0,
     "ts": 1795758950.1
-  },
-  "B0BM51QC1S": {
-    "title": "CAMPER K100855-005 Spor AyakkabıErkek",
-    "min_price": 4274.52,
-    "max_price": 4499.5,
-    "last_price": 4274.52,
-    "ts": 1795758950.0
   },
   "B0FFBMWH7H": {
     "title": "Camper Erkek Drift K101097-005",
@@ -10400,103 +10498,5 @@
     "max_price": 1036.22,
     "last_price": 1036.22,
     "ts": 1795238650.8
-  },
-  "B08CXY4L36": {
-    "title": "Philips Hue Iris Siyah Akıllı Led Masa Lambası - 25.000 Saat",
-    "min_price": 3999.0,
-    "max_price": 3999.0,
-    "last_price": 3999.0,
-    "ts": 1795238646.5
-  },
-  "B0BBRRP1FT": {
-    "title": "DURU LUX PERFUMES Jasmin ve Amber Duş Jeli, 450 Mililitre",
-    "min_price": 112.0,
-    "max_price": 112.0,
-    "last_price": 112.0,
-    "ts": 1795238643.4
-  },
-  "B0BZYKT5Y9": {
-    "title": "Eti Susamlı Çubuk Kraker 56 g x 17 Adet",
-    "min_price": 174.44,
-    "max_price": 174.44,
-    "last_price": 174.44,
-    "ts": 1795210796.6
-  },
-  "B0BYT9Q4ZV": {
-    "title": "Anthony Jackson 5'li Kutu Premium Klasik Erkek Atlet ALEXAND",
-    "min_price": 665.2,
-    "max_price": 665.2,
-    "last_price": 665.2,
-    "ts": 1795210789.6
-  },
-  "B0HJ5GKVH1": {
-    "title": "Anthony Jackson Erkek Doubleface Oversize Kesim Baggy Eşofma",
-    "min_price": 860.92,
-    "max_price": 860.92,
-    "last_price": 860.92,
-    "ts": 1795210789.5
-  },
-  "B09VCVPL9H": {
-    "title": "Levi's 502 Taper Jeans Jean Pantolon Erkek",
-    "min_price": 2309.93,
-    "max_price": 2309.93,
-    "last_price": 2309.93,
-    "ts": 1795210789.5
-  },
-  "B0FZVLN716": {
-    "title": "STANLEY IceFlow™ Aerolight™ Flip Straw 2.0 16oz Pipetli Term",
-    "min_price": 1449.0,
-    "max_price": 1449.0,
-    "last_price": 1449.0,
-    "ts": 1795210786.0
-  },
-  "B01N4QV65Y": {
-    "title": "Sorel Herren Caribou Winterstiefel",
-    "min_price": 2294.15,
-    "max_price": 2294.15,
-    "last_price": 2294.15,
-    "ts": 1795207347.5
-  },
-  "B0GHFGFR6P": {
-    "title": "Amazon market mutfak Ürünü",
-    "min_price": 155.25,
-    "max_price": 155.25,
-    "last_price": 155.25,
-    "ts": 1795207341.3
-  },
-  "B0BW9L9NGF": {
-    "title": "Clear Men Scalp Pro Güçlendirici Şampuan Saç Dökülmesine ve ",
-    "min_price": 109.9,
-    "max_price": 209.9,
-    "last_price": 109.9,
-    "ts": 1795207336.5
-  },
-  "B08MVRTK8S": {
-    "title": "PEROS Pratik Renkliler 26'lı Çamaşır Kapsülü",
-    "min_price": 179.0,
-    "max_price": 179.0,
-    "last_price": 179.0,
-    "ts": 1795207334.6
-  },
-  "B0HJ8FYJ6G": {
-    "title": "Kalan süre: 17:47",
-    "min_price": 398.9,
-    "max_price": 398.9,
-    "last_price": 398.9,
-    "ts": 1795207332.3
-  },
-  "B0BYD7RLKM": {
-    "title": "Nescafe Classic Çözünebilir Kahve Ekopaket, 50 g x 12",
-    "min_price": 1275.0,
-    "max_price": 1275.0,
-    "last_price": 1275.0,
-    "ts": 1795207331.7
-  },
-  "B0919RKG13": {
-    "title": "adidas Kadın Duramo Sl Competition Koşu Ayakkabısı",
-    "min_price": 2137.41,
-    "max_price": 2137.41,
-    "last_price": 2137.41,
-    "ts": 1795207327.3
   }
 }
