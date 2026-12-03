@@ -1,4 +1,123 @@
 {
+  "B00LHUPHY6": {
+    "title": "Belkin Surgemaster 4'lü priz, yüksek gerilim korumalı (2 m k",
+    "min_price": 812.2,
+    "max_price": 812.2,
+    "last_price": 812.2,
+    "ts": 1796316366.7
+  },
+  "B0C8128TJJ": {
+    "title": "Jacobs Monarch Filtre Kahve 250 g x 12 Adet",
+    "min_price": 2999.0,
+    "max_price": 2999.0,
+    "last_price": 2999.0,
+    "ts": 1796316363.5
+  },
+  "B0GSSFRYFF": {
+    "title": "Papilla Optimum Argos Plus 26 cm Mor Kırçıl Granit Efektli Y",
+    "min_price": 376.15,
+    "max_price": 376.15,
+    "last_price": 376.15,
+    "ts": 1796316360.5
+  },
+  "B0D2KHYHWP": {
+    "title": "Puma Court Classic Clean Sneaker, 57-402223-3",
+    "min_price": 1896.0,
+    "max_price": 1896.0,
+    "last_price": 1896.0,
+    "ts": 1796316357.4
+  },
+  "B0F22XM22C": {
+    "title": "Belkin BoostCharge Kompakt Şarj Cihazı, 20 W, USB-C Güç Dağı",
+    "min_price": 403.0,
+    "max_price": 403.0,
+    "last_price": 403.0,
+    "ts": 1796316354.2
+  },
+  "B0HM86PLBK": {
+    "title": "5 yıldız üzerinden 5,0",
+    "min_price": 189.99,
+    "max_price": 189.99,
+    "last_price": 189.99,
+    "ts": 1796316347.7
+  },
+  "B0HRC8B7ZF": {
+    "title": "Kalan süre: 03:59:24",
+    "min_price": 300.0,
+    "max_price": 300.0,
+    "last_price": 300.0,
+    "ts": 1796316336.3
+  },
+  "B0C1X7KCD9": {
+    "title": "Kalan süre: 04:14:25",
+    "min_price": 131.65,
+    "max_price": 131.65,
+    "last_price": 131.65,
+    "ts": 1796316333.9
+  },
+  "B0HG1XBTLV": {
+    "title": "Ice Tea Tropik & Limon Soğuk Çay 250ml x 12 Adet",
+    "min_price": 403.2,
+    "max_price": 403.2,
+    "last_price": 403.2,
+    "ts": 1796316333.9
+  },
+  "B0HNW421FS": {
+    "title": "FRIENDS OF ORKA Mayoracha",
+    "min_price": 289.9,
+    "max_price": 289.9,
+    "last_price": 289.9,
+    "ts": 1796316333.9
+  },
+  "B0GVB5X5S2": {
+    "title": "Pierre Cardin Kadın Kazak/triko",
+    "min_price": 679.66,
+    "max_price": 679.66,
+    "last_price": 679.66,
+    "ts": 1796316329.3
+  },
+  "B0HSQCRT4N": {
+    "title": "RANUD Works Oversize Sherpa Halfzip | Yumuşak Sherpa Suni Yü",
+    "min_price": 1090.0,
+    "max_price": 1090.0,
+    "last_price": 1090.0,
+    "ts": 1796316329.3
+  },
+  "B0H123BRLN": {
+    "title": "U.s. Polo Assn. Erkek Sweatshirt 50298271",
+    "min_price": 956.23,
+    "max_price": 956.23,
+    "last_price": 956.23,
+    "ts": 1796316329.3
+  },
+  "B0GHP5RSDH": {
+    "title": "Kalan süre: 11:14:31",
+    "min_price": 455.99,
+    "max_price": 455.99,
+    "last_price": 455.99,
+    "ts": 1796316328.4
+  },
+  "B0FVXN1TH1": {
+    "title": "Belkin BoostCharge Pro 67 W 2 Portlu USB-C GaN Şarj Adaptörü",
+    "min_price": 955.99,
+    "max_price": 955.99,
+    "last_price": 955.99,
+    "ts": 1796316323.7
+  },
+  "B0BTVYBZ3P": {
+    "title": "Proline Aktif Karbonlu Topaklanan Kedi Kumu 10 Lt",
+    "min_price": 223.2,
+    "max_price": 223.2,
+    "last_price": 223.2,
+    "ts": 1796316322.7
+  },
+  "B07BQW1TH7": {
+    "title": "Bepanthol Baby Pişik Önleyici Merhem 100 gr",
+    "min_price": 329.0,
+    "max_price": 329.0,
+    "last_price": 329.0,
+    "ts": 1796316321.7
+  },
   "B0HQCX554S": {
     "title": "RANUD Basic Oversize Hoodie",
     "min_price": 840.0,
@@ -27,13 +146,6 @@
     "last_price": 246.0,
     "ts": 1796220079.6
   },
-  "B0HRC8B7ZF": {
-    "title": "AEE® Peluş Kılıflı Sıcak Su Torbası 2 Litre, El Geçmeli Cepl",
-    "min_price": 300.0,
-    "max_price": 300.0,
-    "last_price": 300.0,
-    "ts": 1796220076.5
-  },
   "B0GJ59N9YB": {
     "title": "U.S. Polo Assn. Kadın Siyah Kazak/Triko 50314796-VR046",
     "min_price": 1062.48,
@@ -54,13 +166,6 @@
     "max_price": 194.65,
     "last_price": 194.65,
     "ts": 1796220053.1
-  },
-  "B0C1X7KCD9": {
-    "title": "Hasata Yozgat Sultani Yeşil Mercimek 1000 g",
-    "min_price": 131.65,
-    "max_price": 131.65,
-    "last_price": 131.65,
-    "ts": 1796220050.7
   },
   "B0BM51QC1S": {
     "title": "CAMPER K100855-005 Spor AyakkabıErkek",
@@ -97,13 +202,6 @@
     "last_price": 3800.0,
     "ts": 1796220040.4
   },
-  "B0C8128TJJ": {
-    "title": "Jacobs Monarch Filtre Kahve 250 g x 12 Adet",
-    "min_price": 2999.0,
-    "max_price": 2999.0,
-    "last_price": 2999.0,
-    "ts": 1796220040.3
-  },
   "B09NJPZ14W": {
     "title": "Bepanthol Derma Expert Yoğun Yüz Bakım Kremi 50 ml",
     "min_price": 533.0,
@@ -117,13 +215,6 @@
     "max_price": 3893.52,
     "last_price": 3893.52,
     "ts": 1796220039.3
-  },
-  "B07BQW1TH7": {
-    "title": "Bepanthol Baby Pişik Önleyici Merhem 100 gr",
-    "min_price": 329.0,
-    "max_price": 329.0,
-    "last_price": 329.0,
-    "ts": 1796220038.3
   },
   "B0HLSQ6PD8": {
     "title": "Orret Home 7'si 1 Arada Çok Fonksiyonlu Kamp Düdüğü, Pusula,",
@@ -10407,96 +10498,5 @@
     "max_price": 3625.3,
     "last_price": 3625.3,
     "ts": 1795238656.0
-  },
-  "B0BSTMZ653": {
-    "title": "Amazon tişört pantolon giyim Ürünü",
-    "min_price": 861.0,
-    "max_price": 861.0,
-    "last_price": 861.0,
-    "ts": 1795238654.2
-  },
-  "B0FJG5FCZY": {
-    "title": "MISIRLI Organik Pamuk - Tencel™ Modal Bisiklet Yaka Kolsuz E",
-    "min_price": 573.26,
-    "max_price": 573.26,
-    "last_price": 573.26,
-    "ts": 1795238654.2
-  },
-  "B0GVDSL4X3": {
-    "title": "U.S. Polo Assn. Erkek Sweatshirt 50293380",
-    "min_price": 1032.73,
-    "max_price": 1032.73,
-    "last_price": 1032.73,
-    "ts": 1795238654.2
-  },
-  "B0G58V349N": {
-    "title": "Dagi Erkek Travel Tişört Pantolon Pijama Seti Koyu Kahve S",
-    "min_price": 1234.96,
-    "max_price": 1234.96,
-    "last_price": 1234.96,
-    "ts": 1795238654.2
-  },
-  "B0CF2B3THN": {
-    "title": "Anthony Jackson 5'li Kutu Premium Klasik Erkek Atlet ALEXAND",
-    "min_price": 696.92,
-    "max_price": 696.92,
-    "last_price": 696.92,
-    "ts": 1795238654.1
-  },
-  "B08WWJN7TS": {
-    "title": "Amazon tişört pantolon giyim Ürünü",
-    "min_price": 952.0,
-    "max_price": 952.0,
-    "last_price": 952.0,
-    "ts": 1795238654.1
-  },
-  "B00F64VB8U": {
-    "title": "Genel Helly Hansen Mount Fleece Erkek Polar-HH12001 328/CLOU",
-    "min_price": 1365.0,
-    "max_price": 1365.0,
-    "last_price": 1365.0,
-    "ts": 1795238654.1
-  },
-  "B0HJ5Q9D2C": {
-    "title": "Anthony Jackson Erkek Doubleface Oversize Kesim Baggy Eşofma",
-    "min_price": 860.92,
-    "max_price": 860.92,
-    "last_price": 860.92,
-    "ts": 1795238652.8
-  },
-  "B0DC161HN1": {
-    "title": "Anthony Jackson 3'lü Kutu Premium Erkek Tişört Starlight",
-    "min_price": 811.72,
-    "max_price": 811.72,
-    "last_price": 811.72,
-    "ts": 1795238652.7
-  },
-  "B0CB4996KN": {
-    "title": "Serenk Modernist 9 parça Rendeli Çelik Karıştırma ve Saklama",
-    "min_price": 989.9,
-    "max_price": 989.9,
-    "last_price": 989.9,
-    "ts": 1795238651.0
-  },
-  "B0BXM358MC": {
-    "title": "Tefal Simply Clean B5670553 kızartma tavası çok amaçlı yuvar",
-    "min_price": 1099.0,
-    "max_price": 1099.0,
-    "last_price": 1099.0,
-    "ts": 1795238650.9
-  },
-  "B001I9065G": {
-    "title": "KAISER BATON 30x13CM",
-    "min_price": 613.63,
-    "max_price": 613.63,
-    "last_price": 613.63,
-    "ts": 1795238650.9
-  },
-  "B000P1Q39G": {
-    "title": "Peugeot 800 – 1 Bistro karabiber değirmeni 5x5x10 cm Kahvere",
-    "min_price": 1036.22,
-    "max_price": 1036.22,
-    "last_price": 1036.22,
-    "ts": 1795238650.8
   }
 }
