@@ -1,4 +1,109 @@
 {
+  "B0FKHF1S1S": {
+    "title": "Belkin UltraCharge MagSafe Uyumlu 2’si 1 Arada Qi2 25W Kablo",
+    "min_price": 2721.99,
+    "max_price": 2721.99,
+    "last_price": 2721.99,
+    "ts": 1796375182.4
+  },
+  "B08NTZMWZ6": {
+    "title": "Kırlangıç Natural Sızma Zeytinyağı 5 lt Teneke",
+    "min_price": 1400.0,
+    "max_price": 1400.0,
+    "last_price": 1400.0,
+    "ts": 1796375179.5
+  },
+  "B09GS4CR8B": {
+    "title": "Tchibo Let's Brew Filtre Kahve Makinesi Beyaz",
+    "min_price": 3199.0,
+    "max_price": 3199.0,
+    "last_price": 3199.0,
+    "ts": 1796375176.7
+  },
+  "B0GHPBWCVT": {
+    "title": "TUDORS Erkek Unisex Oversize Geniş Kesim%100 Pamuk Yumuşak D",
+    "min_price": 448.49,
+    "max_price": 448.49,
+    "last_price": 448.49,
+    "ts": 1796375173.8
+  },
+  "B094R9VJPL": {
+    "title": "Mim And More Blue Butterfly Tea - Mavi Kelebek Çayı, 100Gr",
+    "min_price": 425.0,
+    "max_price": 425.0,
+    "last_price": 425.0,
+    "ts": 1796375170.8
+  },
+  "B0HG1TM47S": {
+    "title": "Ice Tea Tropik Meyve Soğuk Çay 250ml x 12 Adet",
+    "min_price": 415.8,
+    "max_price": 415.8,
+    "last_price": 415.8,
+    "ts": 1796375151.5
+  },
+  "B0HG1VGHQQ": {
+    "title": "Ice Tea Şeftali Soğuk Çay 250ml x 6 Adet",
+    "min_price": 246.74,
+    "max_price": 246.74,
+    "last_price": 246.74,
+    "ts": 1796375151.5
+  },
+  "B0GDVG5Z1M": {
+    "title": "Amazon kahve market Ürünü",
+    "min_price": 151.0,
+    "max_price": 151.0,
+    "last_price": 151.0,
+    "ts": 1796375151.5
+  },
+  "B0HG1XBTLV": {
+    "title": "Ice Tea Tropik & Limon Soğuk Çay 250ml x 12 Adet",
+    "min_price": 403.2,
+    "max_price": 403.2,
+    "last_price": 403.2,
+    "ts": 1796375151.4
+  },
+  "B0CHFK4GX2": {
+    "title": "Levi's 512 Slim Taper Jeans Jean Pantolon Erkek",
+    "min_price": 1783.0,
+    "max_price": 1783.0,
+    "last_price": 1783.0,
+    "ts": 1796375146.0
+  },
+  "B09HQR2QSJ": {
+    "title": "Bepanthol Derma Expert Koruyucu SPF 25 Yüz Bakım Kremi",
+    "min_price": 486.0,
+    "max_price": 486.0,
+    "last_price": 486.0,
+    "ts": 1796375141.3
+  },
+  "B0FVXN1TH1": {
+    "title": "Belkin BoostCharge Pro 67 W 2 Portlu USB-C GaN Şarj Adaptörü",
+    "min_price": 955.99,
+    "max_price": 955.99,
+    "last_price": 955.99,
+    "ts": 1796375140.4
+  },
+  "B07BQW1TH7": {
+    "title": "Bepanthol Baby Pişik Önleyici Merhem 100 gr",
+    "min_price": 329.0,
+    "max_price": 329.0,
+    "last_price": 329.0,
+    "ts": 1796375140.3
+  },
+  "B07KKP8PYR": {
+    "title": "Bepanthol Derma Onarıcı Bakım Merhemi 30 G",
+    "min_price": 208.0,
+    "max_price": 208.0,
+    "last_price": 208.0,
+    "ts": 1796375140.3
+  },
+  "B0BTVYBZ3P": {
+    "title": "Proline Aktif Karbonlu Topaklanan Kedi Kumu 10 Lt",
+    "min_price": 223.2,
+    "max_price": 223.2,
+    "last_price": 223.2,
+    "ts": 1796375139.3
+  },
   "B00LHUPHY6": {
     "title": "Belkin Surgemaster 4'lü priz, yüksek gerilim korumalı (2 m k",
     "min_price": 812.2,
@@ -55,13 +160,6 @@
     "last_price": 131.65,
     "ts": 1796316333.9
   },
-  "B0HG1XBTLV": {
-    "title": "Ice Tea Tropik & Limon Soğuk Çay 250ml x 12 Adet",
-    "min_price": 403.2,
-    "max_price": 403.2,
-    "last_price": 403.2,
-    "ts": 1796316333.9
-  },
   "B0HNW421FS": {
     "title": "FRIENDS OF ORKA Mayoracha",
     "min_price": 289.9,
@@ -96,27 +194,6 @@
     "max_price": 455.99,
     "last_price": 455.99,
     "ts": 1796316328.4
-  },
-  "B0FVXN1TH1": {
-    "title": "Belkin BoostCharge Pro 67 W 2 Portlu USB-C GaN Şarj Adaptörü",
-    "min_price": 955.99,
-    "max_price": 955.99,
-    "last_price": 955.99,
-    "ts": 1796316323.7
-  },
-  "B0BTVYBZ3P": {
-    "title": "Proline Aktif Karbonlu Topaklanan Kedi Kumu 10 Lt",
-    "min_price": 223.2,
-    "max_price": 223.2,
-    "last_price": 223.2,
-    "ts": 1796316322.7
-  },
-  "B07BQW1TH7": {
-    "title": "Bepanthol Baby Pişik Önleyici Merhem 100 gr",
-    "min_price": 329.0,
-    "max_price": 329.0,
-    "last_price": 329.0,
-    "ts": 1796316321.7
   },
   "B0HQCX554S": {
     "title": "RANUD Basic Oversize Hoodie",
@@ -10421,82 +10498,5 @@
     "max_price": 1899.0,
     "last_price": 1751.0,
     "ts": 1795238684.1
-  },
-  "B084XT683Z": {
-    "title": "Cif Perfect Power Ocak & Fırın & Mangal için Sprey Temizleyi",
-    "min_price": 136.47,
-    "max_price": 136.47,
-    "last_price": 136.47,
-    "ts": 1795238667.9
-  },
-  "B09R7S6XWY": {
-    "title": "Pril Ekstra Kurutma Etkili Cam Koruma Bulaşık Makinesi Parla",
-    "min_price": 98.82,
-    "max_price": 98.82,
-    "last_price": 98.82,
-    "ts": 1795238667.8
-  },
-  "B0HBT44ZLX": {
-    "title": "einsteel Aqua Brush Şarj Edilebilir Elektrikli Diş fırçası,S",
-    "min_price": 1899.0,
-    "max_price": 1899.0,
-    "last_price": 1899.0,
-    "ts": 1795238662.8
-  },
-  "B0GWM6GSPF": {
-    "title": "Muzlu Hi Protein Bar 45g x 12 Adet (15g protein)",
-    "min_price": 711.0,
-    "max_price": 711.0,
-    "last_price": 711.0,
-    "ts": 1795238661.0
-  },
-  "B0DGGW6CKM": {
-    "title": "Eti Petit Beurre 800 g",
-    "min_price": 105.31,
-    "max_price": 105.31,
-    "last_price": 105.31,
-    "ts": 1795238661.0
-  },
-  "B0BZZZK11R": {
-    "title": "Dr. Oetker Kakao 1 kg",
-    "min_price": 872.14,
-    "max_price": 872.14,
-    "last_price": 872.14,
-    "ts": 1795238660.8
-  },
-  "B0C3W8FSQH": {
-    "title": "Eti Nero Kakaolu Bisküvi 110 g x 18 Adet",
-    "min_price": 403.0,
-    "max_price": 403.8,
-    "last_price": 403.0,
-    "ts": 1795238660.6
-  },
-  "B0HN7MTXW7": {
-    "title": "Lumberjack 5W HILL HI 5PR Erkek Outdoor Botu 102019203 Siyah",
-    "min_price": 2595.14,
-    "max_price": 2595.14,
-    "last_price": 2595.14,
-    "ts": 1795238657.5
-  },
-  "B0GXLCLJGP": {
-    "title": "adidas Galaxy Run Erkek Koşu Ayakkabısı",
-    "min_price": 2291.41,
-    "max_price": 2291.41,
-    "last_price": 2291.41,
-    "ts": 1795238657.4
-  },
-  "B0D166B424": {
-    "title": "Under Armour Lockdown 7 Erkek Basketbol Ayakkabısı White/Whi",
-    "min_price": 2542.81,
-    "max_price": 2542.81,
-    "last_price": 2542.81,
-    "ts": 1795238657.4
-  },
-  "B0F2G3Z8WW": {
-    "title": "adidas TERREX EASTRAIL 3 CLIMA Spor AyakkabıErkek",
-    "min_price": 3625.3,
-    "max_price": 3625.3,
-    "last_price": 3625.3,
-    "ts": 1795238656.0
   }
 }

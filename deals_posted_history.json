@@ -1,12 +1,5 @@
 [
   {
-    "slug": "asperox-sparx-diamond-bula-k-makinesi-kaps-l-72-ad",
-    "title": "Asperox Sparx Diamond Bulaşık Makinesi Kapsülü 72 Adet",
-    "category": "MARKET & TEMİZLİK FIRSATI",
-    "status": "posted",
-    "ts": 1794834603.5719373
-  },
-  {
     "slug": "nutella-kakaolu-f-nd-k-kremas-750-gr-glutensiz",
     "title": "Nutella Kakaolu Fındık Kreması 750 Gr",
     "category": "MARKET & KAHVE FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
     "status": "posted",
     "ts": 1796316393.7743027
+  },
+  {
+    "slug": "mim-and-more-blue-butterfly-tea-mavi-kelebek-ay-10",
+    "title": "Mim And More Blue Butterfly Tea - Mavi Kelebek Çayı, 100Gr",
+    "category": "MODA & GİYİM FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1796375241.9345677
   }
 ]
