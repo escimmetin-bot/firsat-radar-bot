@@ -1,12 +1,5 @@
 [
   {
-    "slug": "trubar-ikolata-kaplamal-yer-f-st-ezmeli-protein-ba",
-    "title": "Trubar Çikolata Kaplamalı, Yer Fıstığı Ezmeli Protein Bar 50 g x 12 Adet",
-    "category": "MARKET & KAHVE FIRSATI",
-    "status": "posted",
-    "ts": 1795027523.624112
-  },
-  {
     "slug": "prosafe-belbantl-hasta-bezi-b-y-k-l-30-adet",
     "title": "Prosafe Belbantlı Hasta Bezi Büyük (L) 30 Adet",
     "category": "GÜNÜN FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
     "status": "posted",
     "ts": 1796495023.7676976
+  },
+  {
+    "slug": "puma-speedcat-metallic-bebek-krem-spor-ayakkab",
+    "title": "Puma Speedcat Metallic Bebek Krem Spor Ayakkabı",
+    "category": "MODA & GİYİM FIRSATI",
+    "status": "posted",
+    "ts": 1796543994.2966158
   }
 ]
