@@ -1,4 +1,235 @@
 {
+  "B002Q0A9D0": {
+    "title": "Collonil Clean & Care 55940001000 Pflegesprays 200 ml, Şeffa",
+    "min_price": 559.2,
+    "max_price": 559.2,
+    "last_price": 559.2,
+    "ts": 1796746393.0
+  },
+  "B0BD5L1ZJQ": {
+    "title": "Razer Naga V2 HyperSpeed - Ergonomik Kablosuz MMO Oyun Fares",
+    "min_price": 4499.0,
+    "max_price": 4499.0,
+    "last_price": 4499.0,
+    "ts": 1796746389.9
+  },
+  "B0CLDDHQ27": {
+    "title": "Wefood Karabuğday Patlağı 100 Gr 5'Li",
+    "min_price": 375.0,
+    "max_price": 375.0,
+    "last_price": 375.0,
+    "ts": 1796746386.7
+  },
+  "B0FKHF1S1S": {
+    "title": "Belkin UltraCharge MagSafe Uyumlu 2’si 1 Arada Qi2 25W Kablo",
+    "min_price": 2721.99,
+    "max_price": 2721.99,
+    "last_price": 2721.99,
+    "ts": 1796746383.7
+  },
+  "B0FPXFQP8V": {
+    "title": "LEGO Disney Princess Karlar Ülkesi Elsa Şatosu ve Kar Kızağı",
+    "min_price": 2119.52,
+    "max_price": 2119.52,
+    "last_price": 2119.52,
+    "ts": 1796746380.5
+  },
+  "B0C74KWQ87": {
+    "title": "Unisex SMALL Banana Sling Headline Logo, Standart Siyah, Ölç",
+    "min_price": 887.72,
+    "max_price": 887.72,
+    "last_price": 887.72,
+    "ts": 1796746374.1
+  },
+  "B08HR52C2H": {
+    "title": "Lego Star Wars Schlüsselanhänger mit LED-Taschenlampe Spielz",
+    "min_price": 699.09,
+    "max_price": 699.09,
+    "last_price": 699.09,
+    "ts": 1796746374.0
+  },
+  "B0BK8ZQBDX": {
+    "title": "Vicloon Yeniden kullanılabilir El Isıtıcıları, 2 ADET Anında",
+    "min_price": 199.0,
+    "max_price": 199.0,
+    "last_price": 199.0,
+    "ts": 1796746363.6
+  },
+  "B00H5NKZ46": {
+    "title": "Eti Lifalif Kuru Meyveli ve Fındıklı Müsli 350 g",
+    "min_price": 108.87,
+    "max_price": 108.87,
+    "last_price": 108.87,
+    "ts": 1796746359.7
+  },
+  "B093Z2S164": {
+    "title": "Wefood Organik 20 gr Glutensiz Seylon Çubuk Tarçın",
+    "min_price": 379.5,
+    "max_price": 379.5,
+    "last_price": 379.5,
+    "ts": 1796746359.7
+  },
+  "B0CLDDGRR8": {
+    "title": "Wefood Tahinli Kraker 40 Gr 5'li",
+    "min_price": 375.0,
+    "max_price": 375.0,
+    "last_price": 375.0,
+    "ts": 1796746359.7
+  },
+  "B0HG1ZYQ85": {
+    "title": "Ice Tea Limon Soğuk Çay 250ml x 6 Adet",
+    "min_price": 246.74,
+    "max_price": 246.74,
+    "last_price": 246.74,
+    "ts": 1796746359.6
+  },
+  "B08YJT5JT6": {
+    "title": "Eti Popkek Vişneli Kek 60 g x 24 Adet",
+    "min_price": 327.24,
+    "max_price": 348.35,
+    "last_price": 348.35,
+    "ts": 1796746359.6
+  },
+  "B092SZG71W": {
+    "title": "Eti Popkek Limonlu Kek 60 g x 24 Adet",
+    "min_price": 327.34,
+    "max_price": 348.44,
+    "last_price": 348.44,
+    "ts": 1796746359.6
+  },
+  "B0D3J37B9S": {
+    "title": "Eti Pronot Glutensiz Kakaolu Mini Kek 144 g x 4 Adet",
+    "min_price": 314.51,
+    "max_price": 314.51,
+    "last_price": 314.51,
+    "ts": 1796746359.6
+  },
+  "B0DK1KWQGC": {
+    "title": "Eti Karam Gurme Bitter Çikolatalı Gofret 3 x 50 g",
+    "min_price": 72.17,
+    "max_price": 72.17,
+    "last_price": 72.17,
+    "ts": 1796746359.5
+  },
+  "B08Q1NHJSF": {
+    "title": "Etimek Klasik Kızarmış Ekmek 3 x 143 g",
+    "min_price": 145.15,
+    "max_price": 145.15,
+    "last_price": 145.15,
+    "ts": 1796746359.5
+  },
+  "B0DTJCZL8Z": {
+    "title": "Eti Hoşbeş Fındık Kremalı Gofret 70 g x 12 Adet",
+    "min_price": 329.01,
+    "max_price": 329.01,
+    "last_price": 329.01,
+    "ts": 1796746359.5
+  },
+  "B0GYYKMX66": {
+    "title": "Eti Benim'O Kombo Cookie 84 g x 18 Adet",
+    "min_price": 507.99,
+    "max_price": 507.99,
+    "last_price": 507.99,
+    "ts": 1796746359.4
+  },
+  "B0DTJCQH2W": {
+    "title": "Eti Cin Çilekli Bisküvi 325 g",
+    "min_price": 64.52,
+    "max_price": 64.52,
+    "last_price": 64.52,
+    "ts": 1796746359.4
+  },
+  "B0HG1VGHQQ": {
+    "title": "Ice Tea Şeftali Soğuk Çay 250ml x 6 Adet",
+    "min_price": 246.74,
+    "max_price": 246.74,
+    "last_price": 246.74,
+    "ts": 1796746358.4
+  },
+  "B0C1KD83SS": {
+    "title": "Eti Hoşbeş Çilek Kremalı Gofret 40 g x 24 Adet",
+    "min_price": 387.04,
+    "max_price": 387.04,
+    "last_price": 387.04,
+    "ts": 1796746358.4
+  },
+  "B09PC7XSHC": {
+    "title": "Eti Hoşbeş Hindistan Cevizi Kremalı Gofret 40 g x 24 Adet",
+    "min_price": 387.04,
+    "max_price": 387.04,
+    "last_price": 387.04,
+    "ts": 1796746358.4
+  },
+  "B0C2D3XZNB": {
+    "title": "Eti Browni Intense Gold Çikolatalı Kek 48 g x 16 Adet",
+    "min_price": 303.01,
+    "max_price": 322.54,
+    "last_price": 322.54,
+    "ts": 1796746358.3
+  },
+  "B07PJMB1JP": {
+    "title": "Eti Karam Gurme Bitter Çikolatalı Gofret 50 g x 24 Adet",
+    "min_price": 580.56,
+    "max_price": 580.56,
+    "last_price": 580.56,
+    "ts": 1796746358.3
+  },
+  "B0FFZMHGWC": {
+    "title": "Tommy Hilfiger 3P SS TEE Tişört Erkek",
+    "min_price": 1821.78,
+    "max_price": 1821.78,
+    "last_price": 1821.78,
+    "ts": 1796746354.5
+  },
+  "B0H1JZ7MQC": {
+    "title": "Amazon tişört pantolon giyim Ürünü",
+    "min_price": 1639.92,
+    "max_price": 1639.92,
+    "last_price": 1639.92,
+    "ts": 1796746354.5
+  },
+  "B0GFGKZ1PH": {
+    "title": "Tommy Jeans TJM REG S FLAG CREW Sweatshirt Erkek",
+    "min_price": 2386.77,
+    "max_price": 2386.77,
+    "last_price": 2386.77,
+    "ts": 1796746354.4
+  },
+  "B0CFXY26H1": {
+    "title": "SONOFF ZigBee Akıllı Kalorifer Vanası | TRVZB",
+    "min_price": 1478.13,
+    "max_price": 1478.13,
+    "last_price": 1478.13,
+    "ts": 1796746348.8
+  },
+  "B0H6G9WFVP": {
+    "title": "Eti Canga Yerfıstığı Kaplı Kakaolu Kremalı Gofret 34 Gram x ",
+    "min_price": 283.93,
+    "max_price": 283.93,
+    "last_price": 283.93,
+    "ts": 1796746348.7
+  },
+  "B0D7QF1XDP": {
+    "title": "Calvin Klein S/S CREW NECK 3PK İç Giyim Erkek",
+    "min_price": 1237.76,
+    "max_price": 1237.76,
+    "last_price": 1237.76,
+    "ts": 1796746347.7
+  },
+  "B0BTVYBZ3P": {
+    "title": "Proline Aktif Karbonlu Topaklanan Kedi Kumu 10 Lt",
+    "min_price": 223.2,
+    "max_price": 223.2,
+    "last_price": 223.2,
+    "ts": 1796746347.6
+  },
+  "B0F4QN67XW": {
+    "title": "Tommy Jeans Regular Fit Logolu Dik Yaka Mont Erkek, DM0DM227",
+    "min_price": 3895.43,
+    "max_price": 3895.43,
+    "last_price": 3895.43,
+    "ts": 1796746346.5
+  },
   "B0GXBH5ZFY": {
     "title": "Belkin UltraCharge 20000 mAh USB-C Kablolu ve Ekranlı Power ",
     "min_price": 2063.96,
@@ -20,13 +251,6 @@
     "last_price": 955.99,
     "ts": 1796659143.3
   },
-  "B0C74KWQ87": {
-    "title": "Levi's Unisex SMALL Banana Sling Headline Logo, Standart Siy",
-    "min_price": 887.72,
-    "max_price": 887.72,
-    "last_price": 887.72,
-    "ts": 1796659139.9
-  },
   "B0H265BDHR": {
     "title": "Papilla Redio Haşlama Tenceresi - Yanmaz Yapışmaz Teflon İç ",
     "min_price": 890.85,
@@ -40,13 +264,6 @@
     "max_price": 2449.0,
     "last_price": 2449.0,
     "ts": 1796659133.8
-  },
-  "B08HR52C2H": {
-    "title": "Lego Star Wars Schlüsselanhänger mit LED-Taschenlampe Spielz",
-    "min_price": 699.09,
-    "max_price": 699.09,
-    "last_price": 699.09,
-    "ts": 1796659127.5
   },
   "B0HK1KJCXC": {
     "title": "Amazon kahve market Ürünü",
@@ -62,13 +279,6 @@
     "last_price": 99.0,
     "ts": 1796659113.5
   },
-  "B0HG1ZYQ85": {
-    "title": "Ice Tea Limon Soğuk Çay 250ml x 6 Adet",
-    "min_price": 246.74,
-    "max_price": 246.74,
-    "last_price": 246.74,
-    "ts": 1796659113.4
-  },
   "B0HG1S8FXH": {
     "title": "Ice Tea Soğuk Çay Tanışma Paketi 250ml x 3 Adet (Limon, Şeft",
     "min_price": 135.05,
@@ -82,13 +292,6 @@
     "max_price": 72.0,
     "last_price": 72.0,
     "ts": 1796659113.4
-  },
-  "B0HG1VGHQQ": {
-    "title": "Ice Tea Şeftali Soğuk Çay 250ml x 6 Adet",
-    "min_price": 246.74,
-    "max_price": 246.74,
-    "last_price": 246.74,
-    "ts": 1796659112.4
   },
   "B08QTSWR8J": {
     "title": "Tommy Hilfiger 3P TRUNK WB Alt Giyim Erkek",
@@ -243,13 +446,6 @@
     "max_price": 2474.96,
     "last_price": 2474.96,
     "ts": 1796576090.9
-  },
-  "B0BTVYBZ3P": {
-    "title": "Proline Aktif Karbonlu Topaklanan Kedi Kumu 10 Lt",
-    "min_price": 223.2,
-    "max_price": 223.2,
-    "last_price": 223.2,
-    "ts": 1796576089.8
   },
   "B07BQW1TH7": {
     "title": "Kalan süre: 04:05:09",
@@ -579,13 +775,6 @@
     "max_price": 3382.0,
     "last_price": 3382.0,
     "ts": 1796408126.6
-  },
-  "B0FKHF1S1S": {
-    "title": "Belkin UltraCharge MagSafe Uyumlu 2’si 1 Arada Qi2 25W Kablo",
-    "min_price": 2721.99,
-    "max_price": 2721.99,
-    "last_price": 2721.99,
-    "ts": 1796408123.5
   },
   "B0DTKSN4DX": {
     "title": "TREND FOOD İnce öğütülmüş Badem Unu 1 kg",
@@ -5585,13 +5774,6 @@
     "last_price": 441.61,
     "ts": 1795758953.7
   },
-  "B08YJT5JT6": {
-    "title": "Eti Popkek Vişneli Kek 60 g x 24 Adet",
-    "min_price": 327.24,
-    "max_price": 335.7,
-    "last_price": 327.24,
-    "ts": 1795758952.1
-  },
   "B0HJD8G4JY": {
     "title": "Trubar Çikolata Kaplamalı, Yer Fıstığı Ezmeli Protein Bar 50",
     "min_price": 889.9,
@@ -9260,20 +9442,6 @@
     "last_price": 1910.64,
     "ts": 1795422346.5
   },
-  "B092SZG71W": {
-    "title": "Eti Popkek Limonlu Kek 60 g x 24 Adet",
-    "min_price": 327.34,
-    "max_price": 327.34,
-    "last_price": 327.34,
-    "ts": 1795422345.0
-  },
-  "B0C2D3XZNB": {
-    "title": "Eti Browni Intense Gold Çikolatalı Kek 48 g x 16 Adet",
-    "min_price": 303.01,
-    "max_price": 313.82,
-    "last_price": 303.01,
-    "ts": 1795422344.9
-  },
   "B092SZ3H1R": {
     "title": "Eti Popkek Portakallı Kek 60 g x 24 Adet",
     "min_price": 313.6,
@@ -10330,173 +10498,5 @@
     "max_price": 230.0,
     "last_price": 230.0,
     "ts": 1795326594.5
-  },
-  "B09Y1T5NZD": {
-    "title": "Villa TURQAN 1 Lt Erken Hasat Soğuk Sıkım Memecik Natürel Sı",
-    "min_price": 560.0,
-    "max_price": 560.0,
-    "last_price": 560.0,
-    "ts": 1795326594.4
-  },
-  "B0FTZF5WHP": {
-    "title": "Puma Flyer Lite 4 Koşu Ayakkabısı, 57-313499-3",
-    "min_price": 2227.43,
-    "max_price": 2227.43,
-    "last_price": 2227.43,
-    "ts": 1795326591.2
-  },
-  "B0GWZYX6V4": {
-    "title": "Tonny Black Erkek Sabo Terlik Kalın Poli Tabanlı Tokalı Önü ",
-    "min_price": 549.97,
-    "max_price": 549.97,
-    "last_price": 549.97,
-    "ts": 1795326591.2
-  },
-  "B09XBVFV8Y": {
-    "title": "Under Armour UA Charged Pursuit 3 Koşu AyakkabısıErkek",
-    "min_price": 1767.13,
-    "max_price": 1767.13,
-    "last_price": 1767.13,
-    "ts": 1795326591.1
-  },
-  "B0G2S3463X": {
-    "title": "Voyager Kadın Pra-13283521-853629 Boot",
-    "min_price": 2773.25,
-    "max_price": 2773.25,
-    "last_price": 2773.25,
-    "ts": 1795326589.8
-  },
-  "B0F3XR82DP": {
-    "title": "Dagi Erkek Yarım Fermuarlı Sweatshırt Açık Gri S",
-    "min_price": 899.96,
-    "max_price": 899.96,
-    "last_price": 899.96,
-    "ts": 1795326588.0
-  },
-  "B0FZC881Q4": {
-    "title": "Madmext Erkek Kargo Cep Taş Rengi Pantolon 5447",
-    "min_price": 787.42,
-    "max_price": 787.42,
-    "last_price": 787.42,
-    "ts": 1795326588.0
-  },
-  "B0CRHG4F9J": {
-    "title": "SONNORS 4 Çift Unisex Erkek Çorap ve Kadın Spor Çorabı - Nef",
-    "min_price": 375.0,
-    "max_price": 375.0,
-    "last_price": 375.0,
-    "ts": 1795326587.9
-  },
-  "B0GGJTRD57": {
-    "title": "Anthony Jackson Premium Erkek Yakası Fermuarlı Sweatshirt Em",
-    "min_price": 932.49,
-    "max_price": 932.49,
-    "last_price": 932.49,
-    "ts": 1795326586.6
-  },
-  "B0F83YWZN9": {
-    "title": "Amazon tişört pantolon giyim Ürünü",
-    "min_price": 3279.9,
-    "max_price": 3279.9,
-    "last_price": 3279.9,
-    "ts": 1795326586.6
-  },
-  "B0H3V2PVTP": {
-    "title": "Dagi Erkek 3'lü Düz Micro Modal Boxer Haki-Siyah M",
-    "min_price": 862.49,
-    "max_price": 862.49,
-    "last_price": 862.49,
-    "ts": 1795326586.6
-  },
-  "B0GGJJJJJY": {
-    "title": "Jack & Jones Teddy Ceket Siyah, 12299491",
-    "min_price": 2929.0,
-    "max_price": 2929.0,
-    "last_price": 2929.0,
-    "ts": 1795326586.5
-  },
-  "B09J4W3TDG": {
-    "title": "Aryildiz Aryıldız Petit Mini Sos Tenceresi 12Cm",
-    "min_price": 529.15,
-    "max_price": 529.15,
-    "last_price": 529.15,
-    "ts": 1795326584.7
-  },
-  "B0GCTDC98Q": {
-    "title": "ShgHome 2'li Paslanmaz Çelik Kesme/Doğrama Tahtası Seti (Büy",
-    "min_price": 1099.0,
-    "max_price": 1099.0,
-    "last_price": 1099.0,
-    "ts": 1795326584.6
-  },
-  "B000UP8D4A": {
-    "title": "Zwilling Accessories Bambu Kesme Tahtası Küçük Boy, Bambu Ah",
-    "min_price": 1184.99,
-    "max_price": 1184.99,
-    "last_price": 1184.99,
-    "ts": 1795326584.6
-  },
-  "B07V6G613S": {
-    "title": "Kaiser Gourmet Kelepçelı Kek Kalıbı 24Cm",
-    "min_price": 690.43,
-    "max_price": 690.43,
-    "last_price": 690.43,
-    "ts": 1795326584.6
-  },
-  "B075XM3CG3": {
-    "title": "Koroplast Hazır Kesilmiş Pişirme Kağıdı 16 adet 42x37 cm, He",
-    "min_price": 99.95,
-    "max_price": 107.28,
-    "last_price": 99.95,
-    "ts": 1795326584.5
-  },
-  "B01BNWIXAW": {
-    "title": "Zwilling Çift Camlı 2'li Espresso Bardak Seti, Şeffaf, 80 ml",
-    "min_price": 749.98,
-    "max_price": 749.98,
-    "last_price": 749.98,
-    "ts": 1795326584.5
-  },
-  "B08DP1ZFXW": {
-    "title": "Mepal Termos 350 ml, Nordic Gree | Çift duvarlı termos su şi",
-    "min_price": 923.99,
-    "max_price": 923.99,
-    "last_price": 923.99,
-    "ts": 1795326584.4
-  },
-  "B0F1FXH4X1": {
-    "title": "VICHY Dercos Anti Dandruff Kuru Saçlar İçin Kepek Karşıtı Ba",
-    "min_price": 879.9,
-    "max_price": 879.9,
-    "last_price": 879.9,
-    "ts": 1795326580.1
-  },
-  "B0FVW72WDH": {
-    "title": "Mamaaura Baby Shampoo, Yenidoğanlar İçin Nazik Temizleyici, ",
-    "min_price": 182.0,
-    "max_price": 182.0,
-    "last_price": 182.0,
-    "ts": 1795296673.9
-  },
-  "B0D2V9PCGH": {
-    "title": "Julius Meinl Originals Red Door Bean Çekirdek Kahve 1 Kg",
-    "min_price": 1479.22,
-    "max_price": 1479.22,
-    "last_price": 1479.22,
-    "ts": 1795296632.1
-  },
-  "B0DVZR36ZS": {
-    "title": "Anthony Jackson Likralı 5'li Kutu Premium Uzun Paçalı Erkek ",
-    "min_price": 696.92,
-    "max_price": 696.92,
-    "last_price": 696.92,
-    "ts": 1795296622.7
-  },
-  "B0FQV9BHYD": {
-    "title": "Mamaaura Purify Me Şampuan, Kepek Görünümünü Azaltmaya Yardı",
-    "min_price": 139.0,
-    "max_price": 139.0,
-    "last_price": 139.0,
-    "ts": 1795290021.3
   }
 }

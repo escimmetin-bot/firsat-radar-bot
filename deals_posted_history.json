@@ -1,12 +1,5 @@
 [
   {
-    "slug": "pantene-onar-c-koruyucu-ampuan-800-ml",
-    "title": "PANTENE Onarıcı & Koruyucu Şampuan 800 ml",
-    "category": "KİŞİSEL BAKIM FIRSATI",
-    "status": "posted",
-    "ts": 1795038364.0085683
-  },
-  {
     "slug": "puma-flyer-lite-4-ko-u-ayakkab-s-57-313499-3",
     "title": "Puma Flyer Lite 4 Koşu Ayakkabısı, 57-313499-3",
     "category": "MODA & GİYİM FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MODA & GİYİM FIRSATI",
     "status": "posted",
     "ts": 1796659180.2660842
+  },
+  {
+    "slug": "lego-disney-princess-karlar-lkesi-elsa-atosu-ve-ka",
+    "title": "LEGO Disney Princess Karlar Ülkesi Elsa Şatosu ve Kar Kızağı Macerası 43281",
+    "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
+    "status": "posted",
+    "ts": 1796746416.621196
   }
 ]
