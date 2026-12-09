@@ -1,12 +1,5 @@
 [
   {
-    "slug": "puma-flyer-lite-4-ko-u-ayakkab-s-57-313499-3",
-    "title": "Puma Flyer Lite 4 Koşu Ayakkabısı, 57-313499-3",
-    "category": "MODA & GİYİM FIRSATI",
-    "status": "posted",
-    "ts": 1795066538.8331184
-  },
-  {
     "slug": "kahve-d-nyas-s-cak-ikolata-1000g",
     "title": "Kahve Dünyası Sıcak Çikolata 1000g",
     "category": "MARKET & KAHVE FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
     "status": "posted",
     "ts": 1796746416.621196
+  },
+  {
+    "slug": "yayla-ko-ba-nohut-2-kg",
+    "title": "yayla Koçbaşı Nohut, 2 kg",
+    "category": "GÜNÜN FIRSATI",
+    "status": "posted",
+    "ts": 1796827261.43444
   }
 ]
