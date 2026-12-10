@@ -1,12 +1,5 @@
 [
   {
-    "slug": "kahve-d-nyas-s-cak-ikolata-1000g",
-    "title": "Kahve Dünyası Sıcak Çikolata 1000g",
-    "category": "MARKET & KAHVE FIRSATI",
-    "status": "posted",
-    "ts": 1795071815.6595612
-  },
-  {
     "slug": "philips-40w-led-ampul-6500k-beyaz-i-k-e27-normal-d",
     "title": "Philips 40W Led Ampul, 6500K Beyaz Işık, E27 Normal Duy",
     "category": "MUTFAK & EV FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "GÜNÜN FIRSATI",
     "status": "posted",
     "ts": 1796827261.43444
+  },
+  {
+    "slug": "florida-iconic-puslu-a-k-mavi-jean-pantolon-101038",
+    "title": "Florida Iconic Puslu Açık Mavi Jean Pantolon 1010381-A4216",
+    "category": "MODA & GİYİM FIRSATI",
+    "status": "posted",
+    "ts": 1796880557.922564
   }
 ]
