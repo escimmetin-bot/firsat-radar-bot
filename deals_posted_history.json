@@ -1,12 +1,5 @@
 [
   {
-    "slug": "ugreen-cat6-ethernet-kablosu-5-metre-siyah",
-    "title": "Ugreen CAT6 Ethernet Kablosu, 5 Metre, Siyah",
-    "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
-    "status": "posted",
-    "ts": 1795097963.4346514
-  },
-  {
     "slug": "oral-b-io-ultimate-clean-beyaz-di-f-r-as-yedek-ba-",
     "title": "Oral-B iO Ultimate Clean Beyaz Diş Fırçası Yedek Başlığı 2 Adet",
     "category": "KİŞİSEL BAKIM FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
     "status": "posted",
     "ts": 1796986971.3063064
+  },
+  {
+    "slug": "calvin-klein",
+    "title": "Calvin Klein Low Rise Trunk 3pk Boxer Külot Erkek",
+    "category": "MODA & GİYİM FIRSATI",
+    "status": "posted",
+    "ts": 1797105484.1480563
   }
 ]
