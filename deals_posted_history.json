@@ -1,12 +1,5 @@
 [
   {
-    "slug": "sensodyne-ok-y-nl-koruma-ferah-nefes-di-macunu-75m",
-    "title": "SENSODYNE Çok Yönlü Koruma Ferah Nefes Diş Macunu 75ml",
-    "category": "KİŞİSEL BAKIM FIRSATI",
-    "status": "posted",
-    "ts": 1795112549.5700638
-  },
-  {
     "slug": "bialetti-venus-4-cups-ocak-st-espresso-pi-irici-17",
     "title": "Bialetti - Venus: 4 Cups Ocak Üstü Espresso Pişirici - 170ml - Gümüş Renk - Paslanmaz Çelik Gövde - Patentli Güvenlik Valfi - Tüm Ocak Türleri İçin Uygundur (İndüksiyon Dahil)",
     "category": "MARKET & KAHVE FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
     "status": "posted",
     "ts": 1797333037.1134114
+  },
+  {
+    "slug": "jack-jones-jjaero-fermuarl-kap-onlu-sweatshirt-122",
+    "title": "Jack & Jones JJAERO Fermuarlı Kapüşonlu Sweatshirt, 12298494",
+    "category": "MODA & GİYİM FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1797397826.33448
   }
 ]
