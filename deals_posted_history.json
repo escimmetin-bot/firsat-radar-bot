@@ -1,12 +1,5 @@
 [
   {
-    "slug": "adidas-essentials-3-stripes-ceket-01-jm1056-2",
-    "title": "adidas Essentials 3 Stripes Ceket, 01-JM1056-2",
-    "category": "MODA & GİYİM FIRSATI",
-    "status": "posted",
-    "ts": 1795120154.544755
-  },
-  {
     "slug": "tepe-select-di-f-r-as-orta-boy-1-adet-konik-f-r-a-",
     "title": "TePe Select Diş Fırçası, Orta Boy, 1 Adet",
     "category": "KİŞİSEL BAKIM FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MARKET & TEMİZLİK FIRSATI",
     "status": "posted_telegram",
     "ts": 1797437692.667357
+  },
+  {
+    "slug": "philips-75w-led-ampul-6500k-beyaz-i-k-e27-normal-d",
+    "title": "Philips 75W Led Ampul, 6500K Beyaz Işık, E27 Normal Duy",
+    "category": "MUTFAK & EV FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1797502759.1805308
   }
 ]

@@ -1,24 +1,507 @@
 {
-  "B07MLLPVSD": {
-    "title": "Balparmak Yüksek Yayla Çiçek Balı (Özel Seçim) 850 Gr",
-    "min_price": 593.96,
-    "max_price": 593.96,
-    "last_price": 593.96,
-    "ts": 1797437660.4
+  "B07W4DH8JW": {
+    "title": "Logitech G G102 Kablolu Oyuncu Mouse, LIGHTSYNC RGB Aydınlat",
+    "min_price": 590.72,
+    "max_price": 590.72,
+    "last_price": 590.72,
+    "ts": 1797502726.6
   },
-  "B0CW1VXHH6": {
-    "title": "Kahve Dünyası Selection Kapsül Kahve 10'lu Kutu",
-    "min_price": 163.9,
-    "max_price": 163.9,
-    "last_price": 163.9,
-    "ts": 1797437657.3
+  "B0FTZDP21F": {
+    "title": "Puma Agile Lite Tr Koşu Ayakkabısı, 57-313739-1",
+    "min_price": 2359.48,
+    "max_price": 2359.48,
+    "last_price": 2359.48,
+    "ts": 1797502723.2
+  },
+  "B0DXL2X4VF": {
+    "title": "STANLEY IceFlow™ Aerolight™ Flip Straw 2.0 24oz Pipetli Term",
+    "min_price": 1499.0,
+    "max_price": 1499.0,
+    "last_price": 1499.0,
+    "ts": 1797502720.2
+  },
+  "B07NW26SK9": {
+    "title": "Philips 75W Led Ampul, 6500K Beyaz Işık, E27 Normal Duy",
+    "min_price": 119.97,
+    "max_price": 119.97,
+    "last_price": 119.97,
+    "ts": 1797502716.9
   },
   "B08VDP4Y3S": {
     "title": "JBL Tune 510BT Multi Connect Wireless Kulaklık, Beyaz",
     "min_price": 1599.0,
     "max_price": 1599.0,
     "last_price": 1599.0,
-    "ts": 1797437654.0
+    "ts": 1797502713.6
+  },
+  "B009PIIP82": {
+    "title": "Julius Meinl Präsident Blend Öğütülmüş Filtre Kahve, Orta Ka",
+    "min_price": 249.0,
+    "max_price": 300.39,
+    "last_price": 296.18,
+    "ts": 1797502710.3
+  },
+  "B009PIIMXA": {
+    "title": "Julius Meinl President Çekirdek Kahve, Orta Kavrulmuş, Class",
+    "min_price": 568.0,
+    "max_price": 636.2,
+    "last_price": 627.29,
+    "ts": 1797502710.3
+  },
+  "B09987F63Z": {
+    "title": "ANTHONY JACKSON",
+    "min_price": 696.92,
+    "max_price": 696.92,
+    "last_price": 696.92,
+    "ts": 1797502707.2
+  },
+  "B0CLM7WR2V": {
+    "title": "ANTHONY JACKSON",
+    "min_price": 507.42,
+    "max_price": 557.52,
+    "last_price": 507.42,
+    "ts": 1797502707.1
+  },
+  "B0CXXVH7Q6": {
+    "title": "Old Skool Kalemlik",
+    "min_price": 445.0,
+    "max_price": 445.0,
+    "last_price": 445.0,
+    "ts": 1797502707.1
+  },
+  "B096N3585F": {
+    "title": "eşofman altı erkek 2021 Eşofman Altı Erkek",
+    "min_price": 329.0,
+    "max_price": 329.0,
+    "last_price": 329.0,
+    "ts": 1797502707.1
+  },
+  "B08XZNX7LF": {
+    "title": "Sleep Tea Uyku Öncesi Rahatlatıcı Pasifloralı Bitki Çayı",
+    "min_price": 88.99,
+    "max_price": 88.99,
+    "last_price": 88.99,
+    "ts": 1797502707.0
+  },
+  "B077MKYM2P": {
+    "title": "Kar Maskesi Çift Yüzlü Örme Erkek Yetişkin Baş ve Yüzü Saran",
+    "min_price": 279.2,
+    "max_price": 279.2,
+    "last_price": 279.2,
+    "ts": 1797502707.0
+  },
+  "B08JQZ3NFJ": {
+    "title": "AL-star Siyah Metal Kutu",
+    "min_price": 146.73,
+    "max_price": 146.73,
+    "last_price": 146.73,
+    "ts": 1797502707.0
+  },
+  "B0CZ73RM99": {
+    "title": "JACK & JONES",
+    "min_price": 529.0,
+    "max_price": 529.0,
+    "last_price": 529.0,
+    "ts": 1797502707.0
+  },
+  "B0DFVJ5YG9": {
+    "title": "Evrensel Uluslararası Priz Fiş Adaptör Çevirici 16A 250V Sey",
+    "min_price": 127.86,
+    "max_price": 127.86,
+    "last_price": 127.86,
+    "ts": 1797502706.9
+  },
+  "B0BHH9V7JK": {
+    "title": "3'lü-6'lı Norveç Tipi Yünlü Kışlık Termal Erkek Çorap Seti",
+    "min_price": 494.93,
+    "max_price": 530.0,
+    "last_price": 530.0,
+    "ts": 1797502706.9
+  },
+  "B0C2DCNFH6": {
+    "title": "2'li-4'lü Alpaka Yünlü Termal Çizgi Desen Kadın Erkek Çorap ",
+    "min_price": 494.0,
+    "max_price": 494.0,
+    "last_price": 494.0,
+    "ts": 1797502706.9
+  },
+  "B08YJT48YP": {
+    "title": "Cin Portakallı Bisküvi 25 g x 36 Adet",
+    "min_price": 214.36,
+    "max_price": 214.36,
+    "last_price": 214.36,
+    "ts": 1797502706.8
+  },
+  "B0FKH96YTH": {
+    "title": "ANTHONY JACKSON",
+    "min_price": 3550.0,
+    "max_price": 3559.92,
+    "last_price": 3559.92,
+    "ts": 1797502706.8
+  },
+  "B0CBJZ6RP3": {
+    "title": "Cook Kesilmiş Doğal Pişirme Kağıdı, 37 x 42 cm, 16 Yaprak",
+    "min_price": 74.4,
+    "max_price": 74.4,
+    "last_price": 74.4,
+    "ts": 1797502703.7
+  },
+  "B09W5YXJ85": {
+    "title": "Cook Premium Filtre Kahve Kağıdı, Ebat 4, 80 Adet",
+    "min_price": 106.0,
+    "max_price": 125.3,
+    "last_price": 125.3,
+    "ts": 1797502703.7
+  },
+  "B0B46NWDXH": {
+    "title": "Baseus Crystal Shine 20W 120 cm Type-C to Lightning Şarj Kab",
+    "min_price": 379.0,
+    "max_price": 379.0,
+    "last_price": 379.0,
+    "ts": 1797502700.6
+  },
+  "B0GH85ZF3L": {
+    "title": "USB To Type-C Dönüştürücü/Çevirici, 3A Hızlı Şarj ve Veri Ak",
+    "min_price": 119.0,
+    "max_price": 119.0,
+    "last_price": 119.0,
+    "ts": 1797502700.5
+  },
+  "B0HCYVX2W8": {
+    "title": "Type-C to USB-A Dönüştürücü - USB 3.0 OTG Adaptör, 5 Gbps Yü",
+    "min_price": 98.0,
+    "max_price": 98.0,
+    "last_price": 98.0,
+    "ts": 1797502700.5
+  },
+  "B0HS4MTQGZ": {
+    "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg Monitör Stan",
+    "min_price": 999.0,
+    "max_price": 999.0,
+    "last_price": 999.0,
+    "ts": 1797502700.4
+  },
+  "B0FZSL68PP": {
+    "title": "KIOXIA EXCERIA G3 128GB microSDXC Hafıza Kartı – UHS-I U3 V3",
+    "min_price": 1044.05,
+    "max_price": 1044.05,
+    "last_price": 1044.05,
+    "ts": 1797502700.4
+  },
+  "B08F7SGLQ7": {
+    "title": "PANTENE Dökülme Karşıtı Şampuan 400 ml",
+    "min_price": 112.0,
+    "max_price": 112.0,
+    "last_price": 112.0,
+    "ts": 1797502697.2
+  },
+  "B0F4R2PB7N": {
+    "title": "L'Oreal Paris Elseve Komple Direnç Dökülme Karşıtı Şampuan 4",
+    "min_price": 94.44,
+    "max_price": 94.44,
+    "last_price": 94.44,
+    "ts": 1797502697.2
+  },
+  "B0GYT2G1DW": {
+    "title": "Pampers Aqua Soft Touch",
+    "min_price": 149.95,
+    "max_price": 149.95,
+    "last_price": 149.95,
+    "ts": 1797502697.2
+  },
+  "B09D8GG5FB": {
+    "title": "TAFT Power Kafein Wax 75 ml",
+    "min_price": 186.9,
+    "max_price": 186.9,
+    "last_price": 186.9,
+    "ts": 1797502697.2
+  },
+  "B08PRTYHTP": {
+    "title": "L'Oreal Paris Men Expert Hydra Energetic Taurin İçeren Duş J",
+    "min_price": 181.61,
+    "max_price": 181.61,
+    "last_price": 181.61,
+    "ts": 1797502697.1
+  },
+  "B07G11FPWY": {
+    "title": "NIVEA Creme Nemlendirici Bakım Kremi 250 ml,Eucerit, El,Yüz,",
+    "min_price": 150.0,
+    "max_price": 150.0,
+    "last_price": 150.0,
+    "ts": 1797502697.1
+  },
+  "B000Q31IDE": {
+    "title": "Avene-Termal Su - Eau Thermal Water Sprey 50 ml 328277903557",
+    "min_price": 177.0,
+    "max_price": 177.0,
+    "last_price": 177.0,
+    "ts": 1797502697.0
+  },
+  "B0817ZX327": {
+    "title": "Duru Fresh Sensations Okyanus Esintisi Duş Sabunu, 600 gr",
+    "min_price": 103.19,
+    "max_price": 104.72,
+    "last_price": 104.72,
+    "ts": 1797502696.9
+  },
+  "B091HT6N5T": {
+    "title": "Amazon market mutfak Ürünü",
+    "min_price": 119.9,
+    "max_price": 132.9,
+    "last_price": 132.9,
+    "ts": 1797502695.8
+  },
+  "625815946X": {
+    "title": "Amazon market mutfak Ürünü",
+    "min_price": 149.5,
+    "max_price": 149.5,
+    "last_price": 149.5,
+    "ts": 1797502695.7
+  },
+  "B086697XDN": {
+    "title": "StopEver Lady Comfort Adet Ağrıları İçin 2li Isı Pedi",
+    "min_price": 67.52,
+    "max_price": 67.52,
+    "last_price": 67.52,
+    "ts": 1797502695.7
+  },
+  "B0DFVQW62F": {
+    "title": "URUCHI Xiaomi Redmi 13 4G İle Uyumlu Hizalama Aparatlı ve Ta",
+    "min_price": 169.0,
+    "max_price": 169.0,
+    "last_price": 169.0,
+    "ts": 1797502695.6
+  },
+  "B0GYT3XPMP": {
+    "title": "Pampers Aqua Soft Touch Bebek Islak Havlu 6 Paket 360 Yaprak",
+    "min_price": 999.0,
+    "max_price": 999.0,
+    "last_price": 999.0,
+    "ts": 1797502693.9
+  },
+  "B07T7M2VT2": {
+    "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Aras",
+    "min_price": 1999.0,
+    "max_price": 1999.0,
+    "last_price": 1999.0,
+    "ts": 1797502693.8
+  },
+  "B0DP7NVWMD": {
+    "title": "Oral-B iO Gentle Care Beyaz Diş Fırçası Yedek Başlığı 4 Adet",
+    "min_price": 599.0,
+    "max_price": 599.0,
+    "last_price": 599.0,
+    "ts": 1797502693.8
+  },
+  "B07L7RCGJC": {
+    "title": "Raid Likit Elektrik Makine ve 45 Gece Yedek (Sivrisineklere ",
+    "min_price": 159.36,
+    "max_price": 159.36,
+    "last_price": 159.36,
+    "ts": 1797502692.6
+  },
+  "B0FH55JD6V": {
+    "title": "Züber Ice Tea Şeftali 250ml x 24 Adet",
+    "min_price": 911.05,
+    "max_price": 949.0,
+    "last_price": 911.05,
+    "ts": 1797502690.8
+  },
+  "B08YJT5JT6": {
+    "title": "Eti Popkek Vişneli Kek 60 g x 24 Adet",
+    "min_price": 327.24,
+    "max_price": 348.35,
+    "last_price": 333.51,
+    "ts": 1797502690.8
+  },
+  "B01CE3D2DM": {
+    "title": "Red Bull Enerji İçeceği 250 ML (1 Paket, 250 ML x 6 Adet), E",
+    "min_price": 353.47,
+    "max_price": 353.47,
+    "last_price": 353.47,
+    "ts": 1797502690.8
+  },
+  "B0CW1VXHH6": {
+    "title": "Kahve Dünyası Selection Kapsül Kahve 10'lu Kutu",
+    "min_price": 163.9,
+    "max_price": 163.9,
+    "last_price": 163.9,
+    "ts": 1797502690.7
+  },
+  "B0C2D3XZNB": {
+    "title": "Eti Browni Intense Gold Çikolatalı Kek 48 g x 16 Adet",
+    "min_price": 303.01,
+    "max_price": 322.54,
+    "last_price": 308.81,
+    "ts": 1797502690.7
+  },
+  "B07MLLPVSD": {
+    "title": "Balparmak Yüksek Yayla Çiçek Balı (Özel Seçim) 850 Gr",
+    "min_price": 593.96,
+    "max_price": 593.96,
+    "last_price": 593.96,
+    "ts": 1797502689.4
+  },
+  "B0177IQTXO": {
+    "title": "Ferrero Rocher Çikolata 16'lı 200 Gr",
+    "min_price": 259.0,
+    "max_price": 279.0,
+    "last_price": 272.95,
+    "ts": 1797502689.3
+  },
+  "B0DFHKSLLP": {
+    "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül K",
+    "min_price": 399.9,
+    "max_price": 589.9,
+    "last_price": 399.9,
+    "ts": 1797502689.3
+  },
+  "B0CMMLKWMG": {
+    "title": "Sütas Kaşar Peyniri 1000 g x 2 adet",
+    "min_price": 1005.0,
+    "max_price": 1019.0,
+    "last_price": 1019.0,
+    "ts": 1797502689.3
+  },
+  "B0C34L9DWR": {
+    "title": "Palamidas 3 Lt Özel Harman Soğuk Sıkım Natürel Sızma Zeytiny",
+    "min_price": 970.0,
+    "max_price": 970.0,
+    "last_price": 970.0,
+    "ts": 1797502689.2
+  },
+  "B0HQTRHR1G": {
+    "title": "Adidas TERREX EASTRAIL 3 Erkek Outdoor Ayakkabısı JR4001 Siy",
+    "min_price": 3479.34,
+    "max_price": 3479.34,
+    "last_price": 3479.34,
+    "ts": 1797502687.6
+  },
+  "B0GV1R3WC8": {
+    "title": "Camper Erkek Twins K100718-006",
+    "min_price": 4499.55,
+    "max_price": 4499.55,
+    "last_price": 4499.55,
+    "ts": 1797502687.5
+  },
+  "B0FH7GHKGB": {
+    "title": "CAMPER Pelotas Athens AyakkabıErkek",
+    "min_price": 4499.55,
+    "max_price": 4499.55,
+    "last_price": 4499.55,
+    "ts": 1797502686.4
+  },
+  "B0GRBF6DS7": {
+    "title": "Amazon tişört pantolon giyim Ürünü",
+    "min_price": 696.92,
+    "max_price": 722.41,
+    "last_price": 722.41,
+    "ts": 1797502684.8
+  },
+  "B07813KG4V": {
+    "title": "UNDER ARMOUR Erkek Tech 2.0 1/2 Zip Uzun Kol Tişört",
+    "min_price": 1882.11,
+    "max_price": 1882.11,
+    "last_price": 1882.11,
+    "ts": 1797502684.8
+  },
+  "B0HR1W2QQZ": {
+    "title": "GoWith Termal Outdoor Tam Fermuarlı 3 Cepli Erkek Polar Ceke",
+    "min_price": 740.51,
+    "max_price": 740.51,
+    "last_price": 740.51,
+    "ts": 1797502684.8
+  },
+  "B0CK8MDN81": {
+    "title": "Anthony Jackson 5'li Kutu Premium RİBANA Erkek Atlet SEZAR E",
+    "min_price": 659.54,
+    "max_price": 722.41,
+    "last_price": 722.41,
+    "ts": 1797502684.7
+  },
+  "B0FTTB7K5Z": {
+    "title": "Anthony Jackson Premium Erkek Triko Kazak Tomasso",
+    "min_price": 722.41,
+    "max_price": 722.41,
+    "last_price": 722.41,
+    "ts": 1797502684.7
+  },
+  "B08G1SD21X": {
+    "title": "Levi's Original Housemark Tee Tişört Erkek",
+    "min_price": 726.88,
+    "max_price": 726.88,
+    "last_price": 726.88,
+    "ts": 1797502684.7
+  },
+  "B0CLDPL3WP": {
+    "title": "Anthony Jackson 6 Çift Kutulu BAMBU Premium Klasik Erkek Çor",
+    "min_price": 465.28,
+    "max_price": 491.92,
+    "last_price": 491.92,
+    "ts": 1797502683.6
+  },
+  "B0CB4DCX5D": {
+    "title": "Anthony Jackson Likralı 6'lı Kutu Premium Erkek Boxer Color",
+    "min_price": 696.92,
+    "max_price": 696.92,
+    "last_price": 696.92,
+    "ts": 1797502683.6
+  },
+  "B0DC1246ZD": {
+    "title": "Anthony Jackson 3'lü Kutu Premium Erkek Tişört Starlight",
+    "min_price": 794.57,
+    "max_price": 811.72,
+    "last_price": 811.72,
+    "ts": 1797502683.5
+  },
+  "B0CCW8V5N6": {
+    "title": "6'lı Kutu Premium Likralı Erkek Boxer",
+    "min_price": 696.92,
+    "max_price": 696.92,
+    "last_price": 696.92,
+    "ts": 1797502683.5
+  },
+  "B0F32SS1D2": {
+    "title": "STANLEY Cafe To-Go Travel Mug 12oz Termos Bardak 0.35 Litre ",
+    "min_price": 1399.0,
+    "max_price": 1399.0,
+    "last_price": 1399.0,
+    "ts": 1797502681.9
+  },
+  "B0FY3RQHNQ": {
+    "title": "Kıwı Ksm-2442 Yapışmaz Plakalı Paslanmaz Çelik Waffle Makine",
+    "min_price": 1052.7,
+    "max_price": 1052.7,
+    "last_price": 1052.7,
+    "ts": 1797502681.8
+  },
+  "B0D6RW4V2N": {
+    "title": "Digithome Bambu Kirli Sepetli 3 Raflı Çok Amaçlı Banyo Düzen",
+    "min_price": 2989.0,
+    "max_price": 3699.0,
+    "last_price": 3699.0,
+    "ts": 1797502681.8
+  },
+  "B0FSSJZ7TQ": {
+    "title": "Magly Manyetik Yapı Blokları – Çocuklar İçin Renkli 3 Boyutl",
+    "min_price": 1646.5,
+    "max_price": 1780.5,
+    "last_price": 1780.5,
+    "ts": 1797502678.1
+  },
+  "B0G3PRDDW5": {
+    "title": "Oral White Paslanmaz Çelik Dil Temizleyici ve Dil Sıyırıcı, ",
+    "min_price": 144.79,
+    "max_price": 144.99,
+    "last_price": 144.79,
+    "ts": 1797502675.7
+  },
+  "B0GK9FV3ZM": {
+    "title": "Little Green Mini",
+    "min_price": 3499.0,
+    "max_price": 3499.0,
+    "last_price": 3499.0,
+    "ts": 1797502675.6
   },
   "B0GYS3RV2S": {
     "title": "EMSAN Urban Midi Çaydanlık Takımı 1,35l & 1,95l",
@@ -41,117 +524,12 @@
     "last_price": 1999.0,
     "ts": 1797437644.0
   },
-  "B009PIIP82": {
-    "title": "Julius Meinl Präsident Blend Öğütülmüş Filtre Kahve, Orta Ka",
-    "min_price": 249.0,
-    "max_price": 300.39,
-    "last_price": 296.18,
-    "ts": 1797437640.9
-  },
-  "B0177IQTXO": {
-    "title": "Ferrero Rocher Çikolata 16'lı 200 Gr",
-    "min_price": 259.0,
-    "max_price": 279.0,
-    "last_price": 279.0,
-    "ts": 1797437640.8
-  },
-  "B009PIIMXA": {
-    "title": "Julius Meinl President Çekirdek Kahve, Orta Kavrulmuş, Class",
-    "min_price": 568.0,
-    "max_price": 636.2,
-    "last_price": 627.29,
-    "ts": 1797437640.8
-  },
-  "B0CLM7WR2V": {
-    "title": "ANTHONY JACKSON",
-    "min_price": 507.42,
-    "max_price": 557.52,
-    "last_price": 507.42,
-    "ts": 1797437637.7
-  },
-  "B0CXXVH7Q6": {
-    "title": "Old Skool Kalemlik",
-    "min_price": 445.0,
-    "max_price": 445.0,
-    "last_price": 445.0,
-    "ts": 1797437637.6
-  },
-  "B096N3585F": {
-    "title": "eşofman altı erkek 2021 Eşofman Altı Erkek",
-    "min_price": 329.0,
-    "max_price": 329.0,
-    "last_price": 329.0,
-    "ts": 1797437637.6
-  },
-  "B08XZNX7LF": {
-    "title": "Sleep Tea Uyku Öncesi Rahatlatıcı Pasifloralı Bitki Çayı",
-    "min_price": 88.99,
-    "max_price": 88.99,
-    "last_price": 88.99,
-    "ts": 1797437637.5
-  },
-  "B077MKYM2P": {
-    "title": "Kar Maskesi Çift Yüzlü Örme Erkek Yetişkin Baş ve Yüzü Saran",
-    "min_price": 279.2,
-    "max_price": 279.2,
-    "last_price": 279.2,
-    "ts": 1797437637.5
-  },
   "B0CV7NCY8T": {
     "title": "JACK & JONES",
     "min_price": 305.0,
     "max_price": 305.0,
     "last_price": 305.0,
     "ts": 1797437637.5
-  },
-  "B08JQZ3NFJ": {
-    "title": "AL-star Siyah Metal Kutu",
-    "min_price": 146.73,
-    "max_price": 146.73,
-    "last_price": 146.73,
-    "ts": 1797437637.4
-  },
-  "B0CZ73RM99": {
-    "title": "JACK & JONES",
-    "min_price": 529.0,
-    "max_price": 529.0,
-    "last_price": 529.0,
-    "ts": 1797437637.4
-  },
-  "B0DFVJ5YG9": {
-    "title": "Evrensel Uluslararası Priz Fiş Adaptör Çevirici 16A 250V Sey",
-    "min_price": 127.86,
-    "max_price": 127.86,
-    "last_price": 127.86,
-    "ts": 1797437637.3
-  },
-  "B0BHH9V7JK": {
-    "title": "3'lü-6'lı Norveç Tipi Yünlü Kışlık Termal Erkek Çorap Seti",
-    "min_price": 494.93,
-    "max_price": 530.0,
-    "last_price": 530.0,
-    "ts": 1797437637.2
-  },
-  "B08YJT48YP": {
-    "title": "Cin Portakallı Bisküvi 25 g x 36 Adet",
-    "min_price": 214.36,
-    "max_price": 214.36,
-    "last_price": 214.36,
-    "ts": 1797437637.2
-  },
-  "B0FKH96YTH": {
-    "title": "ANTHONY JACKSON",
-    "min_price": 3550.0,
-    "max_price": 3559.92,
-    "last_price": 3559.92,
-    "ts": 1797437637.2
-  },
-  "B0CBJZ6RP3": {
-    "title": "Cook Kesilmiş Doğal Pişirme Kağıdı, 37 x 42 cm, 16 Yaprak",
-    "min_price": 74.4,
-    "max_price": 74.4,
-    "last_price": 74.4,
-    "ts": 1797437634.1
   },
   "B07N2W64V4": {
     "title": "Serve Deep Mekanik Kurşun Kalem, Metalik Yeşil, 0.7 mm",
@@ -160,61 +538,12 @@
     "last_price": 241.18,
     "ts": 1797437634.1
   },
-  "B09W5YXJ85": {
-    "title": "Cook Premium Filtre Kahve Kağıdı, Ebat 4, 80 Adet",
-    "min_price": 106.0,
-    "max_price": 125.3,
-    "last_price": 125.3,
-    "ts": 1797437634.0
-  },
   "B0H637NYKW": {
     "title": "Baseus Crystal Hızlı Şarj C+Lightning Uyumlu 20W 1m Data Kab",
     "min_price": 349.0,
     "max_price": 349.0,
     "last_price": 349.0,
     "ts": 1797437631.0
-  },
-  "B0B46NWDXH": {
-    "title": "Baseus Crystal Shine 20W 120 cm Type-C to Lightning Şarj Kab",
-    "min_price": 379.0,
-    "max_price": 379.0,
-    "last_price": 379.0,
-    "ts": 1797437630.9
-  },
-  "B0GH85ZF3L": {
-    "title": "USB To Type-C Dönüştürücü/Çevirici, 3A Hızlı Şarj ve Veri Ak",
-    "min_price": 119.0,
-    "max_price": 119.0,
-    "last_price": 119.0,
-    "ts": 1797437630.9
-  },
-  "B0HCYVX2W8": {
-    "title": "Type-C to USB-A Dönüştürücü - USB 3.0 OTG Adaptör, 5 Gbps Yü",
-    "min_price": 98.0,
-    "max_price": 98.0,
-    "last_price": 98.0,
-    "ts": 1797437630.8
-  },
-  "B0HS4MTQGZ": {
-    "title": "NB Ergonomic NB A7 17-32inch SMOOVEX PRO 2-9 kg Monitör Stan",
-    "min_price": 999.0,
-    "max_price": 999.0,
-    "last_price": 999.0,
-    "ts": 1797437630.8
-  },
-  "B0FZSL68PP": {
-    "title": "KIOXIA EXCERIA G3 128GB microSDXC Hafıza Kartı – UHS-I U3 V3",
-    "min_price": 1044.05,
-    "max_price": 1044.05,
-    "last_price": 1044.05,
-    "ts": 1797437630.7
-  },
-  "B08F7SGLQ7": {
-    "title": "PANTENE Dökülme Karşıtı Şampuan 400 ml",
-    "min_price": 112.0,
-    "max_price": 112.0,
-    "last_price": 112.0,
-    "ts": 1797437627.6
   },
   "B0CDHGZZ9P": {
     "title": "Selpak Professional Premium Havlu Kağıt, 8 Rulo",
@@ -237,33 +566,12 @@
     "last_price": 151.9,
     "ts": 1797437627.5
   },
-  "B0817ZX327": {
-    "title": "Duru Fresh Sensations Okyanus Esintisi Duş Sabunu, 600 gr",
-    "min_price": 103.19,
-    "max_price": 104.72,
-    "last_price": 104.72,
-    "ts": 1797437627.4
-  },
-  "B0F4R2PB7N": {
-    "title": "L'Oreal Paris Elseve Komple Direnç Dökülme Karşıtı Şampuan 4",
-    "min_price": 94.44,
-    "max_price": 94.44,
-    "last_price": 94.44,
-    "ts": 1797437627.4
-  },
   "B0F4XVLJZC": {
     "title": "L'Oreal Paris Elseve Dream Long Onarıcı Bakım Şampuanı 400 m",
     "min_price": 99.0,
     "max_price": 99.0,
     "last_price": 99.0,
     "ts": 1797437627.4
-  },
-  "625815946X": {
-    "title": "Amazon market mutfak Ürünü",
-    "min_price": 149.5,
-    "max_price": 149.5,
-    "last_price": 149.5,
-    "ts": 1797437627.2
   },
   "B00KBPVTE0": {
     "title": "Raid Sinek Öldürücü Sprey 300 ml (Sivrisinek ve Karasinekler",
@@ -286,13 +594,6 @@
     "last_price": 78.54,
     "ts": 1797437625.4
   },
-  "B0DFVQW62F": {
-    "title": "URUCHI Xiaomi Redmi 13 4G İle Uyumlu Hizalama Aparatlı ve Ta",
-    "min_price": 169.0,
-    "max_price": 169.0,
-    "last_price": 169.0,
-    "ts": 1797437625.3
-  },
   "B07VX3ZNY6": {
     "title": "DURU Natural Olive Zeytinyağlı Sabun, 150 Gramx4",
     "min_price": 99.0,
@@ -300,25 +601,11 @@
     "last_price": 104.72,
     "ts": 1797437625.3
   },
-  "B086697XDN": {
-    "title": "StopEver Lady Comfort Adet Ağrıları İçin 2li Isı Pedi",
-    "min_price": 67.52,
-    "max_price": 67.52,
-    "last_price": 67.52,
-    "ts": 1797437625.3
-  },
   "B0FSLKLTMX": {
     "title": "Philips Sonicare Kompakt Ağız Duşu, 3 Modlu, 200ml Su Haznel",
     "min_price": 2805.0,
     "max_price": 2805.0,
     "last_price": 2805.0,
-    "ts": 1797437622.8
-  },
-  "B07T7M2VT2": {
-    "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Aras",
-    "min_price": 1999.0,
-    "max_price": 1999.0,
-    "last_price": 1999.0,
     "ts": 1797437622.8
   },
   "B07KCX1P27": {
@@ -334,20 +621,6 @@
     "max_price": 2029.93,
     "last_price": 2029.93,
     "ts": 1797437618.7
-  },
-  "B0C2D3XZNB": {
-    "title": "Eti Browni Intense Gold Çikolatalı Kek 48 g x 16 Adet",
-    "min_price": 303.01,
-    "max_price": 322.54,
-    "last_price": 308.81,
-    "ts": 1797437618.6
-  },
-  "B0FH55JD6V": {
-    "title": "Züber Ice Tea Şeftali 250ml x 24 Adet",
-    "min_price": 911.05,
-    "max_price": 949.0,
-    "last_price": 911.05,
-    "ts": 1797437618.5
   },
   "B08QNRCS26": {
     "title": "Julius Meinl Jubilaum Öğütülmüş Filtre Kahve 220 Gram",
@@ -369,27 +642,6 @@
     "max_price": 507.6,
     "last_price": 507.6,
     "ts": 1797437618.3
-  },
-  "B08YJT5JT6": {
-    "title": "Eti Popkek Vişneli Kek 60 g x 24 Adet",
-    "min_price": 327.24,
-    "max_price": 348.35,
-    "last_price": 333.51,
-    "ts": 1797437616.3
-  },
-  "B0DFHKSLLP": {
-    "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül K",
-    "min_price": 399.9,
-    "max_price": 589.9,
-    "last_price": 399.9,
-    "ts": 1797437616.2
-  },
-  "B0CMMLKWMG": {
-    "title": "Sütas Kaşar Peyniri 1000 g x 2 adet",
-    "min_price": 1005.0,
-    "max_price": 1019.0,
-    "last_price": 1019.0,
-    "ts": 1797437616.2
   },
   "B0GFG7B8WV": {
     "title": "Camper Erkek Pix K101076-008",
@@ -489,13 +741,6 @@
     "last_price": 778.92,
     "ts": 1797437608.0
   },
-  "B0FY3RQHNQ": {
-    "title": "Kıwı Ksm-2442 Yapışmaz Plakalı Paslanmaz Çelik Waffle Makine",
-    "min_price": 1052.7,
-    "max_price": 1052.7,
-    "last_price": 1052.7,
-    "ts": 1797437605.9
-  },
   "B0F5X3QH1H": {
     "title": "STANLEY IceFlow™ Aerolight™ Flip Straw 2.0 24oz Pipetli Term",
     "min_price": 1499.0,
@@ -509,20 +754,6 @@
     "max_price": 1399.0,
     "last_price": 1399.0,
     "ts": 1797437605.9
-  },
-  "B0FSSJZ7TQ": {
-    "title": "Magly Manyetik Yapı Blokları – Çocuklar İçin Renkli 3 Boyutl",
-    "min_price": 1646.5,
-    "max_price": 1780.5,
-    "last_price": 1780.5,
-    "ts": 1797437600.7
-  },
-  "B0G3PRDDW5": {
-    "title": "Oral White Paslanmaz Çelik Dil Temizleyici ve Dil Sıyırıcı, ",
-    "min_price": 144.79,
-    "max_price": 144.99,
-    "last_price": 144.79,
-    "ts": 1797437597.1
   },
   "B0DDKST7YV": {
     "title": "210 cm Yoğun 860 Dal Premium Yılbaşı Çam Ağacı – Demir Gövde",
@@ -622,13 +853,6 @@
     "last_price": 3016.72,
     "ts": 1797397776.9
   },
-  "B09987F63Z": {
-    "title": "ANTHONY JACKSON",
-    "min_price": 696.92,
-    "max_price": 696.92,
-    "last_price": 696.92,
-    "ts": 1797397776.8
-  },
   "B0FTTLMR88": {
     "title": "ANTHONY JACKSON",
     "min_price": 696.92,
@@ -691,13 +915,6 @@
     "max_price": 277.61,
     "last_price": 277.61,
     "ts": 1797397763.3
-  },
-  "B01CE3D2DM": {
-    "title": "Red Bull Enerji İçeceği 250 ML (1 Paket, 250 ML x 6 Adet), E",
-    "min_price": 353.47,
-    "max_price": 353.47,
-    "last_price": 353.47,
-    "ts": 1797397760.1
   },
   "B0DRCT54XG": {
     "title": "Eti Karam Gurme (1 Kutu 18 Adet)",
@@ -860,13 +1077,6 @@
     "last_price": 989.9,
     "ts": 1797397749.8
   },
-  "B0F32SS1D2": {
-    "title": "STANLEY Cafe To-Go Travel Mug 12oz Termos Bardak 0.35 Litre ",
-    "min_price": 1399.0,
-    "max_price": 1399.0,
-    "last_price": 1399.0,
-    "ts": 1797397749.7
-  },
   "B0FL2CYSG7": {
     "title": "STANLEY Adventure To-Go 1 L Termos 1 Litre - Beyaz (Frost) |",
     "min_price": 1999.0,
@@ -915,13 +1125,6 @@
     "max_price": 340.0,
     "last_price": 340.0,
     "ts": 1797397742.4
-  },
-  "B0GK9FV3ZM": {
-    "title": "Little Green Mini",
-    "min_price": 3499.0,
-    "max_price": 3499.0,
-    "last_price": 3499.0,
-    "ts": 1797397742.3
   },
   "B00E3FQZK2": {
     "title": "yayla Gıda yayla Gönen Baldo Pirinç, 2 kg",
@@ -1077,26 +1280,12 @@
     "last_price": 650.0,
     "ts": 1797332956.1
   },
-  "B0CLDPL3WP": {
-    "title": "Anthony Jackson 6 Çift Kutulu BAMBU Premium Klasik Erkek Çor",
-    "min_price": 465.28,
-    "max_price": 491.92,
-    "last_price": 491.92,
-    "ts": 1797332954.8
-  },
   "B0CB4D97FH": {
     "title": "Anthony Jackson Likralı 6'lı Kutu Premium Erkek Boxer Color",
     "min_price": 696.92,
     "max_price": 696.92,
     "last_price": 696.92,
     "ts": 1797332954.8
-  },
-  "B0DC1246ZD": {
-    "title": "Anthony Jackson 3'lü Kutu Premium Erkek Tişört Starlight",
-    "min_price": 794.57,
-    "max_price": 811.72,
-    "last_price": 811.72,
-    "ts": 1797332954.7
   },
   "B0000AN3QH": {
     "title": "Bialetti Moka Express Espresso Cezvesi, 1 Kişilik, 50 ml Hac",
@@ -1125,13 +1314,6 @@
     "max_price": 4499.0,
     "last_price": 4224.0,
     "ts": 1797332952.6
-  },
-  "B0C2DCNFH6": {
-    "title": "GoWith 2'li-4'lü Alpaka Yünlü Termal Çizgi Desen Kadın Erkek",
-    "min_price": 494.0,
-    "max_price": 494.0,
-    "last_price": 494.0,
-    "ts": 1797255758.5
   },
   "B08VKCPY32": {
     "title": "Gillette Venus ComfortGlide Sugarberry Kokulu Miami Kadın 3'",
@@ -1175,26 +1357,12 @@
     "last_price": 89.9,
     "ts": 1797255729.4
   },
-  "B07L7RCGJC": {
-    "title": "Raid Likit Elektrik Makine ve 45 Gece Yedek (Sivrisineklere ",
-    "min_price": 159.36,
-    "max_price": 159.36,
-    "last_price": 159.36,
-    "ts": 1797255729.2
-  },
   "B07YCRDLQZ": {
     "title": "Finish Bulaşık Makinesi Parlatıcı & Kurutucu Limonlu (1 x 80",
     "min_price": 157.16,
     "max_price": 159.9,
     "last_price": 157.16,
     "ts": 1797255728.9
-  },
-  "B0GYT3XPMP": {
-    "title": "Pampers Aqua Soft Touch Bebek Islak Havlu 6 Paket 360 Yaprak",
-    "min_price": 999.0,
-    "max_price": 999.0,
-    "last_price": 999.0,
-    "ts": 1797255725.1
   },
   "B0FJ1XV566": {
     "title": "Fairy Platinum Bulaşık Makinesi Deterjanı Kapsülü/Tableti 50",
@@ -1272,13 +1440,6 @@
     "max_price": 892.42,
     "last_price": 892.42,
     "ts": 1797255713.0
-  },
-  "B0GRBF6DS7": {
-    "title": "Amazon tişört pantolon giyim Ürünü",
-    "min_price": 696.92,
-    "max_price": 722.41,
-    "last_price": 722.41,
-    "ts": 1797255712.9
   },
   "B0CK8NVVMV": {
     "title": "Anthony Jackson 5'li Kutu Premium RİBANA Erkek Atlet SEZAR E",
@@ -5179,13 +5340,6 @@
     "last_price": 2339.99,
     "ts": 1795866096.2
   },
-  "B0CK8MDN81": {
-    "title": "ANTHONY JACKSON",
-    "min_price": 659.54,
-    "max_price": 666.2,
-    "last_price": 659.54,
-    "ts": 1795866087.1
-  },
   "B0GDV6T4DW": {
     "title": "Lufian Erkek Charms Eşofman Üst 112050078 Siyah",
     "min_price": 1699.99,
@@ -5402,13 +5556,6 @@
     "max_price": 479.2,
     "last_price": 479.1,
     "ts": 1795859050.7
-  },
-  "B091HT6N5T": {
-    "title": "Amazon kahve market Ürünü",
-    "min_price": 119.9,
-    "max_price": 119.9,
-    "last_price": 119.9,
-    "ts": 1795859048.6
   },
   "B0BYD7K1QT": {
     "title": "Nescafe Dolce Gusto Americano 48 Kapsül 136 Gr x 3",
@@ -8028,13 +8175,6 @@
     "last_price": 2490.0,
     "ts": 1795722961.1
   },
-  "B0D6RW4V2N": {
-    "title": "Digithome Bambu Kirli Sepetli 3 Raflı Çok Amaçlı Banyo Düzen",
-    "min_price": 2989.0,
-    "max_price": 2989.0,
-    "last_price": 2989.0,
-    "ts": 1795722961.0
-  },
   "B0CLV7GMXT": {
     "title": "BRITA MAXTRA Pro Kireç Uzmanı Yedek Su Arıtma Filtresi, 6’lı",
     "min_price": 1212.58,
@@ -8238,13 +8378,6 @@
     "last_price": 696.92,
     "ts": 1795712281.2
   },
-  "B0CCW8V5N6": {
-    "title": "6'lı Kutu Premium Likralı Erkek Boxer",
-    "min_price": 696.92,
-    "max_price": 696.92,
-    "last_price": 696.92,
-    "ts": 1795712279.4
-  },
   "B0DC14P6T1": {
     "title": "Anthony Jackson 3'lü Kutu Premium Erkek Tişört Starlight",
     "min_price": 891.9,
@@ -8293,13 +8426,6 @@
     "max_price": 367.43,
     "last_price": 367.43,
     "ts": 1795708430.7
-  },
-  "B0CB4DCX5D": {
-    "title": "Anthony Jackson Likralı 6'lı Kutu Premium Erkek Boxer Color",
-    "min_price": 696.92,
-    "max_price": 696.92,
-    "last_price": 696.92,
-    "ts": 1795708428.9
   },
   "B0G13BHWDP": {
     "title": "Jack & Jones Kapüşonlu Baskılı Sweatshirt, 12298491",
@@ -10372,131 +10498,5 @@
     "max_price": 3695.52,
     "last_price": 3695.52,
     "ts": 1795499571.6
-  },
-  "B0FPRJTF86": {
-    "title": "Stanley Quencher Pipetli Termos Bardak, 1.18 L",
-    "min_price": 1694.96,
-    "max_price": 1694.96,
-    "last_price": 1694.96,
-    "ts": 1795499570.2
-  },
-  "B0C4Q9DXF9": {
-    "title": "Palmolive Moments Lavanta Yağları ve Böğürtlen ile Nemlendir",
-    "min_price": 292.5,
-    "max_price": 292.5,
-    "last_price": 292.5,
-    "ts": 1795499567.3
-  },
-  "B00OEG71GM": {
-    "title": "DURU Saf&Doğal Gül Sabun, 150 Gramx4",
-    "min_price": 99.5,
-    "max_price": 99.5,
-    "last_price": 99.5,
-    "ts": 1795499564.2
-  },
-  "B00OEFM41K": {
-    "title": "DURU Saf&Doğal Lavanta Sabun, 150 Gramx4",
-    "min_price": 99.5,
-    "max_price": 99.5,
-    "last_price": 99.5,
-    "ts": 1795499564.2
-  },
-  "B0C5X8B3ZH": {
-    "title": "Finish Ultimate 22 Kapsül Bulaşık Makinesi Deterjanı Tableti",
-    "min_price": 215.55,
-    "max_price": 215.55,
-    "last_price": 215.55,
-    "ts": 1795499564.1
-  },
-  "B07WZPNLB2": {
-    "title": "Zwilling 326050000 V-Edge Bıçak Bileyici, Siyah, 8 cm",
-    "min_price": 3949.99,
-    "max_price": 3949.99,
-    "last_price": 3949.99,
-    "ts": 1795470275.5
-  },
-  "B0CD5T778W": {
-    "title": "00177 Comfort Siyah Jean Pantolon 0017783046",
-    "min_price": 1189.99,
-    "max_price": 1189.99,
-    "last_price": 1189.99,
-    "ts": 1795470269.5
-  },
-  "B0CDV22H1Q": {
-    "title": "Hunter 90lar TOKK Rinse Jean Pantolon 0020283045",
-    "min_price": 1259.99,
-    "max_price": 1259.99,
-    "last_price": 1259.99,
-    "ts": 1795470266.4
-  },
-  "B0H1YLSMCL": {
-    "title": "MVJNS Baskılı Lacivert Eşofman Altı 0010645-70490",
-    "min_price": 769.99,
-    "max_price": 769.99,
-    "last_price": 769.99,
-    "ts": 1795470263.4
-  },
-  "B0HFG3SF2X": {
-    "title": "PAPIA Home Asmalı Havlu 250 Yaprak 1 Paket",
-    "min_price": 128.9,
-    "max_price": 128.9,
-    "last_price": 128.9,
-    "ts": 1795470236.8
-  },
-  "B074PT2HZ8": {
-    "title": "KAHVE DUNYASI Kahve Dünyası Bitter Gofrik, 24'lü",
-    "min_price": 777.16,
-    "max_price": 777.16,
-    "last_price": 777.16,
-    "ts": 1795470231.7
-  },
-  "B0FXN1Z4J8": {
-    "title": "Under Armour Ua Surge 5 Koşu AyakkabısıErkek | Sokak koşu ay",
-    "min_price": 2935.01,
-    "max_price": 2935.01,
-    "last_price": 2935.01,
-    "ts": 1795470228.4
-  },
-  "B0FH245N71": {
-    "title": "X-Ray 3 Unisex Bej Sneaker Ayakkabı 39906419",
-    "min_price": 3058.9,
-    "max_price": 3058.9,
-    "last_price": 3058.9,
-    "ts": 1795470228.3
-  },
-  "B0CD5TMHVS": {
-    "title": "Molly Lacivert Jean Pantolon 1013683048",
-    "min_price": 1119.99,
-    "max_price": 1119.99,
-    "last_price": 1119.99,
-    "ts": 1795470225.3
-  },
-  "B0HMJPS21Q": {
-    "title": "Kadın Siyah Dik Yaka Fermuarlı Cepli Yelek 50328169 VR046",
-    "min_price": 1699.98,
-    "max_price": 1699.98,
-    "last_price": 1699.98,
-    "ts": 1795470225.3
-  },
-  "B0HQ2QQN6M": {
-    "title": "RANUD Basic Fermuarlı Fullzip Sweatshirt | OEKO-TEX® Sertifi",
-    "min_price": 990.0,
-    "max_price": 990.0,
-    "last_price": 990.0,
-    "ts": 1795470225.2
-  },
-  "B0HN4WFRLT": {
-    "title": "Mavi Jeans Antrasit Basic Tişört Loose Fit/Bol Rahat Kesim 0",
-    "min_price": 349.99,
-    "max_price": 349.99,
-    "last_price": 349.99,
-    "ts": 1795470224.0
-  },
-  "B0FB97KMTQ": {
-    "title": "Lisbon Classic Denim Vintage Koyu Indigo Mavisi Jean Pantolo",
-    "min_price": 1399.99,
-    "max_price": 1399.99,
-    "last_price": 1399.99,
-    "ts": 1795470223.9
   }
 }
