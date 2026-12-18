@@ -1,12 +1,5 @@
 [
   {
-    "slug": "philips-10-watt-led-ampul-2700k-sar-i-k-e27-normal",
-    "title": "Philips 10 Watt Led Ampul, 2700K Sarı Işık, E27 Normal Duy, 75 Watt Eşleniği",
-    "category": "MUTFAK & EV FIRSATI",
-    "status": "posted",
-    "ts": 1795170696.2948391
-  },
-  {
     "slug": "world-to-europe-seyahat-adapt-r",
     "title": "SKROSS World to Europe Seyahat Adaptörü",
     "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
     "status": "posted_telegram",
     "ts": 1797572744.3237562
+  },
+  {
+    "slug": "zwilling-fresh-save-bowls-kase-seti-s-m-l-3-par-a-",
+    "title": "ZWILLING Fresh & Save BOWLS Kase Seti S/M/L / 3-parça, paslanmaz çelik, Metalik Gri",
+    "category": "MUTFAK & EV FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1797595097.2350795
   }
 ]
