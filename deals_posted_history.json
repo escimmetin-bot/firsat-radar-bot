@@ -1,12 +1,5 @@
 [
   {
-    "slug": "finish-ultimate-plus-limon-40-l",
-    "title": "Finish Ultimate Plus Limon 40'lı",
-    "category": "MARKET & TEMİZLİK FIRSATI",
-    "status": "posted",
-    "ts": 1795186196.6609347
-  },
-  {
     "slug": "stanley-aerolight-iceflow-fast-flow-i-ecek-i-esi-0",
     "title": "Stanley Aerolight IceFlow Fast Flow İçecek Şişesi, 0.6 L",
     "category": "MUTFAK & EV FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MARKET & TEMİZLİK FIRSATI",
     "status": "posted",
     "ts": 1797614928.5102222
+  },
+  {
+    "slug": "baseus-crystal-h-zl-arj-c-lightning-uyumlu-20w-1m-",
+    "title": "Baseus Crystal Hızlı Şarj C+Lightning Uyumlu 20W 1m Data Kablo - Beyaz",
+    "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1797628683.216587
   }
 ]
