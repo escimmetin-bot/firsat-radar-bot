@@ -1,12 +1,5 @@
 [
   {
-    "slug": "fairy-mucize-bula-k-makinesi-deterjan-kaps-l-table",
-    "title": "FAIRY Mucize Bulaşık Makinesi Deterjanı Kapsülü/Tableti 50 Yıkama",
-    "category": "MARKET & TEMİZLİK FIRSATI",
-    "status": "posted",
-    "ts": 1795162738.058703
-  },
-  {
     "slug": "philips-10-watt-led-ampul-2700k-sar-i-k-e27-normal",
     "title": "Philips 10 Watt Led Ampul, 2700K Sarı Işık, E27 Normal Duy, 75 Watt Eşleniği",
     "category": "MUTFAK & EV FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "KİŞİSEL BAKIM FIRSATI",
     "status": "posted_telegram",
     "ts": 1797541051.5237553
+  },
+  {
+    "slug": "logitech-g-g102-kablolu-oyuncu-mouse-lightsync-rgb",
+    "title": "Logitech G G102 Kablolu Oyuncu Mouse, LIGHTSYNC RGB Aydınlatma, 8.000 DPI, 6 Programlanabilir Tuş, Siyah",
+    "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1797572744.3237562
   }
 ]
