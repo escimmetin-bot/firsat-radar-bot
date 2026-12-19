@@ -1,12 +1,5 @@
 [
   {
-    "slug": "stanley-aerolight-iceflow-fast-flow-i-ecek-i-esi-0",
-    "title": "Stanley Aerolight IceFlow Fast Flow İçecek Şişesi, 0.6 L",
-    "category": "MUTFAK & EV FIRSATI",
-    "status": "posted",
-    "ts": 1795189838.990317
-  },
-  {
     "slug": "puma-t7-tartan-woven-kad-n-siyah-pantolon",
     "title": "Puma T7 Tartan Woven Kadın Siyah Pantolon",
     "category": "MODA & GİYİM FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
     "status": "posted_telegram",
     "ts": 1797628683.216587
+  },
+  {
+    "slug": "henckels-by-zwilling-trio-mutfak-s-zgeci-24-cm-pas",
+    "title": "HENCKELS by ZWILLING TRIO Mutfak Süzgeci 24 cm, Paslanmaz Çelik Delikli",
+    "category": "MUTFAK & EV FIRSATI",
+    "status": "posted",
+    "ts": 1797659733.8256116
   }
 ]
