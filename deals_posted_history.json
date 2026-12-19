@@ -1,12 +1,5 @@
 [
   {
-    "slug": "bosch-marangoz-kerpeteni-200mm",
-    "title": "Bosch Marangoz Kerpeteni 200mm",
-    "category": "MUTFAK & EV FIRSATI",
-    "status": "posted",
-    "ts": 1795201072.5350616
-  },
-  {
     "slug": "jack-jones-i-me-mont-12303930",
     "title": "Jack & Jones Şişme Mont, 12303930",
     "category": "MODA & GİYİM FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MODA & GİYİM FIRSATI",
     "status": "posted",
     "ts": 1797696094.2000797
+  },
+  {
+    "slug": "stanley-iceflow-flip-straw-tumbler-pipetli-termos-",
+    "title": "STANLEY IceFlow Flip Straw Tumbler Pipetli Termos Su Şişesi 0.89 Litre - Orange Sherbet | Paslanmaz Çelik",
+    "category": "MUTFAK & EV FIRSATI",
+    "status": "posted",
+    "ts": 1797709490.3810194
   }
 ]
