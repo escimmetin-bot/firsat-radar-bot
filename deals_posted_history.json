@@ -1,12 +1,5 @@
 [
   {
-    "slug": "selpak-professional-touch-z-katl-ka-t-havlu-20x24",
-    "title": "Selpak Professional Touch Z Katlı Kağıt Havlu, 20x24",
-    "category": "MARKET & TEMİZLİK FIRSATI",
-    "status": "posted",
-    "ts": 1795197162.1175401
-  },
-  {
     "slug": "bosch-marangoz-kerpeteni-200mm",
     "title": "Bosch Marangoz Kerpeteni 200mm",
     "category": "MUTFAK & EV FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MARKET & KAHVE FIRSATI",
     "status": "posted",
     "ts": 1797679749.7446845
+  },
+  {
+    "slug": "jack-jones-jprblatravis-knit-blazer",
+    "title": "Jack & Jones JPRBLATRAVIS KNIT BLAZER",
+    "category": "MODA & GİYİM FIRSATI",
+    "status": "posted",
+    "ts": 1797696094.2000797
   }
 ]
