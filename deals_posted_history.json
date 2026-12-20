@@ -1,12 +1,5 @@
 [
   {
-    "slug": "nescaf-gold-z-nebilir-kahve-kavanoz-200-g",
-    "title": "Nescafé Gold Çözünebilir Kahve, Kavanoz, 200 g",
-    "category": "MARKET & KAHVE FIRSATI",
-    "status": "posted",
-    "ts": 1795207408.0826805
-  },
-  {
     "slug": "julius-meinl-jubilaum-t-lm-filtre-kahve-220-gram",
     "title": "Julius Meinl Jubilaum Öğütülmüş Filtre Kahve 220 Gram",
     "category": "MUTFAK & EV FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MODA & GİYİM FIRSATI",
     "status": "posted_telegram",
     "ts": 1797752124.3355837
+  },
+  {
+    "slug": "skechers-896531tk-bkw-summits-arkas-a-k-spor-ayakk",
+    "title": "Skechers 896531TK BKW Summits Arkası Açık Spor Ayakkabı, Kadın",
+    "category": "MODA & GİYİM FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1797775492.5271344
   }
 ]
