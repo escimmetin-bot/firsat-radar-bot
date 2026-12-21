@@ -1,12 +1,5 @@
 [
   {
-    "slug": "l-or-splendente-intensity-7-nespresso-uyumlu-al-mi",
-    "title": "L'OR Splendente Intensity 7 Nespresso Uyumlu Alüminyum Kapsül Kahve 10 Adet",
-    "category": "MARKET & TEMİZLİK FIRSATI",
-    "status": "posted",
-    "ts": 1795247032.0043998
-  },
-  {
     "slug": "bioderma-atoderm-shower-oil-kuru-cilt-nemlendirici",
     "title": "Bioderma Atoderm Shower Oil Kuru Cilt Nemlendirici Besleyici Duş Yağı Niasinamid Bebek Çocuk Yetişkin 200 ml",
     "category": "KİŞİSEL BAKIM FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MODA & GİYİM FIRSATI",
     "status": "posted_telegram",
     "ts": 1797839001.192937
+  },
+  {
+    "slug": "oral-b-a-z-sa-l-merkezi-a-z-du-u-1-oxyjet-ba-l-1-s",
+    "title": "Oral-B Ağız Sağlığı Merkezi: Ağız Duşu, 1 Oxyjet Başlığı, 1 Su Jeti Başlığı",
+    "category": "KİŞİSEL BAKIM FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1797874422.5204244
   }
 ]
