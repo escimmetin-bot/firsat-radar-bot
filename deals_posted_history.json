@@ -1,12 +1,5 @@
 [
   {
-    "slug": "bioderma-atoderm-shower-oil-kuru-cilt-nemlendirici",
-    "title": "Bioderma Atoderm Shower Oil Kuru Cilt Nemlendirici Besleyici Duş Yağı Niasinamid Bebek Çocuk Yetişkin 200 ml",
-    "category": "KİŞİSEL BAKIM FIRSATI",
-    "status": "posted",
-    "ts": 1795254103.701546
-  },
-  {
     "slug": "raffaello-ikolata-4-l-40-gr-16-adet",
     "title": "Raffaello Çikolata 4'Lü 40 Gr 16 Adet",
     "category": "MARKET & KAHVE FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "KİŞİSEL BAKIM FIRSATI",
     "status": "posted_telegram",
     "ts": 1797874422.5204244
+  },
+  {
+    "slug": "henckels-by-zwilling-paradigm-k-zartma-tavas-20-cm",
+    "title": "Henckels by Zwilling Paradigm Kızartma Tavası, 20 cm",
+    "category": "MUTFAK & EV FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1797921198.385855
   }
 ]
