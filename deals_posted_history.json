@@ -1,12 +1,5 @@
 [
   {
-    "slug": "stanley-cafe-to-go-travel-mug-8oz-termos-bardak-0-",
-    "title": "STANLEY Cafe To-Go Travel Mug 8oz Termos Bardak 0.23 Litre - Beyaz (Frost) | Paslanmaz Çelik",
-    "category": "MUTFAK & EV FIRSATI",
-    "status": "posted",
-    "ts": 1795269109.8314266
-  },
-  {
     "slug": "veggieg-cat6-1000mbps-gigabit-ftp-rj45-ethernet-a-",
     "title": "VegGieg Cat6 1000Mbps Gigabit FTP RJ45 Ethernet Ağ Kablosu 10 Metre",
     "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MARKET & TEMİZLİK FIRSATI",
     "status": "posted_telegram",
     "ts": 1797950899.087028
+  },
+  {
+    "slug": "nescaf-gold-z-nebilir-kahve-ekopaket-200-g",
+    "title": "Nescafé Gold Çözünebilir Kahve Ekopaket, 200 g",
+    "category": "MARKET & KAHVE FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1797972093.768209
   }
 ]
