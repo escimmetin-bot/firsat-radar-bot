@@ -1,12 +1,5 @@
 [
   {
-    "slug": "raffaello-ikolata-4-l-40-gr-16-adet",
-    "title": "Raffaello Çikolata 4'Lü 40 Gr 16 Adet",
-    "category": "MARKET & KAHVE FIRSATI",
-    "status": "posted",
-    "ts": 1795261130.6141303
-  },
-  {
     "slug": "stanley-cafe-to-go-travel-mug-8oz-termos-bardak-0-",
     "title": "STANLEY Cafe To-Go Travel Mug 8oz Termos Bardak 0.23 Litre - Beyaz (Frost) | Paslanmaz Çelik",
     "category": "MUTFAK & EV FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MUTFAK & EV FIRSATI",
     "status": "posted_telegram",
     "ts": 1797921198.385855
+  },
+  {
+    "slug": "kahve-d-nyas-f-nd-k-aromal-kaps-l-kahve-10-lu-kutu",
+    "title": "Kahve Dünyası Fındık Aromalı Kapsül Kahve 10'lu Kutu",
+    "category": "MARKET & TEMİZLİK FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1797950899.087028
   }
 ]
