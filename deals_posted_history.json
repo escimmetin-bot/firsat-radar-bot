@@ -1,12 +1,5 @@
 [
   {
-    "slug": "veggieg-cat6-1000mbps-gigabit-ftp-rj45-ethernet-a-",
-    "title": "VegGieg Cat6 1000Mbps Gigabit FTP RJ45 Ethernet Ağ Kablosu 10 Metre",
-    "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
-    "status": "posted",
-    "ts": 1795275498.6271605
-  },
-  {
     "slug": "zwilling-pro-ef-b-a-20-cm-siyah-alman-yap-m-zel-fo",
     "title": "Zwilling Pro Şef Bıçağı, 20 cm, Siyah",
     "category": "MUTFAK & EV FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MARKET & KAHVE FIRSATI",
     "status": "posted_telegram",
     "ts": 1797972093.768209
+  },
+  {
+    "slug": "stanley-quencher-h2-0-flowstate-tumbler-40oz-pipet",
+    "title": "STANLEY Quencher H2.0 FlowState Tumbler 40oz Pipetli Termos Bardak 1.18 Litre - Sienna | Paslanmaz Çelik",
+    "category": "MUTFAK & EV FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1798009410.8243294
   }
 ]
