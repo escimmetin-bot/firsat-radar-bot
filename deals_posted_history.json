@@ -1,12 +1,5 @@
 [
   {
-    "slug": "julius-meinl-pr-sident-blend-t-lm-filtre-kahve-ort",
-    "title": "Julius Meinl Präsident Blend Öğütülmüş Filtre Kahve, Orta Kavrulmuş, Yumuşak İçim 220 g",
-    "category": "MUTFAK & EV FIRSATI",
-    "status": "posted",
-    "ts": 1795290096.1964438
-  },
-  {
     "slug": "oral-b-io-ultimate-clean-siyah-di-f-r-as-yedek-ba-",
     "title": "Oral-B iO Ultimate Clean Siyah Diş Fırçası Yedek Başlığı 4 Adet",
     "category": "KİŞİSEL BAKIM FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "KİŞİSEL BAKIM FIRSATI",
     "status": "posted_telegram",
     "ts": 1798098154.365109
+  },
+  {
+    "slug": "bosch-aerotwin-silecek-seti-tesla-model-y-2019-202",
+    "title": "Bosch Aerotwin Silecek Seti Tesla Model Y (2019-2025), Vw T-Roc (2019-2024), Audi E-Tron (2019-2023), Jaguar I-Pace (2020+), Porsche Taycan (2019-2023) [650/500 mm] A621S 3397014621",
+    "category": "MUTFAK & EV FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1798125925.9536762
   }
 ]
