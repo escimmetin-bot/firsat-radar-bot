@@ -1,12 +1,5 @@
 [
   {
-    "slug": "bialetti-venus-2-cups-ocak-st-espresso-pi-irici-85",
-    "title": "Bialetti - Venus: 2 Cups Ocak Üstü Espresso Pişirici - 85ml - Gümüş Renk - Paslanmaz Çelik Gövde - Patentli Güvenlik Valfi - Tüm Ocak Türleri İçin Uygundur (İndüksiyon Hariç)",
-    "category": "MARKET & KAHVE FIRSATI",
-    "status": "posted",
-    "ts": 1795360505.8256671
-  },
-  {
     "slug": "splat-extreme-white-di-macunu-75-mililitre",
     "title": "Splat Extreme White Diş Macunu 75 Mililitre",
     "category": "KİŞİSEL BAKIM FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MUTFAK & EV FIRSATI",
     "status": "posted_telegram",
     "ts": 1798293686.0754693
+  },
+  {
+    "slug": "julius-meinl-trend-collection-coffee-crema-intenso",
+    "title": "Julius Meinl Trend Collection Coffee Crema Intenso Çekirdek Kahve 1 kg",
+    "category": "MARKET & KAHVE FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1798310773.5968757
   }
 ]
