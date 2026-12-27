@@ -1,12 +1,5 @@
 [
   {
-    "slug": "nutella-kakaolu-f-nd-k-kremas-750-gr",
-    "title": "Nutella Kakaolu Fındık Kreması 750 Gr",
-    "category": "MARKET & KAHVE FIRSATI",
-    "status": "posted",
-    "ts": 1795370847.2277884
-  },
-  {
     "slug": "oral-b-ocuk-i-in-frozen-arjl-di-f-r-as-yedek-ba-l-",
     "title": "Oral-B Çocuk İçin Frozen Şarjlı Diş Fırçası Yedek Başlığı 2 Adet",
     "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MODA & GİYİM FIRSATI",
     "status": "posted_telegram",
     "ts": 1798388967.9970644
+  },
+  {
+    "slug": "baseus-cafule-60-w-3-0-a-usb-c-usb-c-h-zl-arj-data",
+    "title": "Baseus Cafule, 60 W 3.0 A USB-C & USB-C Hızlı Şarj & Data Aktarımı Kablosu, 1 Metre, Kırmızı - Siyah",
+    "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1798404917.14694
   }
 ]
