@@ -1,12 +1,5 @@
 [
   {
-    "slug": "philips-ledbulb-13-100w-e27-2700k-sar-i-k-led-ampu",
-    "title": "Philips LEDBulb 13-100W E27 2700K Sarı Işık LED Ampul",
-    "category": "MUTFAK & EV FIRSATI",
-    "status": "posted",
-    "ts": 1795367611.6911452
-  },
-  {
     "slug": "nutella-kakaolu-f-nd-k-kremas-750-gr",
     "title": "Nutella Kakaolu Fındık Kreması 750 Gr",
     "category": "MARKET & KAHVE FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MODA & GİYİM FIRSATI",
     "status": "posted_telegram",
     "ts": 1798362775.926229
+  },
+  {
+    "slug": "foreo-issa-4-baby-bebekler-i-in-silikon-sonik-di-f",
+    "title": "FOREO issa 4 baby – Bebekler için silikon sonik diş fırçası seti, çift taraflı kıllar, eğlenceli gülümseme, diş eti masajı, ekstra başlıkla 12 ay bakım, seyahat dostu - Mavi Balon",
+    "category": "MODA & GİYİM FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1798388967.9970644
   }
 ]
