@@ -1,12 +1,5 @@
 [
   {
-    "slug": "splat-extreme-white-di-macunu-75-mililitre",
-    "title": "Splat Extreme White Diş Macunu 75 Mililitre",
-    "category": "KİŞİSEL BAKIM FIRSATI",
-    "status": "posted",
-    "ts": 1795364043.79116
-  },
-  {
     "slug": "philips-ledbulb-13-100w-e27-2700k-sar-i-k-led-ampu",
     "title": "Philips LEDBulb 13-100W E27 2700K Sarı Işık LED Ampul",
     "category": "MUTFAK & EV FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MARKET & KAHVE FIRSATI",
     "status": "posted_telegram",
     "ts": 1798310773.5968757
+  },
+  {
+    "slug": "puma-rbd-femme-low-girly-charms-spor-ayakkab-kad-n",
+    "title": "PUMA Rbd Femme Low GIRLY CHARMS Spor AyakkabıKadın",
+    "category": "MODA & GİYİM FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1798362775.926229
   }
 ]
