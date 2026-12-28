@@ -1,12 +1,5 @@
 [
   {
-    "slug": "bialetti-moka-express-3-cups-ocak-st-espresso-pi-i",
-    "title": "Bialetti - Moka Express: 3 Cups Ocak Üstü Espresso Pişirici - 130ml - Gümüş Renk - Alüminyum Gövde - Patentli Güvenlik Valfi - Tüm Ocak Türleri İçin Uygundur (İndüksiyon Hariç)",
-    "category": "MARKET & KAHVE FIRSATI",
-    "status": "posted",
-    "ts": 1795378554.4802854
-  },
-  {
     "slug": "adidas-galaxy-7-w-y-r-y-ayakkab-s-kad-n",
     "title": "adidas GALAXY 7 W Yürüyüş AyakkabısıKadın",
     "category": "MODA & GİYİM FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MARKET & KAHVE FIRSATI",
     "status": "posted_telegram",
     "ts": 1798443819.2897072
+  },
+  {
+    "slug": "kahve-d-nyas-vanilya-aromal-kaps-l-kahve-10-lu-kut",
+    "title": "Kahve Dünyası Vanilya Aromalı Kapsül Kahve 10'lu Kutu",
+    "category": "MARKET & TEMİZLİK FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1798482721.7119472
   }
 ]
