@@ -1,12 +1,5 @@
 [
   {
-    "slug": "jack-jones",
-    "title": "JACK & JONES JACREGEN TENNIS SOCK 5 PACK NOOS Çorap Erkek",
-    "category": "MODA & GİYİM FIRSATI",
-    "status": "posted",
-    "ts": 1795422419.9323926
-  },
-  {
     "slug": "persil-toz-s-k-y-kananlar-ama-r-deterjan-9-kilogra",
     "title": "Persil Toz Sık Yıkananlar Çamaşır Deterjanı 9 Kilogram 60 Yıkama, Sık Yıkananlar 9kg",
     "category": "MARKET & TEMİZLİK FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MUTFAK & EV FIRSATI",
     "status": "posted_telegram",
     "ts": 1798538003.3279765
+  },
+  {
+    "slug": "nestl-damak-i-nci-antep-f-st-kl-beyaz-kare-ikolata",
+    "title": "Nestlé Damak İnci Antep Fıstıklı Beyaz Kare Çikolata 60 g x 6 Adet",
+    "category": "MARKET & KAHVE FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1798566219.6037598
   }
 ]
