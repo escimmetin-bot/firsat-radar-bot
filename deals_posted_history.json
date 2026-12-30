@@ -1,12 +1,5 @@
 [
   {
-    "slug": "mavi-jeans-antrasit-basic-ti-rt-loose-fit-bol-raha",
-    "title": "Mavi Jeans Antrasit Basic Tişört Loose Fit/Bol Rahat Kesim 0613681-70092",
-    "category": "MODA & GİYİM FIRSATI",
-    "status": "posted",
-    "ts": 1795438812.6352105
-  },
-  {
     "slug": "finish-quantum-zel-seri-200-kaps-l-bula-k-makinesi",
     "title": "Finish Quantum Özel Seri 200 Kapsül Bulaşık Makinesi Deterjanı Tableti (2 x 100 Kapsül)",
     "category": "MARKET & TEMİZLİK FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MODA & GİYİM FIRSATI",
     "status": "posted_telegram",
     "ts": 1798630378.2494597
+  },
+  {
+    "slug": "julius-meinl-pr-sident-blend-t-lm-filtre-kahve-ort",
+    "title": "Julius Meinl Präsident Blend Öğütülmüş Filtre Kahve, Orta Kavrulmuş, Yumuşak İçim 220 g",
+    "category": "MUTFAK & EV FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1798657283.634558
   }
 ]
