@@ -1,12 +1,5 @@
 [
   {
-    "slug": "finish-quantum-zel-seri-200-kaps-l-bula-k-makinesi",
-    "title": "Finish Quantum Özel Seri 200 Kapsül Bulaşık Makinesi Deterjanı Tableti (2 x 100 Kapsül)",
-    "category": "MARKET & TEMİZLİK FIRSATI",
-    "status": "posted",
-    "ts": 1795448164.3760486
-  },
-  {
     "slug": "sensodyne-tam-koruma-beyazlat-c-di-macunu-75-ml-1-",
     "title": "Sensodyne Tam Koruma & Beyazlatıcı Diş Macunu 75 Ml 1+1",
     "category": "KİŞİSEL BAKIM FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MUTFAK & EV FIRSATI",
     "status": "posted_telegram",
     "ts": 1798657283.634558
+  },
+  {
+    "slug": "nescaf-espresso-kahve-ekonomik-paket-80-g",
+    "title": "Nescafé Espresso Kahve Ekonomik Paket, 80 g",
+    "category": "MARKET & KAHVE FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1798700605.5656102
   }
 ]

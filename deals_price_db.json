@@ -1,10 +1,465 @@
 {
+  "B07X6J43HS": {
+    "title": "Staub Pişirme Kaşığı",
+    "min_price": 711.0,
+    "max_price": 711.0,
+    "last_price": 711.0,
+    "ts": 1798700581.9
+  },
+  "B09Z3HTWH5": {
+    "title": "Nescafé Espresso Kahve Ekonomik Paket, 80 g",
+    "min_price": 265.97,
+    "max_price": 265.97,
+    "last_price": 265.97,
+    "ts": 1798700578.8
+  },
+  "B0CLJMXRN4": {
+    "title": "Starbucks White Mocha Premium Kahve Karışımı, 10x24 g",
+    "min_price": 249.5,
+    "max_price": 249.5,
+    "last_price": 249.5,
+    "ts": 1798700575.7
+  },
+  "B0HLG6BQP8": {
+    "title": "Kiperin Berberin Kapsül, Karamuk Ekstresi 500 mg, Alfa Lipoi",
+    "min_price": 766.55,
+    "max_price": 766.55,
+    "last_price": 766.55,
+    "ts": 1798700572.6
+  },
+  "B0BYSSXK6B": {
+    "title": "Ravla Propolisli Karışım - 330g",
+    "min_price": 540.4,
+    "max_price": 540.4,
+    "last_price": 540.4,
+    "ts": 1798700569.7
+  },
+  "B0FM4DPWYZ": {
+    "title": "Sleepy Sensitive Islak Havlu 6X90 lı",
+    "min_price": 305.0,
+    "max_price": 321.0,
+    "last_price": 305.0,
+    "ts": 1798700566.8
+  },
+  "B0D8BJTGS2": {
+    "title": "DARDANEL 125 GR Zeytinyağlı Uskumru",
+    "min_price": 185.0,
+    "max_price": 185.0,
+    "last_price": 185.0,
+    "ts": 1798700563.8
+  },
+  "B0HKRV9LWG": {
+    "title": "Kadın Süet Pijama Takımı, Kırmızı Ekose Desenli, Uzun Kollu,",
+    "min_price": 689.91,
+    "max_price": 689.91,
+    "last_price": 689.91,
+    "ts": 1798700557.6
+  },
+  "B077MKYM2P": {
+    "title": "Kar Maskesi Çift Yüzlü Örme Erkek Yetişkin Baş ve Yüzü Saran",
+    "min_price": 279.2,
+    "max_price": 279.2,
+    "last_price": 279.2,
+    "ts": 1798700557.5
+  },
+  "B096N3585F": {
+    "title": "eşofman altı erkek 2021 Eşofman Altı Erkek",
+    "min_price": 329.0,
+    "max_price": 329.0,
+    "last_price": 329.0,
+    "ts": 1798700557.5
+  },
   "B0C2F2H9QS": {
     "title": "Mcdodo CA-3131 65W PD Type-c To Type-c 1.5m Hızlı Şarj ve Ve",
     "min_price": 249.0,
     "max_price": 249.0,
     "last_price": 249.0,
-    "ts": 1798657254.9
+    "ts": 1798700551.4
+  },
+  "B07S9HW38X": {
+    "title": "Baseus Tungsten Gold Air 30W Type-C to Lightning Uyumlu (iP)",
+    "min_price": 379.0,
+    "max_price": 379.0,
+    "last_price": 379.0,
+    "ts": 1798700551.4
+  },
+  "B0144AE0PM": {
+    "title": "Baseus Cafule, 60 W 3.0 A USB-C & USB-C Hızlı Şarj & Data Ak",
+    "min_price": 225.0,
+    "max_price": 225.0,
+    "last_price": 225.0,
+    "ts": 1798700551.4
+  },
+  "B0HGYN27LD": {
+    "title": "Baseus Tungsten Gold Air 30W Type-C to Lightning (iP) Hızlı ",
+    "min_price": 349.0,
+    "max_price": 349.0,
+    "last_price": 349.0,
+    "ts": 1798700551.4
+  },
+  "B0B46NWDXH": {
+    "title": "Baseus Crystal Shine 20W 120 cm Type-C to Lightning Şarj Kab",
+    "min_price": 379.0,
+    "max_price": 379.0,
+    "last_price": 379.0,
+    "ts": 1798700551.3
+  },
+  "B0H637NYKW": {
+    "title": "Baseus Crystal Hızlı Şarj C+Lightning Uyumlu 20W 1m Data Kab",
+    "min_price": 349.0,
+    "max_price": 349.0,
+    "last_price": 349.0,
+    "ts": 1798700551.3
+  },
+  "B0HCYVX2W8": {
+    "title": "Type-C to USB-A Dönüştürücü - USB 3.0 OTG Adaptör, 5 Gbps Yü",
+    "min_price": 98.0,
+    "max_price": 98.0,
+    "last_price": 98.0,
+    "ts": 1798700551.3
+  },
+  "B0GH85ZF3L": {
+    "title": "Voultage USB To Type-C Dönüştürücü/Çevirici, 3A Hızlı Şarj v",
+    "min_price": 99.0,
+    "max_price": 119.0,
+    "last_price": 99.0,
+    "ts": 1798700548.1
+  },
+  "B0HFDKGC6J": {
+    "title": "Voultage USB-C to USB-C Silikon Hızlı Şarj ve Veri Kablosu, ",
+    "min_price": 169.0,
+    "max_price": 169.0,
+    "last_price": 169.0,
+    "ts": 1798700548.1
+  },
+  "B0DK5FKXZJ": {
+    "title": "Direnç Bandı Kas Geliştirme Lastiği Fitness Pilates Cross Tr",
+    "min_price": 299.9,
+    "max_price": 299.9,
+    "last_price": 299.9,
+    "ts": 1798700545.7
+  },
+  "B0F1DLGH9N": {
+    "title": "Robeve Uçucu Yağ Esansiyel Yağ Uçucu Koku Yağı Buhurdanlık Y",
+    "min_price": 109.9,
+    "max_price": 109.9,
+    "last_price": 109.9,
+    "ts": 1798700545.7
+  },
+  "B09414LM6L": {
+    "title": "EKOMİS BUZDOLABI POŞETİ 4 AL 3 ÖDE BÜYÜK BOY (4 * 15)",
+    "min_price": 179.0,
+    "max_price": 179.0,
+    "last_price": 179.0,
+    "ts": 1798700545.7
+  },
+  "B0HSNQQ3X3": {
+    "title": "ADISTAR CONTROL 3 W",
+    "min_price": 4199.3,
+    "max_price": 4199.3,
+    "last_price": 4199.3,
+    "ts": 1798700545.7
+  },
+  "B0HJ6PFTKQ": {
+    "title": "Sitikolin – L-Tirozin, Fosfatidilserin, Ginkgo Biloba Ekstra",
+    "min_price": 480.9,
+    "max_price": 480.9,
+    "last_price": 480.9,
+    "ts": 1798700545.6
+  },
+  "B08SMM83NZ": {
+    "title": "Sleepy Zeytinyağlı Islak Havlu 12 x 90'lı 12 Paket 1080 Yapr",
+    "min_price": 442.0,
+    "max_price": 442.0,
+    "last_price": 442.0,
+    "ts": 1798700545.6
+  },
+  "B0GZHRVZ84": {
+    "title": "Kiperin Collagen Kapsül 30 Adet, Hidrolize Peptit 500 mg, Ti",
+    "min_price": 429.05,
+    "max_price": 429.05,
+    "last_price": 429.05,
+    "ts": 1798700544.7
+  },
+  "B07T7M2VT2": {
+    "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Aras",
+    "min_price": 1999.0,
+    "max_price": 1999.0,
+    "last_price": 1999.0,
+    "ts": 1798700544.6
+  },
+  "B0F7Y445Y9": {
+    "title": "Wefood Karnıyarık Otu (Psyllium) Tozu 200 Gr 2'Li",
+    "min_price": 792.0,
+    "max_price": 792.0,
+    "last_price": 792.0,
+    "ts": 1798700544.6
+  },
+  "B0DT7CC7HH": {
+    "title": "Züber Karamelize Süt Tadında Protein Bar 35g x 12 Adet",
+    "min_price": 479.17,
+    "max_price": 479.17,
+    "last_price": 479.17,
+    "ts": 1798700543.2
+  },
+  "B0BN6LF6JB": {
+    "title": "Sweetwell Stevia Sıvı Tatlandırıcı Sıfır Kalori 200 ML x 3 A",
+    "min_price": 622.59,
+    "max_price": 622.59,
+    "last_price": 622.59,
+    "ts": 1798700543.1
+  },
+  "B0CQB16454": {
+    "title": "Züber Yer Fıstıklı Granola Bar 25g x 15 Adet",
+    "min_price": 336.88,
+    "max_price": 336.88,
+    "last_price": 336.88,
+    "ts": 1798700543.1
+  },
+  "B0DFHKSLLP": {
+    "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül K",
+    "min_price": 399.9,
+    "max_price": 589.9,
+    "last_price": 399.9,
+    "ts": 1798700543.0
+  },
+  "B0HCP6YB11": {
+    "title": "Can Kardeşler Kuruyemiş Ekonomik Lüks Karışık Kuruyemiş Çere",
+    "min_price": 928.0,
+    "max_price": 928.0,
+    "last_price": 928.0,
+    "ts": 1798700543.0
+  },
+  "B0C6TLRHLF": {
+    "title": "Kalan süre: 13:57:36",
+    "min_price": 193.9,
+    "max_price": 193.9,
+    "last_price": 193.9,
+    "ts": 1798700543.0
+  },
+  "B0GP6B5RSZ": {
+    "title": "Arifoğlu Yeşil Kahve Öğütülmüş 150g - Öğütülmüş Kahve Ground",
+    "min_price": 269.0,
+    "max_price": 269.0,
+    "last_price": 269.0,
+    "ts": 1798700543.0
+  },
+  "B0H6XCPD2S": {
+    "title": "Unistanbul Grissini Zeytinli",
+    "min_price": 159.2,
+    "max_price": 159.2,
+    "last_price": 159.2,
+    "ts": 1798700543.0
+  },
+  "B0HDZNW2NS": {
+    "title": "Züber Ice Tea Mango Aromalı 250ml x 24 Adet",
+    "min_price": 911.05,
+    "max_price": 911.05,
+    "last_price": 911.05,
+    "ts": 1798700542.8
+  },
+  "B0CW1SJH9V": {
+    "title": "Kahve Dünyası Vanilya Aromalı Kapsül Kahve 10'lu Kutu",
+    "min_price": 174.9,
+    "max_price": 174.9,
+    "last_price": 174.9,
+    "ts": 1798700541.9
+  },
+  "B073JF9TGB": {
+    "title": "Barilla Fesleğenli Pesto (Pesto Genovese) Makarna Sosu 190 g",
+    "min_price": 123.48,
+    "max_price": 123.48,
+    "last_price": 123.48,
+    "ts": 1798700541.8
+  },
+  "B0G2YYGRR7": {
+    "title": "Kalan süre: 13:57:38",
+    "min_price": 3194.9,
+    "max_price": 3194.9,
+    "last_price": 3194.9,
+    "ts": 1798700540.4
+  },
+  "B0H2N46XNN": {
+    "title": "PUMA MaxStride Lite Koşu AyakkabısısıUnisex Yetişkin",
+    "min_price": 2359.48,
+    "max_price": 2359.48,
+    "last_price": 2359.48,
+    "ts": 1798700540.4
+  },
+  "B0FBMGLTR5": {
+    "title": "adidas Runblaze M Ayakkabı Düşük Taban (Futbol Dışı) Erkek |",
+    "min_price": 1864.59,
+    "max_price": 1864.59,
+    "last_price": 1864.59,
+    "ts": 1798700540.4
+  },
+  "B0C2QKP186": {
+    "title": "adidas Duramo Speed Running Erkek Koşu Ayakkabısı",
+    "min_price": 2405.5,
+    "max_price": 2405.5,
+    "last_price": 2405.5,
+    "ts": 1798700540.3
+  },
+  "B0FH7GSMJV": {
+    "title": "CAMPER Pelotas Athens AyakkabıErkek",
+    "min_price": 3995.88,
+    "max_price": 4499.55,
+    "last_price": 3995.88,
+    "ts": 1798700539.4
+  },
+  "B0FH7HLT5Y": {
+    "title": "CAMPER Kadın Pelotas Soller Ayakkabı",
+    "min_price": 2781.77,
+    "max_price": 2781.77,
+    "last_price": 2781.77,
+    "ts": 1798700539.4
+  },
+  "B0H8MCQ9NN": {
+    "title": "Amazon tişört pantolon giyim Ürünü",
+    "min_price": 699.0,
+    "max_price": 699.0,
+    "last_price": 699.0,
+    "ts": 1798700538.0
+  },
+  "B0C8P2S6MT": {
+    "title": "Kalan süre: 13:57:41",
+    "min_price": 622.42,
+    "max_price": 622.42,
+    "last_price": 622.42,
+    "ts": 1798700537.9
+  },
+  "B0D5DCTN78": {
+    "title": "Champion Erkek Grafik Baskılı T-Shirt",
+    "min_price": 771.59,
+    "max_price": 771.59,
+    "last_price": 771.59,
+    "ts": 1798700537.9
+  },
+  "B0CF2981CP": {
+    "title": "Amazon tişört pantolon giyim Ürünü",
+    "min_price": 486.0,
+    "max_price": 486.0,
+    "last_price": 486.0,
+    "ts": 1798700537.9
+  },
+  "B0HSQCRT4N": {
+    "title": "RANUD Works Oversize Sherpa Halfzip | Yumuşak Sherpa Suni Yü",
+    "min_price": 1090.0,
+    "max_price": 1090.0,
+    "last_price": 1090.0,
+    "ts": 1798700537.0
+  },
+  "B0FFMWDJYT": {
+    "title": "HENCKELS by ZWILLING TRIO mutfak süzgeci 16 cm, paslanmaz çe",
+    "min_price": 497.69,
+    "max_price": 497.69,
+    "last_price": 497.69,
+    "ts": 1798700535.6
+  },
+  "B0HGF18X34": {
+    "title": "Happii Vakumlu 4 Bölmeli Paslanmaz Çelik Çocuk Beslenme Kabı",
+    "min_price": 719.9,
+    "max_price": 719.9,
+    "last_price": 719.9,
+    "ts": 1798700535.6
+  },
+  "B0FXBJFPDJ": {
+    "title": "Kalan süre: 13:57:43",
+    "min_price": 839.9,
+    "max_price": 839.9,
+    "last_price": 839.9,
+    "ts": 1798700535.6
+  },
+  "B0DHL13G8V": {
+    "title": "Dynamıc Paslanmaz Çelik Termos (Siyah, 500ml)",
+    "min_price": 399.0,
+    "max_price": 399.0,
+    "last_price": 399.0,
+    "ts": 1798700534.7
+  },
+  "B0B12F5G74": {
+    "title": "ZWILLING Fresh & Save Vakumlu Torba Seti, Boyut S/M/L, 10 Pa",
+    "min_price": 711.0,
+    "max_price": 711.0,
+    "last_price": 711.0,
+    "ts": 1798700534.6
+  },
+  "B08R7SK2GQ": {
+    "title": "CAMPER K100751-002 SneakerErkek",
+    "min_price": 3796.31,
+    "max_price": 3796.31,
+    "last_price": 3796.31,
+    "ts": 1798700532.2
+  },
+  "B0GFGM786D": {
+    "title": "CAMPER Kadın Pelotas Soller Ayakkabı",
+    "min_price": 2781.77,
+    "max_price": 2781.77,
+    "last_price": 2781.77,
+    "ts": 1798700532.2
+  },
+  "B0FFBGQD9S": {
+    "title": "Camper Erkek Pelotas K101081-001",
+    "min_price": 2723.89,
+    "max_price": 2723.89,
+    "last_price": 2723.89,
+    "ts": 1798700532.2
+  },
+  "B0DNFMQ41F": {
+    "title": "Amazon  Ürünü",
+    "min_price": 2969.45,
+    "max_price": 2969.45,
+    "last_price": 2969.45,
+    "ts": 1798700532.2
+  },
+  "B0D6V2SZPS": {
+    "title": "Staub Ceramique Fırın Kabı Seti 2-parça",
+    "min_price": 3199.49,
+    "max_price": 3199.49,
+    "last_price": 3199.49,
+    "ts": 1798700532.1
+  },
+  "B09HMLZBXK": {
+    "title": "WellHise WH 862D+ Sıcak Hava Üflemeli Hayva İstasyonu",
+    "min_price": 3641.52,
+    "max_price": 3641.52,
+    "last_price": 3641.52,
+    "ts": 1798700532.1
+  },
+  "B0FH2VR6BF": {
+    "title": "Züber Ice Tea Limon 250ml x 24 Adet",
+    "min_price": 911.05,
+    "max_price": 949.05,
+    "last_price": 911.05,
+    "ts": 1798700532.0
+  },
+  "B0FND2524R": {
+    "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Ü",
+    "min_price": 1499.0,
+    "max_price": 1499.0,
+    "last_price": 1499.0,
+    "ts": 1798700532.0
+  },
+  "B0CN5JHL7M": {
+    "title": "Baseus Metal Gleam Serisi 11'i 1 Arada USB-C Hub B0003070981",
+    "min_price": 3599.0,
+    "max_price": 3599.0,
+    "last_price": 3599.0,
+    "ts": 1798700532.0
+  },
+  "B0GFG3XQF7": {
+    "title": "Camper Erkek Peu K101114-001",
+    "min_price": 3450.86,
+    "max_price": 3450.86,
+    "last_price": 3450.86,
+    "ts": 1798700532.0
+  },
+  "B09RG7QNBL": {
+    "title": "Kalan süre: 13:57:48",
+    "min_price": 2399.95,
+    "max_price": 2399.95,
+    "last_price": 2399.95,
+    "ts": 1798700531.0
   },
   "B0B1B27HMP": {
     "title": "Hardline Creapure Creatin 250 Gr",
@@ -12,13 +467,6 @@
     "max_price": 1189.15,
     "last_price": 1189.15,
     "ts": 1798657251.8
-  },
-  "B0GZHRVZ84": {
-    "title": "Kiperin Collagen Kapsül 30 Adet, Hidrolize Peptit 500 mg, Ti",
-    "min_price": 429.05,
-    "max_price": 429.05,
-    "last_price": 429.05,
-    "ts": 1798657248.7
   },
   "B009PIIP82": {
     "title": "Julius Meinl Präsident Blend Öğütülmüş Filtre Kahve, Orta Ka",
@@ -34,82 +482,12 @@
     "last_price": 488.25,
     "ts": 1798657242.5
   },
-  "B07X6J43HS": {
-    "title": "Staub Pişirme Kaşığı",
-    "min_price": 711.0,
-    "max_price": 711.0,
-    "last_price": 711.0,
-    "ts": 1798657239.5
-  },
   "B009PIIMXA": {
     "title": "Julius Meinl President Çekirdek Kahve, Orta Kavrulmuş, Class",
     "min_price": 568.0,
     "max_price": 636.2,
     "last_price": 601.0,
     "ts": 1798657236.3
-  },
-  "B0HKRV9LWG": {
-    "title": "Kadın Süet Pijama Takımı, Kırmızı Ekose Desenli, Uzun Kollu,",
-    "min_price": 689.91,
-    "max_price": 689.91,
-    "last_price": 689.91,
-    "ts": 1798657233.3
-  },
-  "B077MKYM2P": {
-    "title": "Kar Maskesi Çift Yüzlü Örme Erkek Yetişkin Baş ve Yüzü Saran",
-    "min_price": 279.2,
-    "max_price": 279.2,
-    "last_price": 279.2,
-    "ts": 1798657233.2
-  },
-  "B096N3585F": {
-    "title": "Amazon’un Seçimi",
-    "min_price": 329.0,
-    "max_price": 329.0,
-    "last_price": 329.0,
-    "ts": 1798657233.2
-  },
-  "B07S9HW38X": {
-    "title": "Baseus Tungsten Gold Air 30W Type-C to Lightning Uyumlu (iP)",
-    "min_price": 379.0,
-    "max_price": 379.0,
-    "last_price": 379.0,
-    "ts": 1798657226.9
-  },
-  "B0B46NWDXH": {
-    "title": "Baseus Crystal Shine 20W 120 cm Type-C to Lightning Şarj Kab",
-    "min_price": 379.0,
-    "max_price": 379.0,
-    "last_price": 379.0,
-    "ts": 1798657226.9
-  },
-  "B0144AE0PM": {
-    "title": "Baseus Cafule, 60 W 3.0 A USB-C & USB-C Hızlı Şarj & Data Ak",
-    "min_price": 225.0,
-    "max_price": 225.0,
-    "last_price": 225.0,
-    "ts": 1798657226.9
-  },
-  "B0GH85ZF3L": {
-    "title": "USB To Type-C Dönüştürücü/Çevirici, 3A Hızlı Şarj ve Veri Ak",
-    "min_price": 99.0,
-    "max_price": 119.0,
-    "last_price": 99.0,
-    "ts": 1798657226.8
-  },
-  "B0H637NYKW": {
-    "title": "Baseus Crystal Hızlı Şarj C+Lightning Uyumlu 20W 1m Data Kab",
-    "min_price": 349.0,
-    "max_price": 349.0,
-    "last_price": 349.0,
-    "ts": 1798657226.8
-  },
-  "B0HCYVX2W8": {
-    "title": "Voultage Type-C to USB-A Dönüştürücü - USB 3.0 OTG Adaptör, ",
-    "min_price": 98.0,
-    "max_price": 98.0,
-    "last_price": 98.0,
-    "ts": 1798657223.7
   },
   "B07NVQCV65": {
     "title": "Lipton Doğu Karadeniz Demlik Poşet Çay, 100'lü, 320g",
@@ -160,13 +538,6 @@
     "last_price": 775.0,
     "ts": 1798657221.1
   },
-  "B0HJ6PFTKQ": {
-    "title": "Sitikolin – L-Tirozin, Fosfatidilserin, Ginkgo Biloba Ekstra",
-    "min_price": 480.9,
-    "max_price": 480.9,
-    "last_price": 480.9,
-    "ts": 1798657221.1
-  },
   "B0HJ6JRJ5C": {
     "title": "Fellas Çikolata Kaplı HighPro+ Protein Bar 50gr Deneme Paket",
     "min_price": 232.61,
@@ -181,33 +552,12 @@
     "last_price": 3999.0,
     "ts": 1798657221.0
   },
-  "B07T7M2VT2": {
-    "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Aras",
-    "min_price": 1999.0,
-    "max_price": 1999.0,
-    "last_price": 1999.0,
-    "ts": 1798657220.1
-  },
   "B0CQ9ZPR13": {
     "title": "Züber Antep Fıstıklı Granola Bar 25g x 15 Adet",
     "min_price": 444.07,
     "max_price": 444.07,
     "last_price": 444.07,
     "ts": 1798657218.5
-  },
-  "B0CW1SJH9V": {
-    "title": "Kahve Dünyası Vanilya Aromalı Kapsül Kahve 10'lu Kutu",
-    "min_price": 174.9,
-    "max_price": 174.9,
-    "last_price": 174.9,
-    "ts": 1798657218.5
-  },
-  "B0DFHKSLLP": {
-    "title": "L'OR Advent Takvimi 2026 Nespresso Uyumlu Alüminyum Kapsül K",
-    "min_price": 399.9,
-    "max_price": 589.9,
-    "last_price": 399.9,
-    "ts": 1798657218.4
   },
   "B0D5HX8D9R": {
     "title": "Lipton Yellow Label 500'lü Demlik Poşet Çay",
@@ -222,13 +572,6 @@
     "max_price": 2951.9,
     "last_price": 2951.9,
     "ts": 1798657218.4
-  },
-  "B073JF9TGB": {
-    "title": "Barilla Fesleğenli Pesto (Pesto Genovese) Makarna Sosu 190 g",
-    "min_price": 123.48,
-    "max_price": 123.48,
-    "last_price": 123.48,
-    "ts": 1798657218.3
   },
   "B08HL9HQ9J": {
     "title": "Julius Meinl Premium Collection Espresso Arabica Çekirdek 50",
@@ -335,13 +678,6 @@
     "last_price": 329.0,
     "ts": 1798657213.3
   },
-  "B0HSQCRT4N": {
-    "title": "RANUD Works Oversize Sherpa Halfzip | Yumuşak Sherpa Suni Yü",
-    "min_price": 1090.0,
-    "max_price": 1090.0,
-    "last_price": 1090.0,
-    "ts": 1798657213.3
-  },
   "B0HMJ1V7MG": {
     "title": "Kadın Menekşe Bisiklet Yaka Sweatshirt 50328959 VR037",
     "min_price": 797.7,
@@ -384,13 +720,6 @@
     "last_price": 3554.99,
     "ts": 1798657210.7
   },
-  "B0FFMWDJYT": {
-    "title": "HENCKELS by ZWILLING TRIO mutfak süzgeci 16 cm, paslanmaz çe",
-    "min_price": 497.69,
-    "max_price": 497.69,
-    "last_price": 497.69,
-    "ts": 1798657210.7
-  },
   "B0798NGPZG": {
     "title": "ZWILLING Sorrento Çift Camlı 2'li Bira Bardağı, 414 ml, Cam,",
     "min_price": 974.0,
@@ -404,13 +733,6 @@
     "max_price": 749.99,
     "last_price": 711.0,
     "ts": 1798657209.7
-  },
-  "B0FH2VR6BF": {
-    "title": "Züber Ice Tea Limon 250ml x 24 Adet",
-    "min_price": 911.05,
-    "max_price": 949.05,
-    "last_price": 911.05,
-    "ts": 1798657207.3
   },
   "B08HMWZBXC": {
     "title": "Anker Soundcore Q30 Kulak Üstü Bluetooth Kulaklık, Hibrit Ak",
@@ -454,13 +776,6 @@
     "last_price": 603.0,
     "ts": 1798657206.1
   },
-  "B09RG7QNBL": {
-    "title": "SMA Optipro 3 Devam Sütü (1-3 Yaş, 800 g x 3 Adet)",
-    "min_price": 2399.95,
-    "max_price": 2399.95,
-    "last_price": 2399.95,
-    "ts": 1798657205.2
-  },
   "B0946WD2RJ": {
     "title": "Staub, Mini Cocotte Set, 4'lü, Yuvarlak, Ceramic By Staub",
     "min_price": 3504.21,
@@ -474,13 +789,6 @@
     "max_price": 3799.0,
     "last_price": 3799.0,
     "ts": 1798630345.3
-  },
-  "B0HLG6BQP8": {
-    "title": "Kiperin Berberin Kapsül, Karamuk Ekstresi 500 mg, Alfa Lipoi",
-    "min_price": 766.55,
-    "max_price": 766.55,
-    "last_price": 766.55,
-    "ts": 1798630342.0
   },
   "B09YYPX2GC": {
     "title": "Sleepy Natural Yenidoğan Islak Bebek Bakım Havlusu 24X90 Ade",
@@ -509,13 +817,6 @@
     "max_price": 3534.99,
     "last_price": 3534.99,
     "ts": 1798630328.8
-  },
-  "B0HGYN27LD": {
-    "title": "Baseus Tungsten Gold Air 30W Type-C to Lightning (iP) Hızlı ",
-    "min_price": 349.0,
-    "max_price": 349.0,
-    "last_price": 349.0,
-    "ts": 1798630316.0
   },
   "B0HCBRGS7W": {
     "title": "Kitchen Life 3 Katlı 2 Çekmeceli Ofis, Takı Makyaj Düzenleyi",
@@ -558,20 +859,6 @@
     "max_price": 605.0,
     "last_price": 605.0,
     "ts": 1798630309.9
-  },
-  "B0F7Y445Y9": {
-    "title": "Wefood Karnıyarık Otu (Psyllium) Tozu 200 Gr 2'Li",
-    "min_price": 792.0,
-    "max_price": 792.0,
-    "last_price": 792.0,
-    "ts": 1798630309.8
-  },
-  "B0DT7CC7HH": {
-    "title": "Züber Karamelize Süt Tadında Protein Bar 35g x 12 Adet",
-    "min_price": 479.17,
-    "max_price": 479.17,
-    "last_price": 479.17,
-    "ts": 1798630309.8
   },
   "B0FJYCVJC8": {
     "title": "FOREO issa 4 baby – Bebekler için silikon sonik diş fırçası ",
@@ -685,13 +972,6 @@
     "last_price": 2148.0,
     "ts": 1798630299.5
   },
-  "B0FND2524R": {
-    "title": "Turbo Fan, Şarjlı Hava Kompresörü, 3 Güç Modu, 52m/s Güçlü Ü",
-    "min_price": 1499.0,
-    "max_price": 1499.0,
-    "last_price": 1499.0,
-    "ts": 1798630296.1
-  },
   "B08CVKLM3C": {
     "title": "Falim Falım Tekli Çilek Sakız (100 Adet)",
     "min_price": 159.9,
@@ -705,13 +985,6 @@
     "max_price": 236.02,
     "last_price": 224.0,
     "ts": 1798630293.9
-  },
-  "B0D8BJTGS2": {
-    "title": "DARDANEL 125 GR Zeytinyağlı Uskumru",
-    "min_price": 185.0,
-    "max_price": 185.0,
-    "last_price": 185.0,
-    "ts": 1798566196.5
   },
   "B0HKRMCL6V": {
     "title": "Kadın Süet Pijama Takımı, Kırmızı Ekose Desenli, Uzun Kollu,",
@@ -753,13 +1026,6 @@
     "min_price": 394.87,
     "max_price": 394.87,
     "last_price": 394.87,
-    "ts": 1798566148.1
-  },
-  "B0DK5FKXZJ": {
-    "title": "Direnç Bandı Kas Geliştirme Lastiği Fitness Pilates Cross Tr",
-    "min_price": 299.9,
-    "max_price": 299.9,
-    "last_price": 299.9,
     "ts": 1798566148.1
   },
   "B088M22GFC": {
@@ -901,13 +1167,6 @@
     "max_price": 197.9,
     "last_price": 197.9,
     "ts": 1798537941.6
-  },
-  "B09Z3HTWH5": {
-    "title": "Nescafé Espresso Kahve Ekonomik Paket, 80 g",
-    "min_price": 265.97,
-    "max_price": 265.97,
-    "last_price": 265.97,
-    "ts": 1798537937.7
   },
   "B0D8BM3HH6": {
     "title": "DARDANEL Aç Ye Meksika Fasulyeli Ton Balığı 160 gr",
@@ -1133,13 +1392,6 @@
     "last_price": 3682.73,
     "ts": 1798482657.6
   },
-  "B0DHL13G8V": {
-    "title": "Dynamıc Paslanmaz Çelik Termos (Siyah, 500ml)",
-    "min_price": 399.0,
-    "max_price": 399.0,
-    "last_price": 399.0,
-    "ts": 1798482655.2
-  },
   "B000UP8D4A": {
     "title": "Zwilling Accessories Bambu Kesme Tahtası Küçük Boy, Bambu Ah",
     "min_price": 1066.49,
@@ -1159,13 +1411,6 @@
     "min_price": 3184.51,
     "max_price": 3184.51,
     "last_price": 3184.51,
-    "ts": 1798482655.1
-  },
-  "B0D6V2SZPS": {
-    "title": "Staub Ceramique Fırın Kabı Seti 2-parça",
-    "min_price": 3199.49,
-    "max_price": 3199.49,
-    "last_price": 3199.49,
     "ts": 1798482655.1
   },
   "B0GHT5QYQ4": {
@@ -2484,13 +2729,6 @@
     "last_price": 199.0,
     "ts": 1798268287.4
   },
-  "B0F1DLGH9N": {
-    "title": "Robeve Uçucu Yağ Esansiyel Yağ Uçucu Koku Yağı Buhurdanlık Y",
-    "min_price": 109.9,
-    "max_price": 109.9,
-    "last_price": 109.9,
-    "ts": 1798268285.9
-  },
   "B0F7HYXSS6": {
     "title": "Infınıty Nado Standart Paket Öfke Dalgası Ejderhası",
     "min_price": 1104.91,
@@ -2512,13 +2750,6 @@
     "last_price": 1999.0,
     "ts": 1798268283.2
   },
-  "B0HDZNW2NS": {
-    "title": "Züber Ice Tea Mango Aromalı 250ml x 24 Adet",
-    "min_price": 911.05,
-    "max_price": 911.05,
-    "last_price": 911.05,
-    "ts": 1798268283.0
-  },
   "B0H98QQ9MD": {
     "title": "PUMA Court Classic Clean Spor AyakkabıUnisex Yetişkin",
     "min_price": 1823.12,
@@ -2532,13 +2763,6 @@
     "max_price": 1600.0,
     "last_price": 1600.0,
     "ts": 1798268280.6
-  },
-  "B08R7SK2GQ": {
-    "title": "CAMPER K100751-002 SneakerErkek",
-    "min_price": 3796.31,
-    "max_price": 3796.31,
-    "last_price": 3796.31,
-    "ts": 1798268280.5
   },
   "B0GFG3TKBR": {
     "title": "Camper Erkek Peu K101114-001",
@@ -4387,13 +4611,6 @@
     "max_price": 400.0,
     "last_price": 254.32,
     "ts": 1798009327.6
-  },
-  "B0FH7GSMJV": {
-    "title": "Pelotas Athens AyakkabıErkek",
-    "min_price": 4499.55,
-    "max_price": 4499.55,
-    "last_price": 4499.55,
-    "ts": 1797972043.8
   },
   "B08SKG11D8": {
     "title": "TUKIMA Hacı Şakir Lavanta Kalıp Sabun (4 Adet)",
@@ -7454,13 +7671,6 @@
     "last_price": 669.9,
     "ts": 1797150298.5
   },
-  "B09414LM6L": {
-    "title": "EKOMİS BUZDOLABI POŞETİ KÜÇÜK BOY 30'LU (BÜYÜK BOY 4 AL 3 ÖD",
-    "min_price": 179.0,
-    "max_price": 179.0,
-    "last_price": 179.0,
-    "ts": 1797150280.0
-  },
   "B0FLQCK9JN": {
     "title": "Kalan süre: 05:20:20",
     "min_price": 381.65,
@@ -7922,13 +8132,6 @@
     "max_price": 199.0,
     "last_price": 199.0,
     "ts": 1796937235.3
-  },
-  "B0FM4DPWYZ": {
-    "title": "Sleepy Sensitive Islak Havlu 6X90 lı",
-    "min_price": 321.0,
-    "max_price": 321.0,
-    "last_price": 321.0,
-    "ts": 1796937232.9
   },
   "B08WBFGSHN": {
     "title": "Yayla Etli Nohut Yemeği (250 Gr)",
@@ -10295,208 +10498,5 @@
     "max_price": 199.9,
     "last_price": 199.9,
     "ts": 1795988359.2
-  },
-  "B0FM8J96QF": {
-    "title": "SKG VS500 Masaj Yastığı | Bel Sırt Boyun Kalça Omuz | Isı De",
-    "min_price": 3998.4,
-    "max_price": 3998.4,
-    "last_price": 3998.4,
-    "ts": 1795988356.3
-  },
-  "B0FZDXP2C2": {
-    "title": "Su İtici Kapüşonlu Gri Şişme Mont 0110675-70074",
-    "min_price": 2257.49,
-    "max_price": 2257.49,
-    "last_price": 2257.49,
-    "ts": 1795984916.8
-  },
-  "6051981896": {
-    "title": "Çekirdek İle Yumurta",
-    "min_price": 139.28,
-    "max_price": 139.28,
-    "last_price": 139.28,
-    "ts": 1795984888.6
-  },
-  "B0HHKD16B1": {
-    "title": "Anta Tanjie Erkek Gri Spor Ayakkabı",
-    "min_price": 2249.5,
-    "max_price": 2249.5,
-    "last_price": 2249.5,
-    "ts": 1795984879.8
-  },
-  "B0G1CYS2Y5": {
-    "title": "GRIGROS Kadın Esnek Kumaşlı Vücuda Oturan Slim Fit Uzun Koll",
-    "min_price": 310.35,
-    "max_price": 310.35,
-    "last_price": 310.35,
-    "ts": 1795984876.8
-  },
-  "B09CDVCD23": {
-    "title": "Kalan süre: 13:46",
-    "min_price": 3999.0,
-    "max_price": 3999.0,
-    "last_price": 3999.0,
-    "ts": 1795984873.8
-  },
-  "B0HBWZ28TH": {
-    "title": "Parex Wondero Flat Şeffaf Temiz Su İle Kirli Suyu Ayıran Oto",
-    "min_price": 1489.0,
-    "max_price": 1489.0,
-    "last_price": 1489.0,
-    "ts": 1795984867.3
-  },
-  "B0DJB6CG6R": {
-    "title": "URUCHI iPhone 15 Pro Max Anti-Statik Ekran Koruyucu, HD Tam ",
-    "min_price": 108.0,
-    "max_price": 108.0,
-    "last_price": 108.0,
-    "ts": 1795981633.8
-  },
-  "B0CQ5DQ56L": {
-    "title": "Jack & Jones Erkek Jacoliver Trunks 5 Pack Boxer Şort | Trun",
-    "min_price": 1044.0,
-    "max_price": 1044.0,
-    "last_price": 1044.0,
-    "ts": 1795981622.3
-  },
-  "B0FVMCNFQM": {
-    "title": "KAFT Erkek Çift Taraflı Sweatshirt (Lyuga)",
-    "min_price": 1912.0,
-    "max_price": 1912.0,
-    "last_price": 1912.0,
-    "ts": 1795981622.3
-  },
-  "B0G139PPCV": {
-    "title": "Jack & Jones JJAERO Bisiklet Yaka Baskılı Sweatshirt, 122984",
-    "min_price": 839.0,
-    "max_price": 839.0,
-    "last_price": 839.0,
-    "ts": 1795981622.3
-  },
-  "B0GHPCX67B": {
-    "title": "TUDORS 5'li Pamuklu Likralı Esnek Kumaş Boxer",
-    "min_price": 474.99,
-    "max_price": 474.99,
-    "last_price": 474.99,
-    "ts": 1795981622.3
-  },
-  "B0GR5Y7LLD": {
-    "title": "Omo Express Fresh Ultra Beyaz Sıvı Çamaşır Deterjanı 840 ml",
-    "min_price": 99.0,
-    "max_price": 99.0,
-    "last_price": 99.0,
-    "ts": 1795977600.0
-  },
-  "B07V6N7MRF": {
-    "title": "Fast Trek II Erkek Tam Fermuarlı Polar Üst",
-    "min_price": 4143.75,
-    "max_price": 4143.75,
-    "last_price": 4143.75,
-    "ts": 1795977588.2
-  },
-  "B0HQ2ZMBXL": {
-    "title": "RANUD Basic Fermuarlı Fullzip Sweatshirt | OEKO-TEX® Sertifi",
-    "min_price": 990.0,
-    "max_price": 990.0,
-    "last_price": 990.0,
-    "ts": 1795977588.2
-  },
-  "B0FVMFR7PV": {
-    "title": "KAFT Erkek Çift Taraflı Sweatshirt (Lyuga)",
-    "min_price": 1912.0,
-    "max_price": 1912.0,
-    "last_price": 1912.0,
-    "ts": 1795977588.2
-  },
-  "B0HN25TKGB": {
-    "title": "Mavi Logo Baskılı Kapüşonlu Kahverengi Sweatshirt 1600361-70",
-    "min_price": 839.99,
-    "max_price": 839.99,
-    "last_price": 839.99,
-    "ts": 1795973877.5
-  },
-  "B0F2CFY738": {
-    "title": "BASIL Kadını Oversize%100 Organik Pamuk Örme Uzun Kol T-Shir",
-    "min_price": 312.29,
-    "max_price": 312.29,
-    "last_price": 312.29,
-    "ts": 1795973868.7
-  },
-  "B0HFKSPMKX": {
-    "title": "Kalan süre: 03:17:35",
-    "min_price": 2350.0,
-    "max_price": 2350.0,
-    "last_price": 2350.0,
-    "ts": 1795973844.6
-  },
-  "B07JM8RQKN": {
-    "title": "Kalan süre: 03:07:40",
-    "min_price": 1119.99,
-    "max_price": 1119.99,
-    "last_price": 1119.99,
-    "ts": 1795973839.2
-  },
-  "B08BCPFNYJ": {
-    "title": "CAMPER K400388 Pix Bilek Hizasında BotKadın",
-    "min_price": 3599.25,
-    "max_price": 3599.25,
-    "last_price": 3599.25,
-    "ts": 1795970381.0
-  },
-  "B0FJQ493X5": {
-    "title": "Adidas Unisex Yetişkin Jr6921 Shoes",
-    "min_price": 3379.68,
-    "max_price": 3379.68,
-    "last_price": 3379.68,
-    "ts": 1795966605.2
-  },
-  "B0DHS1BBZ6": {
-    "title": "Hunter Siyah Comfort Jean Pantolon 0020216291",
-    "min_price": 1189.99,
-    "max_price": 1189.99,
-    "last_price": 1189.99,
-    "ts": 1795963231.2
-  },
-  "B0052AXWXK": {
-    "title": "Columbia Erkek Fast Trek Ii Tam Fermuarlı Polar ceket",
-    "min_price": 4143.75,
-    "max_price": 4143.75,
-    "last_price": 4143.75,
-    "ts": 1795963198.3
-  },
-  "B0CSPPRFNG": {
-    "title": "Fast Trek III Half Zip Fleece Erkek Siyah Outdoor Polar XM64",
-    "min_price": 3825.0,
-    "max_price": 3825.0,
-    "last_price": 3825.0,
-    "ts": 1795963198.3
-  },
-  "B0FWGMDG2Q": {
-    "title": "Guess Aubrey Yün Karışımlı Logolu Slim Fit V Yaka Mini Elbis",
-    "min_price": 3520.0,
-    "max_price": 3520.0,
-    "last_price": 3520.0,
-    "ts": 1795954640.3
-  },
-  "B0HBZ57X2G": {
-    "title": "Erkek Pamuklu Bere R6055AZ25WN",
-    "min_price": 90.0,
-    "max_price": 90.0,
-    "last_price": 90.0,
-    "ts": 1795954619.6
-  },
-  "B0HMJYNLN1": {
-    "title": "DeFacto Slim Fit Su Gecirmez Citcitli Mont H1898AX26WN",
-    "min_price": 1449.99,
-    "max_price": 1449.99,
-    "last_price": 1449.99,
-    "ts": 1795954598.7
-  },
-  "B0HKJBCV6C": {
-    "title": "Danger Erkek Relaxed Fit Premium Yünlü Kruvaze Kaşe Kaban - ",
-    "min_price": 2099.9,
-    "max_price": 2099.9,
-    "last_price": 2099.9,
-    "ts": 1795954598.6
   }
 }
