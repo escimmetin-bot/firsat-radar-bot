@@ -1,4 +1,403 @@
 {
+  "B0HSQMHHF5": {
+    "title": "RANUD Works Oversize Sherpa Halfzip",
+    "min_price": 1090.0,
+    "max_price": 1090.0,
+    "last_price": 1090.0,
+    "ts": 1798753374.6
+  },
+  "B07S1XDZTX": {
+    "title": "Starbucks House Blend Öğütülmüş Kahve 200 g",
+    "min_price": 545.0,
+    "max_price": 545.0,
+    "last_price": 545.0,
+    "ts": 1798753371.7
+  },
+  "B0HLR8S8S4": {
+    "title": "DeFacto%100 Pamuk Loose Fıt Polo Yaka Kalın Kumaş Sweatshirt",
+    "min_price": 599.99,
+    "max_price": 599.99,
+    "last_price": 599.99,
+    "ts": 1798753368.7
+  },
+  "B0HK14DG5F": {
+    "title": "DeFacto Su Geçirmez Slim Fit Kolej Yaka Ribanalı Fermuarlı S",
+    "min_price": 1250.0,
+    "max_price": 1250.0,
+    "last_price": 1250.0,
+    "ts": 1798753365.7
+  },
+  "B096N3585F": {
+    "title": "Amazon’un Seçimi",
+    "min_price": 329.0,
+    "max_price": 329.0,
+    "last_price": 329.0,
+    "ts": 1798753359.7
+  },
+  "B0C2F2H9QS": {
+    "title": "Mcdodo CA-3131 65W PD Type-c To Type-c 1.5m Hızlı Şarj ve Ve",
+    "min_price": 249.0,
+    "max_price": 249.0,
+    "last_price": 249.0,
+    "ts": 1798753353.8
+  },
+  "B07S9HW38X": {
+    "title": "Baseus Tungsten Gold Air 30W Type-C to Lightning Uyumlu (iP)",
+    "min_price": 379.0,
+    "max_price": 379.0,
+    "last_price": 379.0,
+    "ts": 1798753353.8
+  },
+  "B0HGYN27LD": {
+    "title": "Baseus Tungsten Gold Air 30W Type-C to Lightning (iP) Hızlı ",
+    "min_price": 349.0,
+    "max_price": 349.0,
+    "last_price": 349.0,
+    "ts": 1798753353.8
+  },
+  "B0B46NWDXH": {
+    "title": "Baseus Crystal Shine 20W 120 cm Type-C to Lightning Şarj Kab",
+    "min_price": 379.0,
+    "max_price": 379.0,
+    "last_price": 379.0,
+    "ts": 1798753353.8
+  },
+  "B0144AE0PM": {
+    "title": "Baseus Cafule, 60 W 3.0 A USB-C & USB-C Hızlı Şarj & Data Ak",
+    "min_price": 225.0,
+    "max_price": 225.0,
+    "last_price": 225.0,
+    "ts": 1798753353.7
+  },
+  "B0HCYVX2W8": {
+    "title": "Type-C to USB-A Dönüştürücü - USB 3.0 OTG Adaptör, 5 Gbps Yü",
+    "min_price": 98.0,
+    "max_price": 98.0,
+    "last_price": 98.0,
+    "ts": 1798753353.7
+  },
+  "B0GH85ZF3L": {
+    "title": "USB To Type-C Dönüştürücü/Çevirici, 3A Hızlı Şarj ve Veri Ak",
+    "min_price": 99.0,
+    "max_price": 119.0,
+    "last_price": 99.0,
+    "ts": 1798753353.7
+  },
+  "B0H637NYKW": {
+    "title": "Baseus Crystal Hızlı Şarj C+Lightning Uyumlu 20W 1m Data Kab",
+    "min_price": 349.0,
+    "max_price": 349.0,
+    "last_price": 349.0,
+    "ts": 1798753353.7
+  },
+  "6253017624": {
+    "title": "Amazon market mutfak Ürünü",
+    "min_price": 154.44,
+    "max_price": 154.44,
+    "last_price": 154.44,
+    "ts": 1798753350.7
+  },
+  "B0DK5GZJCK": {
+    "title": "Direnç Bandı Kas Geliştirme Lastiği Fitness Pilates Cross Tr",
+    "min_price": 197.9,
+    "max_price": 197.9,
+    "last_price": 197.9,
+    "ts": 1798753349.8
+  },
+  "B0F1YY9P7Z": {
+    "title": "Ravla Propozen Propolisli Bitkisel Karışım - 20ml",
+    "min_price": 345.1,
+    "max_price": 345.1,
+    "last_price": 345.1,
+    "ts": 1798753348.4
+  },
+  "B0HJH54GHW": {
+    "title": "Çinko ve Bakır 30 Kapsül 15 Mg Çinko Pikolinat ve 1000 Mcg B",
+    "min_price": 388.5,
+    "max_price": 388.5,
+    "last_price": 388.5,
+    "ts": 1798753348.4
+  },
+  "B0HKJ29L24": {
+    "title": "Kiperin Sığla Ağacı Ekstresi 500 mg – Sığla Kapsül, Mide Kon",
+    "min_price": 277.05,
+    "max_price": 277.05,
+    "last_price": 277.05,
+    "ts": 1798753348.4
+  },
+  "B0HN73ZNJV": {
+    "title": "Sensodyne Promine Kids Dinozor Diş Fırçası 3-6 Yaş - Yumuşak",
+    "min_price": 160.05,
+    "max_price": 160.05,
+    "last_price": 160.05,
+    "ts": 1798753348.4
+  },
+  "B0GZHRVZ84": {
+    "title": "Kiperin Collagen Kapsül 30 Adet, Hidrolize Peptit 500 mg, Ti",
+    "min_price": 429.05,
+    "max_price": 429.05,
+    "last_price": 429.05,
+    "ts": 1798753348.3
+  },
+  "B088NSXTZ5": {
+    "title": "Direnç bandı seti (12 adet), kulplu egzersiz bantları, kapı ",
+    "min_price": 748.9,
+    "max_price": 748.9,
+    "last_price": 748.9,
+    "ts": 1798753348.3
+  },
+  "B0BPS5YNL6": {
+    "title": "Gingerbread Baharat Karışımı 45 gram",
+    "min_price": 173.9,
+    "max_price": 173.9,
+    "last_price": 173.9,
+    "ts": 1798753346.0
+  },
+  "B0CL4SJ7KW": {
+    "title": "Wefood Organik Tahin 600 Gr",
+    "min_price": 625.0,
+    "max_price": 625.0,
+    "last_price": 625.0,
+    "ts": 1798753345.9
+  },
+  "B083THZZZ1": {
+    "title": "Wefood Glutensiz Badem Unu 250 gr",
+    "min_price": 475.0,
+    "max_price": 475.0,
+    "last_price": 475.0,
+    "ts": 1798753345.9
+  },
+  "B08KQ9W4R1": {
+    "title": "Hayfene Yeniçeri Baharatı 35 gr",
+    "min_price": 149.9,
+    "max_price": 149.9,
+    "last_price": 149.9,
+    "ts": 1798753345.9
+  },
+  "B0DSQ8GH97": {
+    "title": "HAYFENE Seylon (Seylan) Tarçın Çubuk 20 g",
+    "min_price": 195.9,
+    "max_price": 195.9,
+    "last_price": 195.9,
+    "ts": 1798753345.8
+  },
+  "B0HPGJCMXY": {
+    "title": "Wefood Çilekli & Hibiskuslu Karnıyarık Otu Tozu 90 g | Psyll",
+    "min_price": 250.0,
+    "max_price": 250.0,
+    "last_price": 250.0,
+    "ts": 1798753345.8
+  },
+  "B07QQZFBV7": {
+    "title": "Wefood Organik Ham Kakao Tozu 140 gr. 8681749104291",
+    "min_price": 460.0,
+    "max_price": 460.0,
+    "last_price": 460.0,
+    "ts": 1798753344.9
+  },
+  "B0BYT2SM61": {
+    "title": "Ravla Flumix Baharatlı Bal Karışımı - 250g",
+    "min_price": 540.4,
+    "max_price": 540.4,
+    "last_price": 540.4,
+    "ts": 1798753344.9
+  },
+  "B0CS3LNKZB": {
+    "title": "Hayfene Refika'dan İşte O Köfte Baharatlı Çeşni 100 gr",
+    "min_price": 159.9,
+    "max_price": 159.9,
+    "last_price": 159.9,
+    "ts": 1798753344.9
+  },
+  "B0GFGB22M1": {
+    "title": "Camper Erkek Ada K100864-055",
+    "min_price": 4195.73,
+    "max_price": 4195.73,
+    "last_price": 4195.73,
+    "ts": 1798753343.5
+  },
+  "B08378X853": {
+    "title": "CAMPER K100373-019 Spor AyakkabıErkek",
+    "min_price": 3596.16,
+    "max_price": 3596.16,
+    "last_price": 3596.16,
+    "ts": 1798753343.5
+  },
+  "B0GFGNQ1FT": {
+    "title": "CAMPER Runner Four Yürüyüş AyakkabısıErkek",
+    "min_price": 3406.6,
+    "max_price": 3406.6,
+    "last_price": 3406.6,
+    "ts": 1798753343.4
+  },
+  "B09ZVLJVCT": {
+    "title": "Camper Chasis Erkek Ayakkabı K100836-011",
+    "min_price": 3319.6,
+    "max_price": 3319.6,
+    "last_price": 3319.6,
+    "ts": 1798753343.4
+  },
+  "B0FJY5GW5P": {
+    "title": "Camper Erkek Mil 18552-088",
+    "min_price": 3450.86,
+    "max_price": 3450.86,
+    "last_price": 3450.86,
+    "ts": 1798753343.4
+  },
+  "B08R7SK2GQ": {
+    "title": "CAMPER K100751-002 SneakerErkek",
+    "min_price": 3796.31,
+    "max_price": 3796.31,
+    "last_price": 3796.31,
+    "ts": 1798753342.5
+  },
+  "B0FZCCLRTT": {
+    "title": "Madmext Bej Baskılı Renk Bloklu Pamuklu Ayarlanabilir Bel Şo",
+    "min_price": 654.99,
+    "max_price": 654.99,
+    "last_price": 654.99,
+    "ts": 1798753341.1
+  },
+  "B0H8Q5JQFL": {
+    "title": "Amazon tişört pantolon giyim Ürünü",
+    "min_price": 699.0,
+    "max_price": 699.0,
+    "last_price": 699.0,
+    "ts": 1798753341.1
+  },
+  "B096N276ZL": {
+    "title": "COMEOR eşofman altı erkek 2021 Eşofman Altı Erkek",
+    "min_price": 329.0,
+    "max_price": 329.0,
+    "last_price": 329.0,
+    "ts": 1798753341.0
+  },
+  "B0GYYQ5BYP": {
+    "title": "Amazon tişört pantolon giyim Ürünü",
+    "min_price": 756.41,
+    "max_price": 756.41,
+    "last_price": 756.41,
+    "ts": 1798753341.0
+  },
+  "B0CVNK7GJF": {
+    "title": "Mevsimlik Salaş Geniş Rahat Paça Siyah Yandan Cepli Kadın Eş",
+    "min_price": 329.0,
+    "max_price": 329.0,
+    "last_price": 329.0,
+    "ts": 1798753340.1
+  },
+  "B0BQWKGJ1T": {
+    "title": "adidas Training Essentials 3 Stripes Training Erkek Eşofman ",
+    "min_price": 1889.3,
+    "max_price": 1889.3,
+    "last_price": 1889.3,
+    "ts": 1798753340.1
+  },
+  "B0DM6TKWS8": {
+    "title": "Mithra Life 2 Adet 2 Katlı Tekerlekli Tezgah Altı Beyaz Bany",
+    "min_price": 498.0,
+    "max_price": 498.0,
+    "last_price": 498.0,
+    "ts": 1798753338.7
+  },
+  "B0C3L9Y43R": {
+    "title": "Greenote GSC50 Akülü Elektrikli Süpürgenin Edition 2023 için",
+    "min_price": 699.0,
+    "max_price": 699.0,
+    "last_price": 699.0,
+    "ts": 1798753338.6
+  },
+  "B0BN8M6PZ9": {
+    "title": "Kalan süre: 23:12:41",
+    "min_price": 869.9,
+    "max_price": 869.9,
+    "last_price": 869.9,
+    "ts": 1798753338.6
+  },
+  "B0HFJLT55T": {
+    "title": "Kalan süre: 23:12:42",
+    "min_price": 1349.9,
+    "max_price": 1349.9,
+    "last_price": 1349.9,
+    "ts": 1798753337.7
+  },
+  "B0DVZTGMQG": {
+    "title": "Camper Kadın Sneaker",
+    "min_price": 3642.64,
+    "max_price": 3642.64,
+    "last_price": 3642.64,
+    "ts": 1798753335.4
+  },
+  "B0DQWJJH32": {
+    "title": "CAMPER Runner Four AyakkabıKadın",
+    "min_price": 3596.16,
+    "max_price": 3596.16,
+    "last_price": 3596.16,
+    "ts": 1798753335.4
+  },
+  "B08R7TK1QB": {
+    "title": "CAMPER K100751-001 SneakerErkek",
+    "min_price": 3406.47,
+    "max_price": 3406.47,
+    "last_price": 3406.47,
+    "ts": 1798753335.3
+  },
+  "B0D7HZ4G5G": {
+    "title": "Anker MagGo 10.000 mAh Powerbank, Ultra İnce Manyetik Taşına",
+    "min_price": 4049.0,
+    "max_price": 4049.0,
+    "last_price": 4049.0,
+    "ts": 1798753335.3
+  },
+  "B0DQWLZHKZ": {
+    "title": "CAMPER Brutus+ AyakkabıErkek",
+    "min_price": 4439.76,
+    "max_price": 4439.76,
+    "last_price": 4439.76,
+    "ts": 1798753335.3
+  },
+  "B0DHCLV4V4": {
+    "title": "CAMPER Smith Yürüyüş AyakkabısıErkek",
+    "min_price": 3450.86,
+    "max_price": 3450.86,
+    "last_price": 3450.86,
+    "ts": 1798753335.3
+  },
+  "B07T7M2VT2": {
+    "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Aras",
+    "min_price": 1999.0,
+    "max_price": 1999.0,
+    "last_price": 1999.0,
+    "ts": 1798753334.2
+  },
+  "B0HLG6BQP8": {
+    "title": "Kiperin Berberin Kapsül, Karamuk Ekstresi 500 mg, Alfa Lipoi",
+    "min_price": 766.55,
+    "max_price": 766.55,
+    "last_price": 766.55,
+    "ts": 1798753334.2
+  },
+  "B0GTV49N2Y": {
+    "title": "TEFAL Experience Fusion Core 9X Wok Tava - 28 Cm",
+    "min_price": 3110.91,
+    "max_price": 3110.91,
+    "last_price": 3110.91,
+    "ts": 1798753334.2
+  },
+  "B0B6DK8MVX": {
+    "title": "CAMPER Andratx K100231 Spor AyakkabıErkek",
+    "min_price": 4114.96,
+    "max_price": 4114.96,
+    "last_price": 4114.96,
+    "ts": 1798753334.2
+  },
+  "B0FH7J8NP4": {
+    "title": "CAMPER Kadın TWS Sandalet",
+    "min_price": 3374.12,
+    "max_price": 3374.12,
+    "last_price": 3374.12,
+    "ts": 1798753334.2
+  },
   "B0F337ZCGD": {
     "title": "adidas Spiritain 2000 Erkek Günlük Spor Ayakkabı",
     "min_price": 3959.01,
@@ -20,89 +419,12 @@
     "last_price": 1999.0,
     "ts": 1798731416.0
   },
-  "B07T7M2VT2": {
-    "title": "H2ofloss Şarjlı Kablosuz Ağız Duşu, Hızlı ve Etkili Diş Aras",
-    "min_price": 1999.0,
-    "max_price": 1999.0,
-    "last_price": 1999.0,
-    "ts": 1798731413.0
-  },
-  "B0C2F2H9QS": {
-    "title": "Mcdodo CA-3131 65W PD Type-c To Type-c 1.5m Hızlı Şarj ve Ve",
-    "min_price": 249.0,
-    "max_price": 249.0,
-    "last_price": 249.0,
-    "ts": 1798731409.9
-  },
-  "B0GZHRVZ84": {
-    "title": "Kiperin Collagen Kapsül 30 Adet, Hidrolize Peptit 500 mg, Ti",
-    "min_price": 429.05,
-    "max_price": 429.05,
-    "last_price": 429.05,
-    "ts": 1798731406.9
-  },
   "B0FGP83K48": {
     "title": "Dr. Ümit Aktaş Demir Yüksek Biyoyararlanım 30 Kapsül",
     "min_price": 345.0,
     "max_price": 345.0,
     "last_price": 345.0,
     "ts": 1798731401.1
-  },
-  "B096N3585F": {
-    "title": "eşofman altı erkek 2021 Eşofman Altı Erkek",
-    "min_price": 329.0,
-    "max_price": 329.0,
-    "last_price": 329.0,
-    "ts": 1798731394.9
-  },
-  "B07S9HW38X": {
-    "title": "Baseus Tungsten Gold Air 30W Type-C to Lightning Uyumlu (iP)",
-    "min_price": 379.0,
-    "max_price": 379.0,
-    "last_price": 379.0,
-    "ts": 1798731388.9
-  },
-  "B0HGYN27LD": {
-    "title": "Baseus Tungsten Gold Air 30W Type-C to Lightning (iP) Hızlı ",
-    "min_price": 349.0,
-    "max_price": 349.0,
-    "last_price": 349.0,
-    "ts": 1798731388.9
-  },
-  "B0144AE0PM": {
-    "title": "Baseus Cafule, 60 W 3.0 A USB-C & USB-C Hızlı Şarj & Data Ak",
-    "min_price": 225.0,
-    "max_price": 225.0,
-    "last_price": 225.0,
-    "ts": 1798731388.8
-  },
-  "B0B46NWDXH": {
-    "title": "Baseus Crystal Shine 20W 120 cm Type-C to Lightning Şarj Kab",
-    "min_price": 379.0,
-    "max_price": 379.0,
-    "last_price": 379.0,
-    "ts": 1798731388.8
-  },
-  "B0HCYVX2W8": {
-    "title": "Type-C to USB-A Dönüştürücü - USB 3.0 OTG Adaptör, 5 Gbps Yü",
-    "min_price": 98.0,
-    "max_price": 98.0,
-    "last_price": 98.0,
-    "ts": 1798731388.8
-  },
-  "B0GH85ZF3L": {
-    "title": "USB To Type-C Dönüştürücü/Çevirici, 3A Hızlı Şarj ve Veri Ak",
-    "min_price": 99.0,
-    "max_price": 119.0,
-    "last_price": 99.0,
-    "ts": 1798731388.8
-  },
-  "B0H637NYKW": {
-    "title": "Baseus Crystal Hızlı Şarj C+Lightning Uyumlu 20W 1m Data Kab",
-    "min_price": 349.0,
-    "max_price": 349.0,
-    "last_price": 349.0,
-    "ts": 1798731388.7
   },
   "B0BD62GDP1": {
     "title": "Kalan süre: 05:23:33",
@@ -179,13 +501,6 @@
     "min_price": 352.96,
     "max_price": 352.96,
     "last_price": 352.96,
-    "ts": 1798731380.6
-  },
-  "B07QQZFBV7": {
-    "title": "Wefood Organik Ham Kakao Tozu 140 gr. 8681749104291",
-    "min_price": 460.0,
-    "max_price": 460.0,
-    "last_price": 460.0,
     "ts": 1798731380.6
   },
   "B08QY2JG8C": {
@@ -278,13 +593,6 @@
     "max_price": 4141.2,
     "last_price": 3450.86,
     "ts": 1798731377.7
-  },
-  "B08R7SK2GQ": {
-    "title": "CAMPER K100751-002 SneakerErkek",
-    "min_price": 3796.31,
-    "max_price": 3796.31,
-    "last_price": 3796.31,
-    "ts": 1798731376.8
   },
   "B07GCM294K": {
     "title": "CAMPER 18637-035 AyakkabıErkek",
@@ -411,13 +719,6 @@
     "max_price": 249.5,
     "last_price": 249.5,
     "ts": 1798700575.7
-  },
-  "B0HLG6BQP8": {
-    "title": "Kiperin Berberin Kapsül, Karamuk Ekstresi 500 mg, Alfa Lipoi",
-    "min_price": 766.55,
-    "max_price": 766.55,
-    "last_price": 766.55,
-    "ts": 1798700572.6
   },
   "B0BYSSXK6B": {
     "title": "Ravla Propolisli Karışım - 330g",
@@ -874,13 +1175,6 @@
     "last_price": 1649.99,
     "ts": 1798657213.4
   },
-  "B096N276ZL": {
-    "title": "COMEOR eşofman altı erkek 2021 Eşofman Altı Erkek",
-    "min_price": 329.0,
-    "max_price": 329.0,
-    "last_price": 329.0,
-    "ts": 1798657213.3
-  },
   "B0HMJ1V7MG": {
     "title": "Kadın Menekşe Bisiklet Yaka Sweatshirt 50328959 VR037",
     "min_price": 797.7,
@@ -1048,13 +1342,6 @@
     "max_price": 231.13,
     "last_price": 231.13,
     "ts": 1798630307.2
-  },
-  "B0GFGB22M1": {
-    "title": "Camper Erkek Ada K100864-055",
-    "min_price": 4195.73,
-    "max_price": 4195.73,
-    "last_price": 4195.73,
-    "ts": 1798630304.5
   },
   "B0DHCH9YFW": {
     "title": "CAMPER Andratx Spor AyakkabıErkek",
@@ -1314,13 +1601,6 @@
     "max_price": 1090.0,
     "last_price": 1090.0,
     "ts": 1798537963.6
-  },
-  "B0DK5GZJCK": {
-    "title": "Direnç Bandı Kas Geliştirme Lastiği Fitness Pilates Cross Tr",
-    "min_price": 197.9,
-    "max_price": 197.9,
-    "last_price": 197.9,
-    "ts": 1798537941.6
   },
   "B0D8BM3HH6": {
     "title": "DARDANEL Aç Ye Meksika Fasulyeli Ton Balığı 160 gr",
@@ -10218,285 +10498,5 @@
     "max_price": 165.95,
     "last_price": 165.95,
     "ts": 1796057698.3
-  },
-  "B0HLS8B1HR": {
-    "title": "Kalan süre: 04:00:08",
-    "min_price": 529.78,
-    "max_price": 529.78,
-    "last_price": 529.78,
-    "ts": 1796057692.0
-  },
-  "B0HLS7K1RG": {
-    "title": "Kalan süre: 04:00:08",
-    "min_price": 549.0,
-    "max_price": 635.68,
-    "last_price": 549.0,
-    "ts": 1796057691.8
-  },
-  "B0HQV7LDK8": {
-    "title": "Adıdas TERREX ROCKADIA M Erkek Outdoor Ayakkabısı KJ0410 Gri",
-    "min_price": 3563.01,
-    "max_price": 3563.01,
-    "last_price": 3563.01,
-    "ts": 1796057688.5
-  },
-  "B0HPVSJ9DG": {
-    "title": "DeFacto Su İtici Regular Fit Kapüşonlu Fermuarlı Cepli Şişme",
-    "min_price": 2339.99,
-    "max_price": 2339.99,
-    "last_price": 2339.99,
-    "ts": 1796057685.4
-  },
-  "B0DJ13Q3HJ": {
-    "title": "BASIL Kadını Oversize%100 Organik Pamuk Örme Uzun Kol T-Shir",
-    "min_price": 303.5,
-    "max_price": 303.5,
-    "last_price": 303.5,
-    "ts": 1796053234.1
-  },
-  "B0HLS5B5D2": {
-    "title": "Kalan süre: 05:15:04",
-    "min_price": 596.04,
-    "max_price": 596.04,
-    "last_price": 596.04,
-    "ts": 1796053196.2
-  },
-  "B0FX3GX3LT": {
-    "title": "The North Face Yumiori Erkek Sweatshirt",
-    "min_price": 4355.01,
-    "max_price": 4355.01,
-    "last_price": 4355.01,
-    "ts": 1796053189.6
-  },
-  "B0DK9FTWRZ": {
-    "title": "Gezer Erkek Kışlık Eva Içi Peluşlu Sessiz Taban Ev Bahçe Ter",
-    "min_price": 324.5,
-    "max_price": 324.5,
-    "last_price": 324.5,
-    "ts": 1796043608.8
-  },
-  "B0DYVHK6Y6": {
-    "title": "Paşabahçe DUPLO BARDAK 400 CC 1 HK Q00002 24",
-    "min_price": 100.0,
-    "max_price": 100.0,
-    "last_price": 100.0,
-    "ts": 1796043602.6
-  },
-  "B0DJ115G57": {
-    "title": "BASIL Kadını Oversize%100 Organik Pamuk Örme Uzun Kol T-Shir",
-    "min_price": 303.5,
-    "max_price": 303.5,
-    "last_price": 303.5,
-    "ts": 1796043583.8
-  },
-  "B0H9MBCZB6": {
-    "title": "2'li Pratikyus Yıkanabilir Ayakkabı Yıkama Torbası – Çamaşır",
-    "min_price": 550.0,
-    "max_price": 550.0,
-    "last_price": 550.0,
-    "ts": 1796043571.3
-  },
-  "B0CV7D9VGM": {
-    "title": "JACK & JONES",
-    "min_price": 314.0,
-    "max_price": 324.0,
-    "last_price": 314.0,
-    "ts": 1796043571.0
-  },
-  "B0HNWXZ8FS": {
-    "title": "Amazon spor ayakkabı Ürünü",
-    "min_price": 3593.71,
-    "max_price": 3593.71,
-    "last_price": 3593.71,
-    "ts": 1796043551.7
-  },
-  "B0DR33FJYL": {
-    "title": "Kalan süre: 07:55:54",
-    "min_price": 2099.0,
-    "max_price": 2099.0,
-    "last_price": 2099.0,
-    "ts": 1796043546.0
-  },
-  "B0FPGS4TZL": {
-    "title": "STANLEY Quencher H2.0 FlowState Tumbler 30oz Pipetli Termos ",
-    "min_price": 1274.15,
-    "max_price": 1274.15,
-    "last_price": 1274.15,
-    "ts": 1796043545.8
-  },
-  "B0779YTHF9": {
-    "title": "Kalan süre: 07:45:54",
-    "min_price": 999.0,
-    "max_price": 999.0,
-    "last_price": 999.0,
-    "ts": 1796043545.7
-  },
-  "B0HNX35N6Z": {
-    "title": "Adidas ZX 500 RS Erkek Günlük Ayakkabı KJ2598 Siyah",
-    "min_price": 3593.71,
-    "max_price": 3593.71,
-    "last_price": 3593.71,
-    "ts": 1796033528.4
-  },
-  "B0DJM735QV": {
-    "title": "adidas Run Vest Koşu Yeleği JL6124 Siyah",
-    "min_price": 3569.0,
-    "max_price": 3569.0,
-    "last_price": 3569.0,
-    "ts": 1796033515.6
-  },
-  "B0HJD6CPKC": {
-    "title": "The Ceel Mor Karbon Diş Bakım Seti - Diş Macunu 75 g ve Diş ",
-    "min_price": 360.0,
-    "max_price": 360.0,
-    "last_price": 360.0,
-    "ts": 1796033512.4
-  },
-  "B0G13LL363": {
-    "title": "JACK & JONES",
-    "min_price": 589.0,
-    "max_price": 589.0,
-    "last_price": 589.0,
-    "ts": 1796033499.8
-  },
-  "B0H7JH2YF3": {
-    "title": "Levi's 501® Original Jean Pantolon Erkek",
-    "min_price": 2821.33,
-    "max_price": 2821.33,
-    "last_price": 2821.33,
-    "ts": 1796033478.2
-  },
-  "B0HQD5CHJR": {
-    "title": "Kalan süre: 10:33:42",
-    "min_price": 2999.99,
-    "max_price": 2999.99,
-    "last_price": 2999.99,
-    "ts": 1796033478.2
-  },
-  "B0HJBTZPLP": {
-    "title": "adidas Manchester United Terrace Icons Erkek Eşofman Altı",
-    "min_price": 4079.4,
-    "max_price": 4079.4,
-    "last_price": 4079.4,
-    "ts": 1796033478.1
-  },
-  "B0GPXM399F": {
-    "title": "Jack & Jones Şişme Mont, 12303930",
-    "min_price": 2490.0,
-    "max_price": 2490.0,
-    "last_price": 2490.0,
-    "ts": 1796033478.1
-  },
-  "B0FS7T4VC9": {
-    "title": "Benetton Kadın Lacivert Viskoz Karışımlı Yüksek Bel Pileli M",
-    "min_price": 2999.99,
-    "max_price": 2999.99,
-    "last_price": 2999.99,
-    "ts": 1796033476.9
-  },
-  "B076VLSL47": {
-    "title": "Omron Microair U100 taşınabilir, sessiz membran-Taschen-Inha",
-    "min_price": 4216.15,
-    "max_price": 4216.15,
-    "last_price": 4216.15,
-    "ts": 1796027743.4
-  },
-  "B0DT4F2NM9": {
-    "title": "Anker Soundcore Liberty 5 Kulak İçi Bluetooth Kulaklık, Gerç",
-    "min_price": 4159.0,
-    "max_price": 4159.0,
-    "last_price": 4159.0,
-    "ts": 1796027740.4
-  },
-  "B0H45LYNNZ": {
-    "title": "Celenzea Magnezyum Yağı Kas ve Eklem Bakımı İçin Etkili Roll",
-    "min_price": 183.2,
-    "max_price": 183.2,
-    "last_price": 183.2,
-    "ts": 1796027737.2
-  },
-  "B0FS7WSQWY": {
-    "title": "Benetton Kadın Lacivert Viskoz Karışımlı Yüksek Bel Pileli M",
-    "min_price": 2999.99,
-    "max_price": 2999.99,
-    "last_price": 2999.99,
-    "ts": 1796027734.2
-  },
-  "B0G6XDJ4BY": {
-    "title": "JACK & JONES",
-    "min_price": 369.0,
-    "max_price": 369.0,
-    "last_price": 369.0,
-    "ts": 1796027719.3
-  },
-  "B0BDM6GJ33": {
-    "title": "SUMMO Mild 108'li Avantaj Paketi (36X3) Senseo Pad Coffee Pa",
-    "min_price": 1411.7,
-    "max_price": 1411.7,
-    "last_price": 1411.7,
-    "ts": 1796027704.0
-  },
-  "B0CNCVWXQJ": {
-    "title": "Levi's Original Housemark 1/4 Zip Up Sweatshirt Erkek",
-    "min_price": 2519.93,
-    "max_price": 2519.93,
-    "last_price": 2519.93,
-    "ts": 1796027698.2
-  },
-  "B0FT1F6CHP": {
-    "title": "KAFT Erkek Jogger Şort (Wuma)",
-    "min_price": 1417.68,
-    "max_price": 1417.68,
-    "last_price": 1417.68,
-    "ts": 1796027698.2
-  },
-  "B0BD92G54Z": {
-    "title": "Under Armour Erkek Ua Essential polar tam fermuarlı kapüşonl",
-    "min_price": 2477.96,
-    "max_price": 2477.96,
-    "last_price": 2477.96,
-    "ts": 1796027698.2
-  },
-  "B0DMTHF139": {
-    "title": "Fashcolle Dynamic Grey Masajlı Oyuncu Koltuğu",
-    "min_price": 3599.0,
-    "max_price": 3599.0,
-    "last_price": 3599.0,
-    "ts": 1796027691.3
-  },
-  "B00F66IWV2": {
-    "title": "Helly Hansen W FULLZIP Kadın POLAR MONT HH.15011 HHA.853",
-    "min_price": 1855.0,
-    "max_price": 1855.0,
-    "last_price": 1855.0,
-    "ts": 1796015240.6
-  },
-  "B0GJN9BL6B": {
-    "title": "Elamour Ultrasonik Diş Taşı Temizleme Cihazı – LED Işıklı, 5",
-    "min_price": 854.14,
-    "max_price": 854.14,
-    "last_price": 854.14,
-    "ts": 1796015237.6
-  },
-  "B00T4AOI3M": {
-    "title": "Emile Henry Tuzluk Baharatlık Yuvarlak Ekru/Clay",
-    "min_price": 1574.25,
-    "max_price": 1574.25,
-    "last_price": 1574.25,
-    "ts": 1796015234.7
-  },
-  "B0FB983HJQ": {
-    "title": "Aula F75 Mekanik RGB TKL GrayWood V4 Switch Kablosuz Makrolu",
-    "min_price": 2303.28,
-    "max_price": 2303.28,
-    "last_price": 2303.28,
-    "ts": 1796015231.8
-  },
-  "B0CL29MPKL": {
-    "title": "Perwoll Hassas Bakım Sıvı Çamaşır Deterjanı 3 x 3L (150 Yıka",
-    "min_price": 730.5,
-    "max_price": 730.5,
-    "last_price": 730.5,
-    "ts": 1796015228.7
   }
 }
