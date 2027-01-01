@@ -1,12 +1,5 @@
 [
   {
-    "slug": "julius-meinl-premium-collection-espresso-arabica-e",
-    "title": "Julius Meinl Premium Collection Espresso Arabica Çekirdek 500 g",
-    "category": "MARKET & KAHVE FIRSATI",
-    "status": "posted",
-    "ts": 1795463856.0743172
-  },
-  {
     "slug": "opalescence-beyazlat-c-di-macunu-sensitivity-relie",
     "title": "Opalescence Beyazlatıcı Diş Macunu, Sensitivity Relief 133 g",
     "category": "KİŞİSEL BAKIM FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MUTFAK & EV FIRSATI",
     "status": "posted_telegram",
     "ts": 1798797729.8247876
+  },
+  {
+    "slug": "kay-s-l-karn-yar-k-otu-kabu-u-tozu-psyllium-powder",
+    "title": "Kayısılı Karnıyarık Otu Kabuğu Tozu – Psyllium Powder Doypack 100 g",
+    "category": "GÜNÜN FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1798827923.921686
   }
 ]
