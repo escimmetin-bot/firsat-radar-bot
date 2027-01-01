@@ -1,12 +1,5 @@
 [
   {
-    "slug": "gillette-fusion-t-ra-makinesi-5-adet-yedek-t-ra-b-",
-    "title": "Gillette Fusion Tıraş Makinesi + 5 Adet Yedek Tıraş Bıçağı + Premium Stand Hediyeli Paket",
-    "category": "KİŞİSEL BAKIM FIRSATI",
-    "status": "posted",
-    "ts": 1795460076.6028075
-  },
-  {
     "slug": "julius-meinl-premium-collection-espresso-arabica-e",
     "title": "Julius Meinl Premium Collection Espresso Arabica Çekirdek 500 g",
     "category": "MARKET & KAHVE FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "MODA & GİYİM FIRSATI",
     "status": "posted_telegram",
     "ts": 1798753397.2651873
+  },
+  {
+    "slug": "tefal-harmony-okaliptus-krep-tavas-25-cm",
+    "title": "TEFAL Harmony Okaliptus Krep Tavası - 25 Cm",
+    "category": "MUTFAK & EV FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1798797729.8247876
   }
 ]
