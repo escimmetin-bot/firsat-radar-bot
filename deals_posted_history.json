@@ -1,12 +1,5 @@
 [
   {
-    "slug": "opalescence-beyazlat-c-di-macunu-sensitivity-relie",
-    "title": "Opalescence Beyazlatıcı Diş Macunu, Sensitivity Relief 133 g",
-    "category": "KİŞİSEL BAKIM FIRSATI",
-    "status": "posted",
-    "ts": 1795466763.5619247
-  },
-  {
     "slug": "zwilling-326050000-v-edge-b-ak-bileyici-siyah-8-cm",
     "title": "Zwilling 326050000 V-Edge Bıçak Bileyici, Siyah, 8 cm",
     "category": "MUTFAK & EV FIRSATI",
@@ -1048,5 +1041,12 @@
     "category": "GÜNÜN FIRSATI",
     "status": "posted_telegram",
     "ts": 1798827923.921686
+  },
+  {
+    "slug": "baseus-smooth-ii-stylus-tablet-kalem-beyaz-smooth-",
+    "title": "Baseus Smooth IIı Stylus Tablet Kalem - Beyaz",
+    "category": "TEKNOLOJİ & EKİPMAN FIRSATI",
+    "status": "posted_telegram",
+    "ts": 1798866691.3575566
   }
 ]
